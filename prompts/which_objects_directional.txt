@@ -1,0 +1,28 @@
+You are given a natural-language question and a list of objects present in the scene.
+
+Your task is to select exactly two objects from the object list that define the view required to answer the question.
+
+Present your answer as a JSON object with exactly three fields:
+
+"to": the object that the camera should look at. Use an exact object ID from the object list.
+
+"from": the camera viewpoint source. Use an exact object ID from the object list.
+
+"reason": a brief explanation of your decision.
+
+Examples:
+Question: Is the TV visible from the bed?
+Object list: ["bed_0", "chair_0", "chair_1", "table_0", "tv_0"]
+Output: {"to": "tv_0", "from": "bed_0", "reason": "I need a view of the TV from the bed."}
+
+Question: If you are standing at the doorway looking toward the cabinet, is the sink on your left or right?
+Object list: ["sink_0", "doorway_0", "cabinet_0", "chair_0"]
+Output: {"to": "cabinet_0", "from": "doorway_0", "reason": "I need a view of the cabinet from the doorway to inspect the sink's relative position."}
+
+Output only the JSON object, with no extra text.
+
+Now generate the output for the following input.
+
+Question: <question>
+Object list: <object_list>
+Output:

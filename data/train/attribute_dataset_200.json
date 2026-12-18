@@ -1,0 +1,4121 @@
+[
+  {
+    "id": 0,
+    "question_type": "attribute",
+    "object_list": [
+      "wardrobe_0",
+      "pan_0",
+      "pan_1",
+      "remote_0",
+      "computer_0",
+      "computer_1",
+      "fridge_0",
+      "microwave_0",
+      "camera_0"
+    ],
+    "question": "Is the microwave closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 1,
+    "question_type": "attribute",
+    "object_list": [
+      "trashcan_0",
+      "book_0",
+      "tablet_0",
+      "remote_0",
+      "vacuum_0",
+      "shelf_0",
+      "fridge_0",
+      "fridge_1"
+    ],
+    "question": "Is the trashcan open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "trashcan_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 2,
+    "question_type": "attribute",
+    "object_list": [
+      "toaster_0",
+      "oven_0",
+      "wardrobe_0",
+      "lamp_0",
+      "computer_0",
+      "computer_1",
+      "computer_2",
+      "computer_3",
+      "projector_0",
+      "thermostat_0"
+    ],
+    "question": "Is the lamp clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "lamp_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 3,
+    "question_type": "attribute",
+    "object_list": [
+      "tablet_0",
+      "tablet_1",
+      "tablet_2",
+      "tablet_3",
+      "box_0",
+      "desk_0",
+      "plant_0",
+      "vacuum_0"
+    ],
+    "question": "Is the box open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "box_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 4,
+    "question_type": "attribute",
+    "object_list": [
+      "wardrobe_0",
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "stove_3",
+      "dresser_0",
+      "dresser_1",
+      "dresser_2",
+      "fridge_0"
+    ],
+    "question": "Is the wardrobe closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "wardrobe_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 5,
+    "question_type": "attribute",
+    "object_list": [
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "curtain_3",
+      "closet_0",
+      "closet_1",
+      "rug_0",
+      "laptop_0"
+    ],
+    "question": "Is the laptop dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "laptop_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 6,
+    "question_type": "attribute",
+    "object_list": [
+      "freezer_0",
+      "pan_0",
+      "fan_0",
+      "fan_1",
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "printer_3",
+      "cabinet_0",
+      "rug_0",
+      "basket_0"
+    ],
+    "question": "Is the freezer open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "freezer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 7,
+    "question_type": "attribute",
+    "object_list": [
+      "vase_0",
+      "dishwasher_0",
+      "humidifier_0",
+      "blanket_0",
+      "tablet_0",
+      "nightstand_0",
+      "tray_0",
+      "tray_1",
+      "tray_2"
+    ],
+    "question": "Is the dishwasher dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dishwasher_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 8,
+    "question_type": "attribute",
+    "object_list": [
+      "blanket_0",
+      "fan_0",
+      "cabinet_0",
+      "cabinet_1",
+      "cabinet_2",
+      "mouse_0",
+      "mouse_1",
+      "mouse_2",
+      "mouse_3",
+      "nightstand_0"
+    ],
+    "question": "Is the nightstand dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "nightstand_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 9,
+    "question_type": "attribute",
+    "object_list": [
+      "mug_0",
+      "cabinet_0",
+      "shelf_0",
+      "shelf_1",
+      "shelf_2",
+      "plant_0"
+    ],
+    "question": "Is the plant clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "plant_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 10,
+    "question_type": "attribute",
+    "object_list": [
+      "stove_0",
+      "cabinet_0",
+      "light_0",
+      "light_1",
+      "window_0",
+      "window_1",
+      "window_2",
+      "desk_0"
+    ],
+    "question": "Is the stove dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stove_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 11,
+    "question_type": "attribute",
+    "object_list": [
+      "dryer_0",
+      "dryer_1",
+      "dryer_2",
+      "countertop_0",
+      "printer_0",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2"
+    ],
+    "question": "Is the countertop dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "countertop_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 12,
+    "question_type": "attribute",
+    "object_list": [
+      "jar_0",
+      "curtain_0",
+      "window_0",
+      "phone_0",
+      "phone_1"
+    ],
+    "question": "Is the window dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "window_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 13,
+    "question_type": "attribute",
+    "object_list": [
+      "monitor_0",
+      "suitcase_0",
+      "cup_0",
+      "cup_1",
+      "cup_2",
+      "cup_3",
+      "dryer_0",
+      "dryer_1",
+      "dryer_2",
+      "trashcan_0",
+      "printer_0"
+    ],
+    "question": "Is the suitcase clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "suitcase_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 14,
+    "question_type": "attribute",
+    "object_list": [
+      "humidifier_0",
+      "humidifier_1",
+      "mug_0",
+      "door_0",
+      "chair_0",
+      "vase_0",
+      "jar_0"
+    ],
+    "question": "Is the vase clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "vase_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 15,
+    "question_type": "attribute",
+    "object_list": [
+      "door_0",
+      "thermostat_0",
+      "thermostat_1",
+      "thermostat_2",
+      "dryer_0",
+      "fan_0"
+    ],
+    "question": "Is the dryer turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dryer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 16,
+    "question_type": "attribute",
+    "object_list": [
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "door_0",
+      "door_1",
+      "door_2",
+      "drawer_0",
+      "wardrobe_0",
+      "basket_0"
+    ],
+    "question": "Is the drawer dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "drawer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 17,
+    "question_type": "attribute",
+    "object_list": [
+      "clock_0",
+      "stool_0",
+      "stool_1",
+      "stool_2",
+      "stool_3",
+      "towel_0",
+      "towel_1",
+      "towel_2",
+      "towel_3",
+      "bottle_0",
+      "pot_0"
+    ],
+    "question": "Is the pot clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pot_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 18,
+    "question_type": "attribute",
+    "object_list": [
+      "stool_0",
+      "freezer_0",
+      "towel_0",
+      "towel_1",
+      "microwave_0"
+    ],
+    "question": "Is the freezer dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "freezer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 19,
+    "question_type": "attribute",
+    "object_list": [
+      "oven_0",
+      "microwave_0",
+      "towel_0",
+      "dresser_0",
+      "shower_0",
+      "shower_1",
+      "vase_0"
+    ],
+    "question": "Is the towel clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "towel_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 20,
+    "question_type": "attribute",
+    "object_list": [
+      "kettle_0",
+      "kettle_1",
+      "kettle_2",
+      "monitor_0",
+      "trashcan_0",
+      "pan_0",
+      "floor_0",
+      "floor_1"
+    ],
+    "question": "Is the pan dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pan_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 21,
+    "question_type": "attribute",
+    "object_list": [
+      "rug_0",
+      "shelf_0",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "tablet_0",
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "pillow_3",
+      "sofa_0"
+    ],
+    "question": "Is the rug clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "rug_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 22,
+    "question_type": "attribute",
+    "object_list": [
+      "sink_0",
+      "trashcan_0",
+      "mirror_0",
+      "clock_0",
+      "dresser_0",
+      "dresser_1",
+      "radio_0"
+    ],
+    "question": "Is the radio turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "radio_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 23,
+    "question_type": "attribute",
+    "object_list": [
+      "vase_0",
+      "nightstand_0",
+      "chair_0",
+      "oven_0",
+      "door_0",
+      "door_1",
+      "door_2",
+      "shower_0",
+      "shower_1",
+      "shower_2",
+      "stool_0"
+    ],
+    "question": "Is the vase dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "vase_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 24,
+    "question_type": "attribute",
+    "object_list": [
+      "stove_0",
+      "mouse_0",
+      "mouse_1",
+      "dresser_0",
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "bathtub_3",
+      "tablet_0",
+      "sink_0"
+    ],
+    "question": "Is the stove turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stove_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 25,
+    "question_type": "attribute",
+    "object_list": [
+      "box_0",
+      "sofa_0",
+      "book_0",
+      "fan_0",
+      "fan_1",
+      "fan_2",
+      "wardrobe_0",
+      "laptop_0"
+    ],
+    "question": "Is the laptop clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "laptop_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 26,
+    "question_type": "attribute",
+    "object_list": [
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "stool_0",
+      "nightstand_0",
+      "speaker_0",
+      "speaker_1",
+      "speaker_2"
+    ],
+    "question": "Is the stool dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stool_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 27,
+    "question_type": "attribute",
+    "object_list": [
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "mirror_3",
+      "fan_0",
+      "carpet_0",
+      "remote_0",
+      "tv_0"
+    ],
+    "question": "Is the fan turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fan_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 28,
+    "question_type": "attribute",
+    "object_list": [
+      "speaker_0",
+      "closet_0",
+      "vase_0",
+      "light_0",
+      "mirror_0",
+      "microwave_0",
+      "microwave_1",
+      "microwave_2"
+    ],
+    "question": "Is the light clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "light_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 29,
+    "question_type": "attribute",
+    "object_list": [
+      "pan_0",
+      "pan_1",
+      "pan_2",
+      "pan_3",
+      "heater_0",
+      "heater_1",
+      "heater_2",
+      "computer_0",
+      "pillow_0"
+    ],
+    "question": "Is the pillow clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pillow_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 30,
+    "question_type": "attribute",
+    "object_list": [
+      "cup_0",
+      "cup_1",
+      "cup_2",
+      "dryer_0",
+      "washer_0",
+      "washer_1",
+      "washer_2",
+      "washer_3",
+      "fan_0",
+      "tv_0",
+      "laptop_0"
+    ],
+    "question": "Is the fan dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fan_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 31,
+    "question_type": "attribute",
+    "object_list": [
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "pillow_3",
+      "drawer_0",
+      "blender_0",
+      "light_0",
+      "light_1",
+      "speaker_0",
+      "bathtub_0"
+    ],
+    "question": "Is the bathtub clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bathtub_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 32,
+    "question_type": "attribute",
+    "object_list": [
+      "tv_0",
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "oven_3",
+      "mug_0",
+      "trashcan_0",
+      "trashcan_1",
+      "carpet_0",
+      "mouse_0"
+    ],
+    "question": "Is the mug clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mug_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 33,
+    "question_type": "attribute",
+    "object_list": [
+      "microwave_0",
+      "projector_0",
+      "bathtub_0",
+      "clock_0",
+      "clock_1",
+      "clock_2"
+    ],
+    "question": "Is the bathtub dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bathtub_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 34,
+    "question_type": "attribute",
+    "object_list": [
+      "clock_0",
+      "freezer_0",
+      "light_0",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2",
+      "sofa_0",
+      "bag_0"
+    ],
+    "question": "Is the sofa clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sofa_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 35,
+    "question_type": "attribute",
+    "object_list": [
+      "trashcan_0",
+      "trashcan_1",
+      "sofa_0",
+      "sofa_1",
+      "sofa_2",
+      "sofa_3",
+      "clock_0",
+      "bed_0",
+      "closet_0"
+    ],
+    "question": "Is the closet clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "closet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 36,
+    "question_type": "attribute",
+    "object_list": [
+      "book_0",
+      "clock_0",
+      "clock_1",
+      "clock_2",
+      "clock_3",
+      "drawer_0",
+      "bowl_0",
+      "suitcase_0"
+    ],
+    "question": "Is the suitcase dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "suitcase_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 37,
+    "question_type": "attribute",
+    "object_list": [
+      "sink_0",
+      "sink_1",
+      "sink_2",
+      "sink_3",
+      "plate_0",
+      "door_0",
+      "floor_0",
+      "cup_0",
+      "remote_0",
+      "remote_1"
+    ],
+    "question": "Is the door closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "door_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 38,
+    "question_type": "attribute",
+    "object_list": [
+      "towel_0",
+      "dresser_0",
+      "sink_0",
+      "sink_1",
+      "sink_2",
+      "laptop_0",
+      "laptop_1",
+      "laptop_2",
+      "phone_0",
+      "computer_0",
+      "suitcase_0"
+    ],
+    "question": "Is the computer dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "computer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 39,
+    "question_type": "attribute",
+    "object_list": [
+      "bottle_0",
+      "mat_0",
+      "mat_1",
+      "mat_2",
+      "mat_3",
+      "towel_0",
+      "printer_0",
+      "vacuum_0"
+    ],
+    "question": "Is the vacuum clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "vacuum_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 40,
+    "question_type": "attribute",
+    "object_list": [
+      "plate_0",
+      "blanket_0",
+      "blanket_1",
+      "blanket_2",
+      "fan_0",
+      "fan_1",
+      "fan_2",
+      "lamp_0"
+    ],
+    "question": "Is the lamp dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "lamp_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 41,
+    "question_type": "attribute",
+    "object_list": [
+      "vacuum_0",
+      "stove_0",
+      "fan_0",
+      "light_0",
+      "light_1",
+      "light_2",
+      "light_3",
+      "pan_0",
+      "bowl_0"
+    ],
+    "question": "Is the bowl dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bowl_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 42,
+    "question_type": "attribute",
+    "object_list": [
+      "curtain_0",
+      "blanket_0",
+      "window_0",
+      "light_0",
+      "light_1",
+      "jar_0"
+    ],
+    "question": "Is the window open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "window_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 43,
+    "question_type": "attribute",
+    "object_list": [
+      "closet_0",
+      "closet_1",
+      "microwave_0",
+      "cup_0",
+      "washer_0",
+      "washer_1",
+      "washer_2"
+    ],
+    "question": "Is the microwave dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 44,
+    "question_type": "attribute",
+    "object_list": [
+      "tv_0",
+      "sofa_0",
+      "wardrobe_0",
+      "pan_0",
+      "pan_1",
+      "pan_2",
+      "pan_3",
+      "microwave_0"
+    ],
+    "question": "Is the microwave turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 45,
+    "question_type": "attribute",
+    "object_list": [
+      "humidifier_0",
+      "closet_0",
+      "phone_0",
+      "keyboard_0",
+      "keyboard_1",
+      "keyboard_2"
+    ],
+    "question": "Is the closet dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "closet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 46,
+    "question_type": "attribute",
+    "object_list": [
+      "countertop_0",
+      "speaker_0",
+      "wardrobe_0",
+      "bathtub_0",
+      "bed_0",
+      "bed_1",
+      "microwave_0",
+      "washer_0"
+    ],
+    "question": "Is the washer clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "washer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 47,
+    "question_type": "attribute",
+    "object_list": [
+      "washer_0",
+      "table_0",
+      "desk_0",
+      "radio_0",
+      "vacuum_0",
+      "vacuum_1",
+      "cabinet_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2"
+    ],
+    "question": "Is the table clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "table_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 48,
+    "question_type": "attribute",
+    "object_list": [
+      "radiator_0",
+      "radiator_1",
+      "radiator_2",
+      "toilet_0",
+      "toilet_1",
+      "humidifier_0",
+      "vacuum_0"
+    ],
+    "question": "Is the humidifier turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "humidifier_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 49,
+    "question_type": "attribute",
+    "object_list": [
+      "bottle_0",
+      "floor_0",
+      "tablet_0",
+      "dresser_0",
+      "dresser_1",
+      "radiator_0",
+      "radiator_1",
+      "radiator_2",
+      "radiator_3",
+      "speaker_0",
+      "mirror_0"
+    ],
+    "question": "Is the speaker turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "speaker_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 50,
+    "question_type": "attribute",
+    "object_list": [
+      "stove_0",
+      "trashcan_0",
+      "closet_0",
+      "plant_0",
+      "light_0",
+      "bottle_0",
+      "pot_0",
+      "pot_1"
+    ],
+    "question": "Is the bottle dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bottle_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 51,
+    "question_type": "attribute",
+    "object_list": [
+      "pillow_0",
+      "table_0",
+      "stove_0",
+      "window_0",
+      "window_1",
+      "window_2",
+      "window_3",
+      "blanket_0",
+      "blanket_1",
+      "blanket_2",
+      "blanket_3"
+    ],
+    "question": "Is the table dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "table_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 52,
+    "question_type": "attribute",
+    "object_list": [
+      "bowl_0",
+      "kettle_0",
+      "cup_0",
+      "cup_1",
+      "stool_0",
+      "window_0",
+      "toilet_0"
+    ],
+    "question": "Is the kettle dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "kettle_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 53,
+    "question_type": "attribute",
+    "object_list": [
+      "suitcase_0",
+      "suitcase_1",
+      "suitcase_2",
+      "shower_0",
+      "fan_0",
+      "floor_0",
+      "drawer_0"
+    ],
+    "question": "Is the floor clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "floor_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 54,
+    "question_type": "attribute",
+    "object_list": [
+      "kettle_0",
+      "stool_0",
+      "stool_1",
+      "vacuum_0",
+      "phone_0",
+      "drawer_0",
+      "fan_0",
+      "chair_0"
+    ],
+    "question": "Is the chair dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 55,
+    "question_type": "attribute",
+    "object_list": [
+      "shelf_0",
+      "bag_0",
+      "mouse_0",
+      "table_0",
+      "keyboard_0",
+      "keyboard_1",
+      "suitcase_0",
+      "pot_0"
+    ],
+    "question": "Is the shelf dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shelf_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 56,
+    "question_type": "attribute",
+    "object_list": [
+      "towel_0",
+      "towel_1",
+      "suitcase_0",
+      "remote_0",
+      "thermostat_0",
+      "radiator_0",
+      "stool_0",
+      "stool_1",
+      "stool_2",
+      "stool_3"
+    ],
+    "question": "Is the radiator clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "radiator_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 57,
+    "question_type": "attribute",
+    "object_list": [
+      "tray_0",
+      "heater_0",
+      "heater_1",
+      "vase_0",
+      "kettle_0",
+      "clock_0"
+    ],
+    "question": "Is the kettle turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "kettle_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 58,
+    "question_type": "attribute",
+    "object_list": [
+      "suitcase_0",
+      "printer_0",
+      "kettle_0",
+      "speaker_0",
+      "speaker_1"
+    ],
+    "question": "Is the printer clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "printer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 59,
+    "question_type": "attribute",
+    "object_list": [
+      "sink_0",
+      "sink_1",
+      "sink_2",
+      "sink_3",
+      "thermostat_0",
+      "thermostat_1",
+      "thermostat_2",
+      "tv_0",
+      "printer_0",
+      "camera_0",
+      "box_0",
+      "mat_0"
+    ],
+    "question": "Is the box closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "box_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 60,
+    "question_type": "attribute",
+    "object_list": [
+      "window_0",
+      "window_1",
+      "window_2",
+      "window_3",
+      "phone_0",
+      "toilet_0",
+      "toilet_1",
+      "countertop_0"
+    ],
+    "question": "Is the countertop clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "countertop_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 61,
+    "question_type": "attribute",
+    "object_list": [
+      "shelf_0",
+      "trashcan_0",
+      "vase_0",
+      "suitcase_0",
+      "suitcase_1",
+      "suitcase_2",
+      "bowl_0",
+      "bowl_1",
+      "bowl_2"
+    ],
+    "question": "Is the trashcan closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "trashcan_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 62,
+    "question_type": "attribute",
+    "object_list": [
+      "mug_0",
+      "kettle_0",
+      "kettle_1",
+      "basket_0",
+      "plant_0",
+      "remote_0",
+      "wardrobe_0",
+      "wardrobe_1",
+      "camera_0"
+    ],
+    "question": "Is the camera dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "camera_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 63,
+    "question_type": "attribute",
+    "object_list": [
+      "chair_0",
+      "pan_0",
+      "tv_0",
+      "tv_1",
+      "stool_0"
+    ],
+    "question": "Is the chair clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 64,
+    "question_type": "attribute",
+    "object_list": [
+      "heater_0",
+      "heater_1",
+      "projector_0",
+      "drawer_0",
+      "drawer_1",
+      "drawer_2",
+      "drawer_3",
+      "sofa_0",
+      "tv_0",
+      "closet_0"
+    ],
+    "question": "Is the projector dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "projector_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 65,
+    "question_type": "attribute",
+    "object_list": [
+      "jar_0",
+      "jar_1",
+      "jar_2",
+      "jar_3",
+      "thermostat_0",
+      "shower_0",
+      "dryer_0"
+    ],
+    "question": "Is the thermostat clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "thermostat_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 66,
+    "question_type": "attribute",
+    "object_list": [
+      "oven_0",
+      "oven_1",
+      "computer_0",
+      "mat_0",
+      "mat_1",
+      "heater_0",
+      "vacuum_0",
+      "trashcan_0",
+      "basket_0"
+    ],
+    "question": "Is the computer turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "computer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 67,
+    "question_type": "attribute",
+    "object_list": [
+      "plate_0",
+      "mirror_0",
+      "cup_0",
+      "cup_1",
+      "cup_2",
+      "microwave_0"
+    ],
+    "question": "Is the plate dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "plate_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 68,
+    "question_type": "attribute",
+    "object_list": [
+      "keyboard_0",
+      "suitcase_0",
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "computer_0",
+      "monitor_0",
+      "door_0"
+    ],
+    "question": "Is the monitor dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "monitor_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 69,
+    "question_type": "attribute",
+    "object_list": [
+      "microwave_0",
+      "plate_0",
+      "projector_0",
+      "projector_1",
+      "projector_2",
+      "sink_0",
+      "oven_0"
+    ],
+    "question": "Is the oven dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "oven_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 70,
+    "question_type": "attribute",
+    "object_list": [
+      "toaster_0",
+      "router_0",
+      "router_1",
+      "stool_0",
+      "phone_0"
+    ],
+    "question": "Is the stool clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stool_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 71,
+    "question_type": "attribute",
+    "object_list": [
+      "floor_0",
+      "floor_1",
+      "kettle_0",
+      "chair_0",
+      "chair_1",
+      "phone_0"
+    ],
+    "question": "Is the phone clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "phone_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 72,
+    "question_type": "attribute",
+    "object_list": [
+      "microwave_0",
+      "radiator_0",
+      "tablet_0",
+      "book_0",
+      "humidifier_0",
+      "shower_0",
+      "shower_1",
+      "shower_2",
+      "shower_3",
+      "bottle_0"
+    ],
+    "question": "Is the radiator dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "radiator_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 73,
+    "question_type": "attribute",
+    "object_list": [
+      "bottle_0",
+      "thermostat_0",
+      "pot_0",
+      "pot_1",
+      "pot_2",
+      "pot_3",
+      "vacuum_0",
+      "clock_0",
+      "fridge_0"
+    ],
+    "question": "Is the fridge open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fridge_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 74,
+    "question_type": "attribute",
+    "object_list": [
+      "bowl_0",
+      "sofa_0",
+      "wardrobe_0",
+      "wardrobe_1",
+      "wardrobe_2",
+      "fridge_0",
+      "pillow_0",
+      "radiator_0"
+    ],
+    "question": "Is the sofa dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sofa_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 75,
+    "question_type": "attribute",
+    "object_list": [
+      "mat_0",
+      "mat_1",
+      "bottle_0",
+      "suitcase_0",
+      "toaster_0",
+      "tv_0",
+      "countertop_0",
+      "computer_0"
+    ],
+    "question": "Is the computer clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "computer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 76,
+    "question_type": "attribute",
+    "object_list": [
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "desk_3",
+      "pot_0",
+      "pot_1",
+      "projector_0",
+      "fan_0",
+      "blender_0",
+      "trashcan_0"
+    ],
+    "question": "Is the projector turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "projector_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 77,
+    "question_type": "attribute",
+    "object_list": [
+      "projector_0",
+      "mirror_0",
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "pillow_3",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2",
+      "chair_0",
+      "radio_0"
+    ],
+    "question": "Is the mirror clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mirror_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 78,
+    "question_type": "attribute",
+    "object_list": [
+      "dryer_0",
+      "cup_0",
+      "remote_0",
+      "remote_1",
+      "remote_2",
+      "tray_0"
+    ],
+    "question": "Is the cup clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cup_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 79,
+    "question_type": "attribute",
+    "object_list": [
+      "tray_0",
+      "radiator_0",
+      "radiator_1",
+      "radiator_2",
+      "tv_0",
+      "bed_0",
+      "fridge_0",
+      "towel_0",
+      "washer_0"
+    ],
+    "question": "Is the bed clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bed_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 80,
+    "question_type": "attribute",
+    "object_list": [
+      "plate_0",
+      "mouse_0",
+      "mouse_1",
+      "mouse_2",
+      "box_0",
+      "pan_0",
+      "basket_0"
+    ],
+    "question": "Is the basket clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "basket_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 81,
+    "question_type": "attribute",
+    "object_list": [
+      "tablet_0",
+      "tablet_1",
+      "tablet_2",
+      "tablet_3",
+      "dresser_0",
+      "wardrobe_0",
+      "kettle_0",
+      "book_0",
+      "humidifier_0",
+      "humidifier_1",
+      "humidifier_2"
+    ],
+    "question": "Is the wardrobe open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "wardrobe_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 82,
+    "question_type": "attribute",
+    "object_list": [
+      "router_0",
+      "wardrobe_0",
+      "washer_0",
+      "dishwasher_0",
+      "dishwasher_1",
+      "laptop_0",
+      "cup_0"
+    ],
+    "question": "Is the router clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "router_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 83,
+    "question_type": "attribute",
+    "object_list": [
+      "computer_0",
+      "heater_0",
+      "heater_1",
+      "heater_2",
+      "heater_3",
+      "pot_0",
+      "pillow_0",
+      "fridge_0"
+    ],
+    "question": "Is the fridge dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fridge_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 84,
+    "question_type": "attribute",
+    "object_list": [
+      "fridge_0",
+      "printer_0",
+      "laptop_0",
+      "blanket_0",
+      "washer_0",
+      "book_0",
+      "book_1",
+      "book_2"
+    ],
+    "question": "Is the printer dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "printer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 85,
+    "question_type": "attribute",
+    "object_list": [
+      "bag_0",
+      "chair_0",
+      "chair_1",
+      "chair_2",
+      "thermostat_0",
+      "sink_0",
+      "plant_0",
+      "plant_1",
+      "plant_2",
+      "sofa_0"
+    ],
+    "question": "Is the bag dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bag_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 86,
+    "question_type": "attribute",
+    "object_list": [
+      "sink_0",
+      "tray_0",
+      "tray_1",
+      "tray_2",
+      "monitor_0",
+      "microwave_0",
+      "chair_0",
+      "keyboard_0"
+    ],
+    "question": "Is the monitor turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "monitor_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 87,
+    "question_type": "attribute",
+    "object_list": [
+      "pot_0",
+      "pot_1",
+      "pot_2",
+      "pot_3",
+      "stove_0",
+      "stove_1",
+      "toaster_0",
+      "laptop_0",
+      "shelf_0",
+      "trashcan_0",
+      "curtain_0"
+    ],
+    "question": "Is the curtain open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "curtain_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 88,
+    "question_type": "attribute",
+    "object_list": [
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "drawer_0",
+      "speaker_0",
+      "tray_0",
+      "tray_1",
+      "tray_2",
+      "tray_3",
+      "door_0",
+      "cup_0",
+      "keyboard_0"
+    ],
+    "question": "Is the cup dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cup_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 89,
+    "question_type": "attribute",
+    "object_list": [
+      "freezer_0",
+      "shower_0",
+      "shower_1",
+      "shower_2",
+      "nightstand_0",
+      "towel_0"
+    ],
+    "question": "Is the freezer turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "freezer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 90,
+    "question_type": "attribute",
+    "object_list": [
+      "dishwasher_0",
+      "nightstand_0",
+      "remote_0",
+      "remote_1",
+      "freezer_0",
+      "freezer_1",
+      "freezer_2",
+      "radio_0"
+    ],
+    "question": "Is the radio clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "radio_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 91,
+    "question_type": "attribute",
+    "object_list": [
+      "radio_0",
+      "suitcase_0",
+      "wardrobe_0",
+      "radiator_0",
+      "stove_0",
+      "stove_1",
+      "stove_2"
+    ],
+    "question": "Is the wardrobe clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "wardrobe_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 92,
+    "question_type": "attribute",
+    "object_list": [
+      "plate_0",
+      "mat_0",
+      "router_0",
+      "cabinet_0",
+      "cabinet_1",
+      "cabinet_2",
+      "cabinet_3",
+      "fridge_0",
+      "fridge_1",
+      "fridge_2",
+      "monitor_0",
+      "fan_0"
+    ],
+    "question": "Is the router dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "router_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 93,
+    "question_type": "attribute",
+    "object_list": [
+      "bottle_0",
+      "mirror_0",
+      "dryer_0",
+      "carpet_0",
+      "carpet_1"
+    ],
+    "question": "Is the bottle closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bottle_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 94,
+    "question_type": "attribute",
+    "object_list": [
+      "bed_0",
+      "remote_0",
+      "radiator_0",
+      "radiator_1",
+      "radiator_2",
+      "radiator_3",
+      "curtain_0",
+      "projector_0"
+    ],
+    "question": "Is the curtain clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "curtain_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 95,
+    "question_type": "attribute",
+    "object_list": [
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "lamp_3",
+      "washer_0",
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "pillow_3",
+      "radiator_0",
+      "door_0",
+      "keyboard_0"
+    ],
+    "question": "Is the keyboard dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "keyboard_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 96,
+    "question_type": "attribute",
+    "object_list": [
+      "phone_0",
+      "trashcan_0",
+      "camera_0",
+      "computer_0",
+      "computer_1",
+      "computer_2",
+      "tablet_0"
+    ],
+    "question": "Is the phone dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "phone_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 97,
+    "question_type": "attribute",
+    "object_list": [
+      "wardrobe_0",
+      "shower_0",
+      "plant_0",
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "bathtub_3",
+      "door_0",
+      "door_1",
+      "door_2"
+    ],
+    "question": "Is the wardrobe dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "wardrobe_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 98,
+    "question_type": "attribute",
+    "object_list": [
+      "cup_0",
+      "projector_0",
+      "projector_1",
+      "projector_2",
+      "mat_0",
+      "mat_1",
+      "mat_2",
+      "oven_0",
+      "blanket_0"
+    ],
+    "question": "Is the oven open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "oven_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 99,
+    "question_type": "attribute",
+    "object_list": [
+      "vacuum_0",
+      "vacuum_1",
+      "vacuum_2",
+      "towel_0",
+      "towel_1",
+      "towel_2",
+      "towel_3",
+      "clock_0",
+      "printer_0"
+    ],
+    "question": "Is the clock turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "clock_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 100,
+    "question_type": "attribute",
+    "object_list": [
+      "clock_0",
+      "clock_1",
+      "window_0",
+      "projector_0",
+      "sofa_0",
+      "radio_0",
+      "tablet_0",
+      "mug_0"
+    ],
+    "question": "Is the radio dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "radio_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 101,
+    "question_type": "attribute",
+    "object_list": [
+      "laptop_0",
+      "tv_0",
+      "curtain_0",
+      "dryer_0",
+      "keyboard_0",
+      "camera_0",
+      "camera_1"
+    ],
+    "question": "Is the laptop turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "laptop_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 102,
+    "question_type": "attribute",
+    "object_list": [
+      "keyboard_0",
+      "sofa_0",
+      "carpet_0",
+      "pan_0",
+      "radio_0",
+      "radio_1",
+      "towel_0"
+    ],
+    "question": "Is the towel dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "towel_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 103,
+    "question_type": "attribute",
+    "object_list": [
+      "plant_0",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "mouse_0",
+      "light_0",
+      "tablet_0",
+      "pot_0",
+      "pot_1",
+      "pot_2",
+      "curtain_0"
+    ],
+    "question": "Is the light turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "light_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 104,
+    "question_type": "attribute",
+    "object_list": [
+      "remote_0",
+      "bowl_0",
+      "toaster_0",
+      "mug_0",
+      "mug_1",
+      "mug_2",
+      "microwave_0",
+      "mirror_0"
+    ],
+    "question": "Is the toaster clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toaster_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 105,
+    "question_type": "attribute",
+    "object_list": [
+      "dresser_0",
+      "tray_0",
+      "pillow_0",
+      "printer_0",
+      "stool_0",
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "lamp_3",
+      "radiator_0"
+    ],
+    "question": "Is the dresser dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dresser_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 106,
+    "question_type": "attribute",
+    "object_list": [
+      "blender_0",
+      "wardrobe_0",
+      "mug_0",
+      "oven_0",
+      "speaker_0",
+      "speaker_1",
+      "speaker_2",
+      "speaker_3",
+      "light_0",
+      "light_1",
+      "light_2"
+    ],
+    "question": "Is the blender clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "blender_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 107,
+    "question_type": "attribute",
+    "object_list": [
+      "remote_0",
+      "shelf_0",
+      "computer_0",
+      "computer_1",
+      "radio_0",
+      "box_0",
+      "cabinet_0",
+      "countertop_0",
+      "countertop_1",
+      "countertop_2",
+      "countertop_3"
+    ],
+    "question": "Is the cabinet closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cabinet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 108,
+    "question_type": "attribute",
+    "object_list": [
+      "shelf_0",
+      "shelf_1",
+      "monitor_0",
+      "vase_0",
+      "mat_0",
+      "stool_0",
+      "sink_0",
+      "pillow_0"
+    ],
+    "question": "Is the mat clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mat_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 109,
+    "question_type": "attribute",
+    "object_list": [
+      "dishwasher_0",
+      "dishwasher_1",
+      "tv_0",
+      "freezer_0",
+      "dryer_0",
+      "mat_0",
+      "mirror_0",
+      "plate_0"
+    ],
+    "question": "Is the mat dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mat_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 110,
+    "question_type": "attribute",
+    "object_list": [
+      "dresser_0",
+      "humidifier_0",
+      "speaker_0",
+      "speaker_1",
+      "speaker_2",
+      "speaker_3",
+      "curtain_0"
+    ],
+    "question": "Is the humidifier dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "humidifier_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 111,
+    "question_type": "attribute",
+    "object_list": [
+      "vacuum_0",
+      "vacuum_1",
+      "vacuum_2",
+      "dishwasher_0",
+      "shower_0",
+      "clock_0"
+    ],
+    "question": "Is the clock clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "clock_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 112,
+    "question_type": "attribute",
+    "object_list": [
+      "light_0",
+      "toaster_0",
+      "vase_0",
+      "vase_1",
+      "vase_2",
+      "vase_3",
+      "phone_0",
+      "pot_0",
+      "pan_0"
+    ],
+    "question": "Is the toaster dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toaster_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 113,
+    "question_type": "attribute",
+    "object_list": [
+      "dresser_0",
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "bathtub_3",
+      "bag_0",
+      "computer_0",
+      "light_0",
+      "light_1",
+      "light_2",
+      "toilet_0",
+      "mirror_0"
+    ],
+    "question": "Is the mirror dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mirror_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 114,
+    "question_type": "attribute",
+    "object_list": [
+      "plant_0",
+      "remote_0",
+      "remote_1",
+      "remote_2",
+      "remote_3",
+      "clock_0",
+      "kettle_0",
+      "kettle_1"
+    ],
+    "question": "Is the clock dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "clock_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 115,
+    "question_type": "attribute",
+    "object_list": [
+      "pillow_0",
+      "pillow_1",
+      "towel_0",
+      "mouse_0",
+      "jar_0"
+    ],
+    "question": "Is the jar open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "jar_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 116,
+    "question_type": "attribute",
+    "object_list": [
+      "radiator_0",
+      "radiator_1",
+      "radiator_2",
+      "radiator_3",
+      "thermostat_0",
+      "oven_0",
+      "pot_0",
+      "pot_1",
+      "pot_2",
+      "blender_0"
+    ],
+    "question": "Is the oven clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "oven_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 117,
+    "question_type": "attribute",
+    "object_list": [
+      "humidifier_0",
+      "humidifier_1",
+      "dishwasher_0",
+      "bowl_0",
+      "computer_0",
+      "closet_0",
+      "closet_1",
+      "closet_2",
+      "closet_3",
+      "keyboard_0",
+      "bag_0"
+    ],
+    "question": "Is the dishwasher clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dishwasher_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 118,
+    "question_type": "attribute",
+    "object_list": [
+      "sofa_0",
+      "mug_0",
+      "pan_0",
+      "pan_1",
+      "plate_0",
+      "suitcase_0",
+      "bag_0",
+      "shower_0"
+    ],
+    "question": "Is the plate clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "plate_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 119,
+    "question_type": "attribute",
+    "object_list": [
+      "sink_0",
+      "countertop_0",
+      "thermostat_0",
+      "camera_0",
+      "camera_1",
+      "camera_2",
+      "camera_3"
+    ],
+    "question": "Is the thermostat dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "thermostat_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 120,
+    "question_type": "attribute",
+    "object_list": [
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "stove_3",
+      "fridge_0",
+      "router_0",
+      "toaster_0"
+    ],
+    "question": "Is the toaster turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toaster_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 121,
+    "question_type": "attribute",
+    "object_list": [
+      "tablet_0",
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "speaker_0",
+      "shower_0"
+    ],
+    "question": "Is the tablet clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "tablet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 122,
+    "question_type": "attribute",
+    "object_list": [
+      "trashcan_0",
+      "toaster_0",
+      "printer_0",
+      "mug_0",
+      "window_0",
+      "window_1",
+      "window_2",
+      "window_3",
+      "kettle_0",
+      "kettle_1",
+      "kettle_2",
+      "kettle_3",
+      "thermostat_0"
+    ],
+    "question": "Is the mug dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mug_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 123,
+    "question_type": "attribute",
+    "object_list": [
+      "tray_0",
+      "curtain_0",
+      "stool_0",
+      "stool_1",
+      "stool_2",
+      "lamp_0",
+      "jar_0",
+      "drawer_0"
+    ],
+    "question": "Is the curtain dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "curtain_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 124,
+    "question_type": "attribute",
+    "object_list": [
+      "washer_0",
+      "book_0",
+      "curtain_0",
+      "clock_0",
+      "fridge_0",
+      "stove_0",
+      "stove_1"
+    ],
+    "question": "Is the book clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "book_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 125,
+    "question_type": "attribute",
+    "object_list": [
+      "tv_0",
+      "sofa_0",
+      "remote_0",
+      "mug_0",
+      "cabinet_0",
+      "cabinet_1",
+      "blanket_0"
+    ],
+    "question": "Is the remote clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "remote_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 126,
+    "question_type": "attribute",
+    "object_list": [
+      "clock_0",
+      "bathtub_0",
+      "wardrobe_0",
+      "router_0",
+      "dryer_0",
+      "remote_0",
+      "remote_1",
+      "remote_2",
+      "remote_3"
+    ],
+    "question": "Is the dryer dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dryer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 127,
+    "question_type": "attribute",
+    "object_list": [
+      "carpet_0",
+      "desk_0",
+      "window_0",
+      "window_1",
+      "window_2",
+      "window_3",
+      "shower_0",
+      "bottle_0",
+      "bottle_1",
+      "bottle_2",
+      "bottle_3"
+    ],
+    "question": "Is the shower dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shower_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 128,
+    "question_type": "attribute",
+    "object_list": [
+      "tray_0",
+      "keyboard_0",
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "bottle_0",
+      "washer_0"
+    ],
+    "question": "Is the bottle clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bottle_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 129,
+    "question_type": "attribute",
+    "object_list": [
+      "radiator_0",
+      "wardrobe_0",
+      "chair_0",
+      "humidifier_0",
+      "humidifier_1",
+      "humidifier_2",
+      "humidifier_3",
+      "pillow_0",
+      "pan_0"
+    ],
+    "question": "Is the pan clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pan_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 130,
+    "question_type": "attribute",
+    "object_list": [
+      "door_0",
+      "door_1",
+      "door_2",
+      "stove_0",
+      "fridge_0",
+      "blender_0",
+      "camera_0"
+    ],
+    "question": "Is the fridge clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fridge_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 131,
+    "question_type": "attribute",
+    "object_list": [
+      "nightstand_0",
+      "wardrobe_0",
+      "wardrobe_1",
+      "wardrobe_2",
+      "wardrobe_3",
+      "radiator_0",
+      "towel_0",
+      "towel_1",
+      "towel_2",
+      "computer_0",
+      "suitcase_0",
+      "pan_0"
+    ],
+    "question": "Is the nightstand clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "nightstand_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 132,
+    "question_type": "attribute",
+    "object_list": [
+      "suitcase_0",
+      "keyboard_0",
+      "keyboard_1",
+      "keyboard_2",
+      "closet_0",
+      "book_0",
+      "towel_0"
+    ],
+    "question": "Is the closet open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "closet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 133,
+    "question_type": "attribute",
+    "object_list": [
+      "bowl_0",
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "printer_3",
+      "plant_0",
+      "chair_0",
+      "chair_1",
+      "chair_2"
+    ],
+    "question": "Is the bowl clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bowl_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 134,
+    "question_type": "attribute",
+    "object_list": [
+      "pillow_0",
+      "washer_0",
+      "washer_1",
+      "washer_2",
+      "washer_3",
+      "freezer_0",
+      "blender_0",
+      "bag_0",
+      "heater_0",
+      "heater_1",
+      "heater_2",
+      "laptop_0"
+    ],
+    "question": "Is the bag clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bag_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 135,
+    "question_type": "attribute",
+    "object_list": [
+      "book_0",
+      "toilet_0",
+      "fridge_0",
+      "sofa_0",
+      "sofa_1",
+      "plate_0",
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "stove_3"
+    ],
+    "question": "Is the book open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "book_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 136,
+    "question_type": "attribute",
+    "object_list": [
+      "toilet_0",
+      "dishwasher_0",
+      "curtain_0",
+      "towel_0",
+      "bowl_0",
+      "bowl_1",
+      "bowl_2",
+      "phone_0"
+    ],
+    "question": "Is the dishwasher closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dishwasher_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 137,
+    "question_type": "attribute",
+    "object_list": [
+      "toilet_0",
+      "toilet_1",
+      "toilet_2",
+      "toilet_3",
+      "stool_0",
+      "box_0",
+      "router_0",
+      "router_1",
+      "router_2",
+      "router_3",
+      "cabinet_0"
+    ],
+    "question": "Is the cabinet clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cabinet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 138,
+    "question_type": "attribute",
+    "object_list": [
+      "bag_0",
+      "rug_0",
+      "wardrobe_0",
+      "pot_0",
+      "blanket_0",
+      "blanket_1",
+      "blanket_2",
+      "blanket_3",
+      "kettle_0",
+      "kettle_1"
+    ],
+    "question": "Is the bag closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bag_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 139,
+    "question_type": "attribute",
+    "object_list": [
+      "closet_0",
+      "door_0",
+      "door_1",
+      "door_2",
+      "door_3",
+      "bathtub_0",
+      "heater_0",
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "nightstand_0",
+      "box_0"
+    ],
+    "question": "Is the closet closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "closet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 140,
+    "question_type": "attribute",
+    "object_list": [
+      "chair_0",
+      "vase_0",
+      "vase_1",
+      "vase_2",
+      "vase_3",
+      "thermostat_0",
+      "dishwasher_0",
+      "humidifier_0",
+      "humidifier_1",
+      "monitor_0",
+      "basket_0"
+    ],
+    "question": "Is the monitor clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "monitor_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 141,
+    "question_type": "attribute",
+    "object_list": [
+      "keyboard_0",
+      "basket_0",
+      "box_0",
+      "camera_0",
+      "microwave_0",
+      "microwave_1",
+      "washer_0"
+    ],
+    "question": "Is the camera turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "camera_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 142,
+    "question_type": "attribute",
+    "object_list": [
+      "jar_0",
+      "jar_1",
+      "jar_2",
+      "tablet_0",
+      "nightstand_0",
+      "mug_0",
+      "mug_1"
+    ],
+    "question": "Is the tablet dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "tablet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 143,
+    "question_type": "attribute",
+    "object_list": [
+      "shelf_0",
+      "vacuum_0",
+      "vacuum_1",
+      "vacuum_2",
+      "plate_0",
+      "plate_1",
+      "plate_2",
+      "remote_0"
+    ],
+    "question": "Is the shelf clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shelf_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 144,
+    "question_type": "attribute",
+    "object_list": [
+      "fan_0",
+      "sofa_0",
+      "sofa_1",
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "plate_0",
+      "countertop_0"
+    ],
+    "question": "Is the fan clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fan_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 145,
+    "question_type": "attribute",
+    "object_list": [
+      "dryer_0",
+      "dryer_1",
+      "dryer_2",
+      "router_0",
+      "toilet_0",
+      "toilet_1",
+      "toilet_2",
+      "toilet_3",
+      "thermostat_0"
+    ],
+    "question": "Is the thermostat turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "thermostat_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 146,
+    "question_type": "attribute",
+    "object_list": [
+      "basket_0",
+      "stool_0",
+      "stool_1",
+      "stool_2",
+      "stool_3",
+      "phone_0",
+      "camera_0",
+      "shower_0",
+      "box_0",
+      "freezer_0",
+      "freezer_1",
+      "freezer_2",
+      "freezer_3"
+    ],
+    "question": "Is the box clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "box_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 147,
+    "question_type": "attribute",
+    "object_list": [
+      "tray_0",
+      "bottle_0",
+      "bottle_1",
+      "carpet_0",
+      "remote_0",
+      "remote_1"
+    ],
+    "question": "Is the carpet dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "carpet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 148,
+    "question_type": "attribute",
+    "object_list": [
+      "box_0",
+      "fan_0",
+      "clock_0",
+      "clock_1",
+      "jar_0"
+    ],
+    "question": "Is the jar closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "jar_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 149,
+    "question_type": "attribute",
+    "object_list": [
+      "box_0",
+      "box_1",
+      "box_2",
+      "fridge_0",
+      "fridge_1",
+      "fridge_2",
+      "fridge_3",
+      "blanket_0",
+      "basket_0",
+      "stool_0"
+    ],
+    "question": "Is the blanket dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "blanket_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 150,
+    "question_type": "attribute",
+    "object_list": [
+      "speaker_0",
+      "bag_0",
+      "plant_0",
+      "laptop_0",
+      "laptop_1",
+      "laptop_2",
+      "laptop_3"
+    ],
+    "question": "Is the speaker clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "speaker_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 151,
+    "question_type": "attribute",
+    "object_list": [
+      "curtain_0",
+      "bottle_0",
+      "fan_0",
+      "fan_1",
+      "fan_2",
+      "fan_3",
+      "camera_0",
+      "table_0",
+      "shelf_0",
+      "bowl_0"
+    ],
+    "question": "Is the bottle open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bottle_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 152,
+    "question_type": "attribute",
+    "object_list": [
+      "mat_0",
+      "mat_1",
+      "mat_2",
+      "blender_0",
+      "monitor_0",
+      "drawer_0",
+      "dresser_0"
+    ],
+    "question": "Is the blender dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "blender_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 153,
+    "question_type": "attribute",
+    "object_list": [
+      "microwave_0",
+      "dryer_0",
+      "kettle_0",
+      "shower_0",
+      "projector_0",
+      "projector_1",
+      "projector_2",
+      "projector_3"
+    ],
+    "question": "Is the microwave open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 154,
+    "question_type": "attribute",
+    "object_list": [
+      "cabinet_0",
+      "shower_0",
+      "toilet_0",
+      "toilet_1",
+      "toilet_2",
+      "toilet_3",
+      "stool_0",
+      "stool_1",
+      "trashcan_0",
+      "desk_0"
+    ],
+    "question": "Is the cabinet open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cabinet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 155,
+    "question_type": "attribute",
+    "object_list": [
+      "sink_0",
+      "carpet_0",
+      "chair_0",
+      "chair_1",
+      "book_0"
+    ],
+    "question": "Is the carpet clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "carpet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 156,
+    "question_type": "attribute",
+    "object_list": [
+      "table_0",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "desk_3",
+      "vase_0",
+      "shelf_0",
+      "toilet_0",
+      "dishwasher_0"
+    ],
+    "question": "Is the dishwasher open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dishwasher_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 157,
+    "question_type": "attribute",
+    "object_list": [
+      "router_0",
+      "oven_0",
+      "drawer_0",
+      "drawer_1",
+      "pan_0",
+      "washer_0",
+      "radiator_0",
+      "box_0"
+    ],
+    "question": "Is the washer dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "washer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 158,
+    "question_type": "attribute",
+    "object_list": [
+      "dryer_0",
+      "radiator_0",
+      "radiator_1",
+      "floor_0",
+      "floor_1",
+      "floor_2",
+      "heater_0"
+    ],
+    "question": "Is the dryer clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dryer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 159,
+    "question_type": "attribute",
+    "object_list": [
+      "humidifier_0",
+      "humidifier_1",
+      "humidifier_2",
+      "humidifier_3",
+      "tv_0",
+      "cabinet_0",
+      "microwave_0",
+      "pot_0",
+      "pot_1",
+      "pot_2",
+      "pot_3",
+      "speaker_0"
+    ],
+    "question": "Is the microwave clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 160,
+    "question_type": "attribute",
+    "object_list": [
+      "washer_0",
+      "tray_0",
+      "tray_1",
+      "tray_2",
+      "stove_0",
+      "door_0"
+    ],
+    "question": "Is the washer turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "washer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 161,
+    "question_type": "attribute",
+    "object_list": [
+      "freezer_0",
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "bathtub_3",
+      "drawer_0",
+      "drawer_1",
+      "drawer_2",
+      "sink_0",
+      "pillow_0",
+      "plant_0"
+    ],
+    "question": "Is the pillow dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pillow_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 162,
+    "question_type": "attribute",
+    "object_list": [
+      "basket_0",
+      "projector_0",
+      "projector_1",
+      "router_0",
+      "blanket_0",
+      "light_0",
+      "radiator_0"
+    ],
+    "question": "Is the light dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "light_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 163,
+    "question_type": "attribute",
+    "object_list": [
+      "fridge_0",
+      "tray_0",
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "oven_3",
+      "dresser_0",
+      "fan_0",
+      "tablet_0",
+      "stove_0"
+    ],
+    "question": "Is the tray dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "tray_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 164,
+    "question_type": "attribute",
+    "object_list": [
+      "toaster_0",
+      "humidifier_0",
+      "speaker_0",
+      "door_0",
+      "phone_0",
+      "phone_1",
+      "phone_2",
+      "phone_3",
+      "microwave_0",
+      "mug_0"
+    ],
+    "question": "Is the door dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "door_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 165,
+    "question_type": "attribute",
+    "object_list": [
+      "mouse_0",
+      "wardrobe_0",
+      "box_0",
+      "shower_0",
+      "shower_1",
+      "shower_2",
+      "vacuum_0",
+      "vacuum_1",
+      "drawer_0"
+    ],
+    "question": "Is the mouse clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mouse_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 166,
+    "question_type": "attribute",
+    "object_list": [
+      "curtain_0",
+      "tablet_0",
+      "tablet_1",
+      "tablet_2",
+      "tablet_3",
+      "dresser_0",
+      "fridge_0"
+    ],
+    "question": "Is the dresser clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dresser_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 167,
+    "question_type": "attribute",
+    "object_list": [
+      "laptop_0",
+      "nightstand_0",
+      "cabinet_0",
+      "camera_0",
+      "camera_1",
+      "kettle_0"
+    ],
+    "question": "Is the laptop open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "laptop_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 168,
+    "question_type": "attribute",
+    "object_list": [
+      "toilet_0",
+      "book_0",
+      "tablet_0",
+      "shelf_0",
+      "shelf_1",
+      "shelf_2",
+      "shelf_3",
+      "blanket_0",
+      "cup_0",
+      "cup_1",
+      "cup_2",
+      "cup_3",
+      "jar_0"
+    ],
+    "question": "Is the toilet clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toilet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 169,
+    "question_type": "attribute",
+    "object_list": [
+      "shower_0",
+      "pot_0",
+      "pot_1",
+      "pot_2",
+      "pot_3",
+      "tablet_0",
+      "heater_0",
+      "microwave_0"
+    ],
+    "question": "Is the tablet turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "tablet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 170,
+    "question_type": "attribute",
+    "object_list": [
+      "oven_0",
+      "plant_0",
+      "plant_1",
+      "plant_2",
+      "keyboard_0",
+      "heater_0",
+      "vacuum_0",
+      "phone_0"
+    ],
+    "question": "Is the vacuum turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "vacuum_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 171,
+    "question_type": "attribute",
+    "object_list": [
+      "freezer_0",
+      "freezer_1",
+      "freezer_2",
+      "cabinet_0",
+      "plant_0",
+      "tv_0"
+    ],
+    "question": "Is the cabinet dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cabinet_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 172,
+    "question_type": "attribute",
+    "object_list": [
+      "cup_0",
+      "cup_1",
+      "cup_2",
+      "oven_0",
+      "toaster_0",
+      "blender_0",
+      "bed_0",
+      "laptop_0"
+    ],
+    "question": "Is the oven closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "oven_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 173,
+    "question_type": "attribute",
+    "object_list": [
+      "drawer_0",
+      "bathtub_0",
+      "tv_0",
+      "basket_0",
+      "curtain_0",
+      "curtain_1",
+      "router_0",
+      "fan_0",
+      "fan_1",
+      "fan_2"
+    ],
+    "question": "Is the basket dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "basket_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 174,
+    "question_type": "attribute",
+    "object_list": [
+      "humidifier_0",
+      "toaster_0",
+      "mirror_0",
+      "basket_0",
+      "cup_0",
+      "bowl_0",
+      "bowl_1",
+      "bowl_2",
+      "washer_0"
+    ],
+    "question": "Is the washer closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "washer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 175,
+    "question_type": "attribute",
+    "object_list": [
+      "printer_0",
+      "shelf_0",
+      "shelf_1",
+      "shelf_2",
+      "shelf_3",
+      "shower_0",
+      "mirror_0"
+    ],
+    "question": "Is the printer turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "printer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 176,
+    "question_type": "attribute",
+    "object_list": [
+      "vase_0",
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "tablet_0",
+      "tablet_1",
+      "tablet_2",
+      "tablet_3",
+      "speaker_0"
+    ],
+    "question": "Is the speaker dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "speaker_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 177,
+    "question_type": "attribute",
+    "object_list": [
+      "phone_0",
+      "phone_1",
+      "plant_0",
+      "plant_1",
+      "plant_2",
+      "heater_0",
+      "laptop_0",
+      "light_0",
+      "oven_0",
+      "blender_0"
+    ],
+    "question": "Is the laptop closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "laptop_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 178,
+    "question_type": "attribute",
+    "object_list": [
+      "pillow_0",
+      "camera_0",
+      "camera_1",
+      "book_0",
+      "tray_0"
+    ],
+    "question": "Is the book closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "book_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 179,
+    "question_type": "attribute",
+    "object_list": [
+      "drawer_0",
+      "washer_0",
+      "washer_1",
+      "washer_2",
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "projector_0"
+    ],
+    "question": "Is the drawer clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "drawer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 180,
+    "question_type": "attribute",
+    "object_list": [
+      "monitor_0",
+      "monitor_1",
+      "monitor_2",
+      "monitor_3",
+      "dryer_0",
+      "plate_0",
+      "fan_0",
+      "fan_1"
+    ],
+    "question": "Is the dryer open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dryer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 181,
+    "question_type": "attribute",
+    "object_list": [
+      "towel_0",
+      "bowl_0",
+      "bowl_1",
+      "bowl_2",
+      "bowl_3",
+      "sink_0",
+      "bed_0",
+      "countertop_0",
+      "countertop_1",
+      "countertop_2",
+      "window_0"
+    ],
+    "question": "Is the window closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "window_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 182,
+    "question_type": "attribute",
+    "object_list": [
+      "carpet_0",
+      "sink_0",
+      "suitcase_0",
+      "suitcase_1",
+      "thermostat_0",
+      "blender_0",
+      "washer_0",
+      "floor_0",
+      "floor_1",
+      "floor_2",
+      "floor_3"
+    ],
+    "question": "Is the blender turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "blender_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 183,
+    "question_type": "attribute",
+    "object_list": [
+      "door_0",
+      "printer_0",
+      "sofa_0",
+      "blanket_0",
+      "clock_0",
+      "table_0",
+      "table_1"
+    ],
+    "question": "Is the blanket clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "blanket_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 184,
+    "question_type": "attribute",
+    "object_list": [
+      "mug_0",
+      "mug_1",
+      "mug_2",
+      "mug_3",
+      "keyboard_0",
+      "tablet_0",
+      "tablet_1",
+      "lamp_0"
+    ],
+    "question": "Is the lamp turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "lamp_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 185,
+    "question_type": "attribute",
+    "object_list": [
+      "towel_0",
+      "oven_0",
+      "speaker_0",
+      "table_0",
+      "bowl_0",
+      "carpet_0",
+      "carpet_1",
+      "carpet_2",
+      "carpet_3",
+      "rug_0"
+    ],
+    "question": "Is the rug dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "rug_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 186,
+    "question_type": "attribute",
+    "object_list": [
+      "book_0",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "curtain_3",
+      "tablet_0",
+      "tablet_1",
+      "tablet_2",
+      "tablet_3",
+      "microwave_0",
+      "keyboard_0",
+      "closet_0",
+      "freezer_0"
+    ],
+    "question": "Is the keyboard clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "keyboard_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 187,
+    "question_type": "attribute",
+    "object_list": [
+      "router_0",
+      "window_0",
+      "heater_0",
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "cup_0",
+      "toaster_0",
+      "washer_0",
+      "washer_1",
+      "washer_2",
+      "washer_3"
+    ],
+    "question": "Is the heater turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "heater_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 188,
+    "question_type": "attribute",
+    "object_list": [
+      "door_0",
+      "door_1",
+      "door_2",
+      "door_3",
+      "light_0",
+      "oven_0",
+      "router_0",
+      "washer_0"
+    ],
+    "question": "Is the washer open?",
+    "answer": "need rendering",
+    "output": {
+      "to": "washer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 189,
+    "question_type": "attribute",
+    "object_list": [
+      "blender_0",
+      "door_0",
+      "shower_0",
+      "shower_1",
+      "shower_2",
+      "shower_3",
+      "closet_0",
+      "oven_0",
+      "oven_1",
+      "oven_2"
+    ],
+    "question": "Is the door clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "door_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 190,
+    "question_type": "attribute",
+    "object_list": [
+      "computer_0",
+      "computer_1",
+      "dryer_0",
+      "carpet_0",
+      "freezer_0",
+      "shower_0",
+      "door_0"
+    ],
+    "question": "Is the dryer closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dryer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 191,
+    "question_type": "attribute",
+    "object_list": [
+      "humidifier_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2",
+      "nightstand_3",
+      "keyboard_0",
+      "stove_0",
+      "bottle_0",
+      "mug_0",
+      "camera_0"
+    ],
+    "question": "Is the camera clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "camera_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 192,
+    "question_type": "attribute",
+    "object_list": [
+      "shower_0",
+      "clock_0",
+      "freezer_0",
+      "drawer_0",
+      "vacuum_0",
+      "vacuum_1",
+      "towel_0",
+      "towel_1",
+      "towel_2"
+    ],
+    "question": "Is the freezer closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "freezer_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 193,
+    "question_type": "attribute",
+    "object_list": [
+      "book_0",
+      "book_1",
+      "book_2",
+      "floor_0",
+      "floor_1",
+      "heater_0",
+      "door_0"
+    ],
+    "question": "Is the heater clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "heater_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 194,
+    "question_type": "attribute",
+    "object_list": [
+      "stove_0",
+      "lamp_0",
+      "cabinet_0",
+      "cabinet_1",
+      "box_0",
+      "pillow_0",
+      "mouse_0",
+      "door_0"
+    ],
+    "question": "Is the mouse dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mouse_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 195,
+    "question_type": "attribute",
+    "object_list": [
+      "bottle_0",
+      "bottle_1",
+      "bottle_2",
+      "bottle_3",
+      "projector_0",
+      "floor_0",
+      "floor_1",
+      "floor_2",
+      "fridge_0"
+    ],
+    "question": "Is the fridge closed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fridge_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 196,
+    "question_type": "attribute",
+    "object_list": [
+      "mouse_0",
+      "dresser_0",
+      "dresser_1",
+      "dresser_2",
+      "router_0",
+      "sofa_0",
+      "stove_0",
+      "keyboard_0",
+      "laptop_0",
+      "laptop_1",
+      "laptop_2",
+      "laptop_3"
+    ],
+    "question": "Is the router turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "router_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 197,
+    "question_type": "attribute",
+    "object_list": [
+      "floor_0",
+      "shower_0",
+      "cabinet_0",
+      "radiator_0",
+      "microwave_0",
+      "microwave_1",
+      "microwave_2",
+      "microwave_3",
+      "heater_0",
+      "toaster_0"
+    ],
+    "question": "Is the heater dirty?",
+    "answer": "need rendering",
+    "output": {
+      "to": "heater_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 198,
+    "question_type": "attribute",
+    "object_list": [
+      "countertop_0",
+      "countertop_1",
+      "countertop_2",
+      "countertop_3",
+      "projector_0",
+      "carpet_0",
+      "sofa_0",
+      "sofa_1",
+      "sofa_2",
+      "sofa_3"
+    ],
+    "question": "Is the projector clean?",
+    "answer": "need rendering",
+    "output": {
+      "to": "projector_0",
+      "from": "surround"
+    }
+  },
+  {
+    "id": 199,
+    "question_type": "attribute",
+    "object_list": [
+      "clock_0",
+      "clock_1",
+      "router_0",
+      "radiator_0",
+      "radio_0",
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "book_0",
+      "box_0"
+    ],
+    "question": "Is the radiator turned on?",
+    "answer": "need rendering",
+    "output": {
+      "to": "radiator_0",
+      "from": "surround"
+    }
+  }
+]

@@ -1,0 +1,6302 @@
+[
+  {
+    "scene_id": "FloorPlan201_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the bowl broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan202_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many paintings are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many light switches are in the room?",
+        "question_type": "count",
+        "answer": "1",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan203_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "7",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan204_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "7",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many vases are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the safe open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan205_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan206_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "15",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the cabinet open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many vases are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the bowl dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan207_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the cabinet open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "9",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many vases are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan208_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "8",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan209_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop turned on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many vases are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the floor lamp turned on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch turned on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan210_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "8",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many side tables are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop turned on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan211_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many vases are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan212_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many armchairs are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the laptop on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan213_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "12",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many armchairs are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan214_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the plate broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan215_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the bowl dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many vases are in the room?",
+        "question_type": "count",
+        "answer": "7",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan216_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many vases are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan217_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many cabinets are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many paintings are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan218_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "8",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the cellphone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan219_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many cabinets are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "5",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the safe open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the vase broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan220_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many sofas are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the candle on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan221_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan222_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many side tables are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many sofas are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan223_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the plate broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan224_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the cabinet open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan225_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many curtains are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan226_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "7",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many blinds are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan227_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many cabinets are in the room?",
+        "question_type": "count",
+        "answer": "8",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan228_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many side tables are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the plate clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the statue broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan229_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan230_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "5",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the floor lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many candles are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the plate dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan301_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "17",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the bowl broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan302_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Are the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many side tables are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the safe open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the bowl broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan303_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "5",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "13",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan304_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mirror broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the mug clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan305_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "5",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many posters are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the bowl broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan306_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "5",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Are the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many pencils are in the room?",
+        "question_type": "count",
+        "answer": "1",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the mirror broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan307_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "10",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Are the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan308_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the mirror broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the safe open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mug clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan309_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many armchairs are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the laundry hamper open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan310_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many cabinets are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan311_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "3",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many desk lamps are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the television on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan312_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "8",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan313_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Are the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "5",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan314_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "5",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Are the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many paintings are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan315_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "13",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many pencils are in the room?",
+        "question_type": "count",
+        "answer": "1",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Are the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan316_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many pencils are in the room?",
+        "question_type": "count",
+        "answer": "1",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan317_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "11",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many blinds are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the cell phone turned on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the safe open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan318_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "13",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many beds are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mug clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan319_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "10",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many pillows are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan320_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the laptop broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan321_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many desk lamps are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Are the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many pillows are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the cell phone turned on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch turned on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan322_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many cabinets are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "6",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan323_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "11",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many desk lamps are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the mirror broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the bowl broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the safe open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan324_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "10",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many blinds are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan325_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "20",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many cabinets are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the vase broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan326_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many chairs are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "14",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the bowl broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the cell phone on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the window broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan327_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "8",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many shelves are in the room?",
+        "question_type": "count",
+        "answer": "5",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the bowl clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror clean?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan328_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the drawer open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "How many blinds are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan329_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "4",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk lamp on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many windows are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the cell phone broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the mug dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan330_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed dirty?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "How many drawers are in the room?",
+        "question_type": "count",
+        "answer": "16",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop open?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 3,
+        "question": "Is the light switch on?",
+        "question_type": "attribute",
+        "answer": "yes",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 4,
+        "question": "How many desk lamps are in the room?",
+        "question_type": "count",
+        "answer": "2",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 5,
+        "question": "Is the bowl broken?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 6,
+        "question": "Is the mirror dirty?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 7,
+        "question": "Is the book open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 8,
+        "question": "Is the blinds open?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 9,
+        "question": "Is the cell phone on?",
+        "question_type": "attribute",
+        "answer": "no",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  }
+]

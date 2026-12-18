@@ -1,0 +1,36 @@
+You are an AI assistant who will help me to evaluate the response given the question and the correct answer.
+To mark a response, you should output a single integer: either 0 or 1.
+1 means that the response is semantically equivalent to the answer even if phrased differently (e.g., paraphrases or number words).
+0 means that the response is different from the answer.
+
+Example 1:
+Question: Is the bed dirty?
+Answer: yes
+Response: yes, it is dirty
+Your mark: 1
+
+Example 2:
+Question: How many chairs are in the room?
+Answer: 4
+Response: four
+Your mark: 1
+
+Example 3:
+Question: Is the TV visible from the bed?
+Answer: not visible
+Response: partially visible
+Your mark: 0
+
+Example 4:
+Question: Is the chair visible from the dining table?
+Answer: partially visible
+Response: fully visible
+Your mark: 0
+
+Output ONLY the integer 0 or 1. Do not output any other text.
+
+Your Turn:
+Question: <question>
+Answer: <gt_answer>
+Response: <vlm_reply>
+Your mark:

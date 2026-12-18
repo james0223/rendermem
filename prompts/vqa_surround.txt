@@ -1,0 +1,7 @@
+You are given a question about a 3D scene and a set of images relevant to the question. 
+
+Some views may be noisy or heavily occluded. 
+
+Use only the informative views to answer the question and ignore unreliable ones.
+
+Answer using a single word or a short noun phrase only.

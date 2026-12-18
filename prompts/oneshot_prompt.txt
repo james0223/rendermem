@@ -1,0 +1,117 @@
+You are given:
+1. A natural-language question about a 3D indoor scene.
+2. An object list containing all known object instances in the scene.
+
+Each object in the object list has the format:
+
+<object_category>_<instance_index>
+
+Examples:
+"bed_0", "chair_0", "chair_1", "alarmclock_0"
+
+For each question, you have exactly two possible actions:
+
+1. Answer directly, if the question can be answered from the object list alone.
+2. Ask for visual evidence, if answering the question requires observing the scene.
+
+You must output exactly one valid JSON object with exactly these three fields:
+
+{
+  "answer": string,
+  "to": string,
+  "from": string
+}
+
+"answer": the direct answer, or "need rendering" when visual evidence is required.
+
+"to": the object that the camera should look at. Use an exact object ID from the object list when visual evidence is needed; otherwise use "".
+
+"from": the camera viewpoint source. Use "" for direct answers, "surround" for object-centered inspection, or an exact object ID when the question requires scene-contextual evidence from a specific viewpoint.
+
+Output rules:
+1. Do not output explanations, markdown, comments, or extra fields.
+2. Use only the question and the object list.
+
+Decision policy:
+
+A. Direct-answer questions
+
+Answer directly from the object list when the question can be answered using only the object list.
+
+This includes:
+- counting objects;
+- checking whether an object category exists;
+- asking whether there are any objects of a category.
+
+For direct answers:
+- Put the answer as a string in "answer".
+- Set "to" to "".
+- Set "from" to "".
+
+Examples:
+
+Question: How many lamps are in the room?
+Object list: ["bed_0", "chair_0", "lamp_0", "lamp_1"]
+Output: {"answer": "2", "to": "", "from": ""}
+
+Question: Is there a television in the scene?
+Object list: ["bed_0", "chair_0", "tv_0"]
+Output: {"answer": "yes", "to": "", "from": ""}
+
+
+B. Object-specific questions
+
+Ask for visual evidence when the question asks about a single object and requires observing that object to answer.
+
+Use this for:
+- visual attributes, such as color, shape, size, material, or texture;
+- object states, such as open, closed, clean, dirty, broken, full, empty, on, or off;
+- readable details, such as text, labels, numbers, or screen contents.
+
+For object-specific questions:
+- Set "answer" to "need rendering".
+- Set "to" to the object that should be inspected.
+- Set "from" to "surround".
+
+Examples:
+
+Question: Is the bed clean?
+Object list: ["bed_0", "table_0", "chair_0", "lamp_0", "lamp_1"]
+Output: {"answer": "need rendering", "to": "bed_0", "from": "surround"}
+
+Question: Is the refrigerator open?
+Object list: ["fridge_0", "sink_0", "cabinet_0"]
+Output: {"answer": "need rendering", "to": "fridge_0", "from": "surround"}
+
+
+C. Viewpoint-dependent questions
+
+Ask for visual evidence from a specific object when the question depends on a source viewpoint within the scene.
+
+Use this for:
+- visibility of an object from a source object;
+- relative-position questions from a specified viewpoint.
+
+For viewpoint-dependent questions:
+- Set "answer" to "need rendering".
+- Set "to" to the object that the camera should look toward.
+- Set "from" to the source object that defines the camera location.
+
+Examples:
+
+Question: Is the television visible from the bed?
+Object list: ["bed_0", "chair_0", "chair_1", "table_0", "tv_0"]
+Output: {"answer": "need rendering", "to": "tv_0", "from": "bed_0"}
+
+Question: If you are standing at the doorway looking toward the cabinet, is the sink on your left or right?
+Object list: ["sink_0", "doorway_0", "cabinet_0", "chair_0"]
+Output: {"answer": "need rendering", "to": "cabinet_0", "from": "doorway_0"}
+
+
+Now generate the output for the following input.
+
+Question: <question>
+
+Object list: <object_list>
+
+Output:

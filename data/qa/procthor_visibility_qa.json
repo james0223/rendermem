@@ -1,0 +1,2102 @@
+[
+  {
+    "scene_id": "5",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the garbage bag visible from the door?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the stool visible from the sofa?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the garbage can visible from the door?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "6",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the toilet visible from the bed?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the armchair visible from the toilet?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the armchair visible from the vase?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "9",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the cart visible from the television?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the dog bed?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the fridge visible from the cart?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "11",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the house plant visible from the stool?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the stool visible from the sofa?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the fridge visible from the house plant?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "14",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the garbage can visible from the toaster?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the door?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the pillow visible from the door?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "26",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the toilet visible from the sink?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the laptop visible from the basketball?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the sink visible from the statue?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "30",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the toilet visible from the teddy bear?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the window visible from the bed?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the window visible from the basketball?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "33",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the sofa visible from the toaster?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the window visible from the sofa?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "36",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the toilet visible from the garbage can?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the sink visible from the bed?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the basketball visible from the chair?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "44",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the desk lamp visible from the bed?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the toilet visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the sink visible from the chair?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "60",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the tennis racket visible from the dog bed?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the toilet visible from the sink?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the armchair visible from the sink?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "64",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the cart visible from the fridge?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the garbage can visible from the sofa?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the door visible from the television?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "66",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the desk lamp visible from the pillow?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the book?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the bed visible from the desk lamp?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "68",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the toilet visible from the teddy bear?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the toilet visible from the basketball?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the teddy bear visible from the box?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "74",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the pillow visible from the armchair?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the sofa visible from the toaster?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the floor lamp visible from the television?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "76",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the garbage can visible from the house plant?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the fridge visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the house plant visible from the box?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "79",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the armchair visible from the statue?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the floor lamp visible from the window?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the basketball visible from the window?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "81",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the sink visible from the laptop?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the pillow visible from the house plant?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the sink visible from the alarm clock?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "85",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the floor lamp visible from the chair?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the chair visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the sofa visible from the fridge?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "88",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the tennis racket visible from the dog bed?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the teddy bear visible from the dog bed?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the toilet visible from the mug?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "91",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the pillow visible from the fridge?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the window visible from the coffee machine?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the garbage can visible from the fridge?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "97",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the coffee machine?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the door visible from the toaster?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the fridge visible from the pillow?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "103",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the coffee machine?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the fridge visible from the garbage bag?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the door visible from the desk lamp?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "107",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the fridge?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the stool visible from the television?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the fridge visible from the stool?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "110",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the laptop visible from the box?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the fridge visible from the countertop?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the sofa visible from the stool?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "111",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the fridge?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the book visible from the pillow?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the television visible from the door?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "117",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the sink visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the teddy bear visible from the desk?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the desk visible from the house plant?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "124",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the television visible from the fridge?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the fridge visible from the safe?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the house plant visible from the pan?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "126",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the window visible from the sink?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the basketball?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the baseball bat visible from the box?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "128",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the sofa visible from the toaster?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the sofa visible from the window?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the garbage bag visible from the door?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "139",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the basketball visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the toilet visible from the painting?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the bed visible from the mug?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "140",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the basketball visible from the baseball bat?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the sink?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the toilet visible from the sink?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "141",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the stool visible from the sofa?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the stool?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the television visible from the armchair?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "144",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the window visible from the cart?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the laptop visible from the door?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the garbage bag visible from the window?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "150",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the window visible from the toilet?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the baseball bat visible from the pillow?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop visible from the toilet?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "153",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the window visible from the house plant?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the window visible from the stool?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the window visible from the fridge?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "155",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the sofa?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the window visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the window visible from the safe?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "159",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the sofa visible from the fridge?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the garbage can?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the sofa visible from the box?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "161",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the armchair visible from the pillow?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the tennis racket visible from the dog bed?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the armchair visible from the chair?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "165",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the dining table visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the bed visible from the teddy bear?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the teddy bear visible from the laptop?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "166",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the toilet visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the sink visible from the box?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the basketball visible from the box?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "174",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the floor lamp visible from the basketball?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the armchair visible from the sink?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the basketball visible from the box?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "189",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the garbage bag visible from the sofa?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the cart visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the fridge visible from the garbage bag?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "191",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the fridge visible from the sofa?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the fridge visible from the coffee machine?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the chair visible from the sofa?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "197",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the window visible from the floor lamp?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the window visible from the basketball?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the bed visible from the window?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "202",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the armchair visible from the basketball?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the floor lamp visible from the laptop?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the sink visible from the plunger?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "214",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the teddy bear visible from the basketball?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the teddy bear visible from the vase?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the sink visible from the plunger?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "215",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the toilet visible from the plunger?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the garbage can visible from the house plant?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop visible from the sink?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "224",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the sofa?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the television visible from the garbage bag?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the television visible from the fridge?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "230",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the pillow visible from the dog bed?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the toilet visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the window visible from the house plant?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "234",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the floor lamp?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the pillow visible from the fridge?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the television visible from the door?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "240",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the box visible from the sink?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the bed visible from the house plant?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the box visible from the garbage can?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "244",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the coffee machine?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the door visible from the fridge?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Are the boots visible from the TV stand?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "245",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the fridge visible from the house plant?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the fridge visible from the bread?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the box visible from the television?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "252",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the door visible from the fridge?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the floor lamp visible from the door?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the door visible from the stool?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "258",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the dining table visible from the fridge?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the fridge visible from the apple?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the TV stand visible from the cell phone?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "259",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the house plant visible from the alarm clock?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the toilet visible from the baseball bat?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the pillow visible from the box?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "266",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the window visible from the box?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the garbage bag visible from the box?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the laptop visible from the box?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "275",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the sofa visible from the coffee machine?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the fridge visible from the pillow?",
+        "answer": "no",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the dining table visible from the stool?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "278",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "Is the bed visible from the plunger?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "Is the bed visible from the basketball?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "Is the baseball bat visible from the alarm clock?",
+        "answer": "yes",
+        "question_type": "visibility",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,2102 @@
+[
+  {
+    "scene_id": "FloorPlan201_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the desk lamp looking toward the floor lamp, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the tv looking toward the curtains, is the sofa on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the vase looking toward the coffee table, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan202_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the floor lamp looking toward the sofa, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the shelf looking toward the tv, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the window looking toward the garbage can, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan203_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the armchair looking toward the house plant, is the sofa on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the house plant looking toward the laptop, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the television looking toward the armchair, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan204_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the armchair looking toward the floor lamp, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the garbage can looking toward the television, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the television looking toward the watering can, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan205_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the curtains looking toward the box, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the desk lamp looking toward the box, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the window looking toward the sofa, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan206_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the armchair looking toward the floor lamp, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the armchair looking toward the sofa, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the floor lamp looking toward the bowl, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan207_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the window looking toward the garbage can, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the window looking toward the tv stand, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the floor lamp looking toward the window, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan208_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the vase looking toward the light switch, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the tv stand looking toward the pillow, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the floor lamp looking toward the tv stand, is the remote control on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan209_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the laptop looking toward the statue, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the mirror looking toward the dresser, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the coffee table looking toward the house plant, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan210_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the box looking toward the floor lamp, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the desk lamp looking toward the armchair, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the floor lamp looking toward the tv, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan211_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the armchair looking toward the pillow, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the drawer looking toward the tv, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the floor lamp looking toward the armchair, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan212_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the box looking toward the painting, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the box looking toward the floor lamp, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the box looking toward the sofa, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan213_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the television looking toward the coffee table, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the sofa looking toward the box, is the statue on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the house plant looking toward the light switch, is the sofa on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan214_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the garbage can looking toward the laptop, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the floor lamp looking toward the box, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the laptop looking toward the house plant, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan215_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the mirror looking toward the window, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the sofa looking toward the tv, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the pillow looking toward the box, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan216_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the floor lamp looking toward the house plant, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the tv looking toward the desk lamp, is the laptop on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the desk lamp looking toward the tissue box, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan217_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the box looking toward the house plant, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the floor lamp, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the pillow looking toward the statue, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan218_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the box looking toward the desk lamp, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the statue looking toward the floor lamp, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the tv looking toward the pillow, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan219_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the armchair looking toward the box, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the house plant looking toward the laptop, is the armchair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the sofa looking toward the tv, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan220_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the armchair looking toward the box, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the chair looking toward the house plant, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the floor lamp looking toward the tv, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan221_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the box looking toward the side table, is the armchair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the curtains looking toward the floor lamp, is the sofa on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the floor lamp looking toward the garbage can, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan222_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the floor lamp looking toward the laptop, is the remote control on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the statue looking toward the pillow, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the floor lamp looking toward the box, is the window on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan223_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the house plant looking toward the floor lamp, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the tv, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the tv looking toward the coffee table, is the sofa on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan224_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the armchair looking toward the light switch, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the tv looking toward the garbage can, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the light switch looking toward the armchair, is the sofa on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan225_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the chair looking toward the box, is the armchair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the chair looking toward the painting, is the armchair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the desk lamp looking toward the house plant, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan226_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the light switch looking toward the garbage can, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the painting looking toward the tv, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the television looking toward the box, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan227_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the floor lamp looking toward the garbage can, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the floor lamp looking toward the house plant, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the house plant looking toward the light switch, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan228_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the box looking toward the house plant, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the dining table looking toward the floor lamp, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the vase looking toward the statue, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan229_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the desk looking toward the coffee table, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the laptop looking toward the armchair, is the floor lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the pillow looking toward the floor lamp, is the armchair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan230_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the light switch looking toward the laptop, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the tv, is the sofa on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the pillow, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan301_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the dog bed, is the basketball on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the dog bed looking toward the garbage can, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the window looking toward the baseball bat, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan302_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the blinds looking toward the desk lamp, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the mirror looking toward the alarm clock, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the bed, is the alarm clock on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan303_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the bed looking toward the box, is the tennis racket on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the poster looking toward the dumbbell, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the poster looking toward the garbage can, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan304_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the blinds looking toward the bed, is the basketball on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the mirror looking toward the desk, is the basketball on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the light switch looking toward the window, is the desk on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan305_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the baseball bat looking toward the pillow, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the mirror looking toward the box, is the baseball bat on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the desk, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan306_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the teddy bear looking toward the laptop, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the mirror looking toward the desk lamp, is the teddy bear on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the blinds looking toward the light switch, is the pillow on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan307_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the laptop, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the pillow looking toward the painting, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the pillow looking toward the television, is the desk on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan308_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the basketball, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the garbage can looking toward the light switch, is the basketball on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the laptop, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan309_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the light switch looking toward the laundry hamper, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the mirror looking toward the desk lamp, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the tv looking toward the light switch, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan310_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the window, is the poster on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the chair looking toward the alarm clock, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the desk looking toward the pillow, is the alarm clock on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan311_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the blinds looking toward the desk, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the desk, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the alarm clock, is the tv on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan312_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the laptop looking toward the alarm clock, is the basketball on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the laptop looking toward the basketball, is the desk on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the bed, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan313_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the bed, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the box looking toward the baseball bat, is the teddy bear on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the window looking toward the garbage can, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan314_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the desk lamp, is the laptop on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the chair, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the side table looking toward the light switch, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan315_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the blinds looking toward the light switch, is the teddy bear on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the baseball bat, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the laptop, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan316_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the blinds, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the baseball bat looking toward the box, is the chair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the box looking toward the light switch, is the baseball bat on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan317_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the box looking toward the poster, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the laptop looking toward the desk lamp, is the poster on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the light switch looking toward the laundry hamper, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan318_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the armchair, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the armchair looking toward the box, is the tennis racket on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the box looking toward the desk lamp, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan319_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the bed, is the basketball on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the mirror, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the statue looking toward the garbage can, is the house plant on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan320_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the alarm clock looking toward the garbage can, is the basketball on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the mirror looking toward the chair, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the light switch looking toward the pillow, is the chair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan321_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the light switch looking toward the window, is the armchair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the laptop looking toward the mirror, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the alarm clock looking toward the armchair, is the window on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan322_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the mirror looking toward the window, is the painting on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the painting looking toward the alarm clock, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the window looking toward the light switch, is the laptop on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan323_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the dresser looking toward the light switch, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the teddy bear looking toward the desk, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the chair, is the sofa on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan324_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the desk lamp looking toward the alarm clock, is the baseball bat on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the laptop looking toward the vacuum cleaner, is the alarm clock on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the light switch looking toward the shelving unit, is the laptop on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan325_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the laptop looking toward the light switch, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the laptop looking toward the mirror, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the desk lamp looking toward the laptop, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan326_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the mirror looking toward the tennis racket, is the teddy bear on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the alarm clock, is the teddy bear on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the garbage can looking toward the teddy bear, is the tennis racket on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan327_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the baseball bat looking toward the desk lamp, is the chair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the basketball, is the chair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the light switch looking toward the desk, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan328_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the garbage can looking toward the house plant, is the teddy bear on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the alarm clock, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the drawer, is the chair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan329_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the desk lamp looking toward the garbage can, is the box on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the light switch looking toward the bed, is the desk lamp on your left or right?",
+        "question_type": "relative_position",
+        "answer": "left",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the mirror looking toward the desk lamp, is the bed on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "FloorPlan330_physics",
+    "qa_pairs": [
+      {
+        "id": 0,
+        "question": "If you are standing at the armchair looking toward the mirror, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 1,
+        "question": "If you are standing at the blinds looking toward the light switch, is the armchair on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      },
+      {
+        "id": 2,
+        "question": "If you are standing at the light switch looking toward the statue, is the garbage can on your left or right?",
+        "question_type": "relative_position",
+        "answer": "right",
+        "action": {
+          "interaction": "none",
+          "object": "none"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+model:
+  path: "Qwen/Qwen2.5-VL-7B-Instruct"
+
+data:
+  val_ratio: 0.1 # Held-out fraction per question type
+  max_length: 2048
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+
+train:
+  epochs: 10 # Ceiling; early stopping usually ends training sooner
+  batch_size: 5
+  grad_accum: 8 # Effective batch size = batch_size * grad_accum
+  lr: 1.0e-4
+  lr_scheduler: "cosine"
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  gradient_checkpointing: true
+  logging_steps: 5
+  early_stopping:
+    enabled: true # Stop when val loss stops improving; best checkpoint is restored at the end
+    patience: 3 # Epochs without val-loss improvement before stopping
+    threshold: 0.0 # Minimum val-loss improvement to reset patience
+
+save:
+  output_dir: "checkpoints"
+  save_total_limit: 1
+
+seed: 42

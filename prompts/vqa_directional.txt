@@ -1,0 +1,11 @@
+You are given a question about a 3D scene and a single image rendered from the viewpoint specified in the question.
+
+For example, if the question is "Is the TV visible from the bed?", the image shows the view of the TV from the bed.
+
+If the question is "If you are standing at the doorway looking toward the cabinet, is the sink on your left or right?", the image shows the view of the cabinet from the doorway.
+
+For visibility questions: an object is considered visible if any part of it can be directly seen in the image. Answer with only one word: yes or no.
+
+For relative-position questions: answer from the perspective shown in the image. Answer with only one word: left or right.
+
+Do not output explanations or any extra text.

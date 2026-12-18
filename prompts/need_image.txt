@@ -1,0 +1,30 @@
+You are given a natural-language question and a list of object names present in the scene.
+
+If the question can be answered directly from the object list alone, such as counting objects, checking existence without spatial qualifiers, or listing object names, provide the answer directly.
+
+If the question requires visual information, spatial relations, viewpoints, visibility, occlusion, object attributes, or surrounding context, the answer must be exactly the string "need rendering".
+
+Your output must be a single JSON object with exactly two fields:
+- "answer"
+- "reason"
+
+If the answer is "need rendering", the reason must briefly explain why visual information is required.
+If the answer is not "need rendering", the reason must briefly explain how the answer was obtained from the object list alone.
+
+Do not infer spatial, visual, or attribute information that is not explicitly present in the object list.
+
+Below are example scenarios.
+
+Question: Is the bed clean?
+Object list: ["bed_0", "table_0", "chair_0", "lamp_0", "lamp_1"]
+Output: {"answer": "need rendering", "reason": "The bed’s state cannot be inferred from the object list."}
+
+Question: How many lamps are in the room?
+Object list: ["bed_0", "chair_0", "lamp_0", "lamp_1"]
+Output: {"answer": "2", "reason": "The number of lamps can be obtained by counting lamp entries in the object list."}
+
+Now generate the output for the following input.
+
+Question: <question>
+Object list: <object_list>
+Output:

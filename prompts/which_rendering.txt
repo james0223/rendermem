@@ -1,0 +1,26 @@
+Your task is to decide which rendering mode is required to answer the question.
+
+Choose exactly one of the following rendering modes:
+- "object-specific": use when the question asks about the attributes of an object.
+- "viewpoint-dependent": use when a view from one object to the other is required to answer the question.
+
+Present your answer as a JSON object with exactly two fields:
+- "mode": must be exactly one of the strings "object-specific" or "viewpoint-dependent".
+- "reason": a brief explanation of why this rendering mode is required.
+
+Examples:
+Question: Is the book open?
+Output: {"mode": "object-specific", "reason": "The question asks whether the book is open."}
+
+Question: Is the television visible from the bed?
+Output: {"mode": "viewpoint-dependent", "reason": "The question depends on visibility of an object from the viewpoint of the other object."}
+
+Question: If you are standing at the doorway looking toward the cabinet, is the sink on your left or right?
+Output: {"mode": "viewpoint-dependent", "reason": "I need a view of the cabinet from the doorway to inspect the sink's relative position."}
+
+Output only the JSON object, with no extra text.
+
+Now generate the output for the following input.
+
+Question: <question>
+Output:

@@ -1,0 +1,4297 @@
+[
+  {
+    "id": 0,
+    "question_type": "visibility",
+    "object_list": [
+      "bookshelf_0",
+      "bed_0",
+      "blender_0",
+      "dehumidifier_0",
+      "vase_0",
+      "cupboard_0",
+      "barstool_0",
+      "barstool_1",
+      "barstool_2",
+      "barstool_3"
+    ],
+    "question": "Is the dehumidifier visible from the vase?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dehumidifier_0",
+      "from": "vase_0"
+    }
+  },
+  {
+    "id": 1,
+    "question_type": "visibility",
+    "object_list": [
+      "coatrack_0",
+      "coatrack_1",
+      "frame_0",
+      "keyboard_0",
+      "tv_0",
+      "desk_0",
+      "bathtub_0"
+    ],
+    "question": "Is the desk visible from the tv?",
+    "answer": "need rendering",
+    "output": {
+      "to": "desk_0",
+      "from": "tv_0"
+    }
+  },
+  {
+    "id": 2,
+    "question_type": "visibility",
+    "object_list": [
+      "bed_0",
+      "frame_0",
+      "frame_1",
+      "ottoman_0",
+      "freezer_0",
+      "bathtub_0"
+    ],
+    "question": "Is the bed visible from the bathtub?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bed_0",
+      "from": "bathtub_0"
+    }
+  },
+  {
+    "id": 3,
+    "question_type": "visibility",
+    "object_list": [
+      "rug_0",
+      "rug_1",
+      "candle_0",
+      "broom_0",
+      "cupboard_0",
+      "cupboard_1",
+      "alarmclock_0"
+    ],
+    "question": "Is the broom visible from the candle?",
+    "answer": "need rendering",
+    "output": {
+      "to": "broom_0",
+      "from": "candle_0"
+    }
+  },
+  {
+    "id": 4,
+    "question_type": "visibility",
+    "object_list": [
+      "chair_0",
+      "console_0",
+      "shoerack_0",
+      "shoerack_1",
+      "shoerack_2",
+      "shoerack_3",
+      "router_0",
+      "printer_0"
+    ],
+    "question": "Is the chair visible from the console?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 5,
+    "question_type": "visibility",
+    "object_list": [
+      "dehumidifier_0",
+      "washer_0",
+      "radiator_0",
+      "dresser_0",
+      "soap_0",
+      "shower_0",
+      "shower_1",
+      "shower_2"
+    ],
+    "question": "Is the soap visible from the dresser?",
+    "answer": "need rendering",
+    "output": {
+      "to": "soap_0",
+      "from": "dresser_0"
+    }
+  },
+  {
+    "id": 6,
+    "question_type": "visibility",
+    "object_list": [
+      "speaker_0",
+      "speaker_1",
+      "speaker_2",
+      "chair_0",
+      "crib_0",
+      "bookshelf_0",
+      "bookshelf_1",
+      "doormat_0"
+    ],
+    "question": "Is the chair visible from the doormat?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "doormat_0"
+    }
+  },
+  {
+    "id": 7,
+    "question_type": "visibility",
+    "object_list": [
+      "table_0",
+      "refrigerator_0",
+      "cupboard_0",
+      "alarmclock_0",
+      "alarmclock_1",
+      "alarmclock_2",
+      "alarmclock_3",
+      "tv_0",
+      "tv_1",
+      "tv_2"
+    ],
+    "question": "Is the cupboard visible from the refrigerator?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cupboard_0",
+      "from": "refrigerator_0"
+    }
+  },
+  {
+    "id": 8,
+    "question_type": "visibility",
+    "object_list": [
+      "cabinet_0",
+      "humidifier_0",
+      "hutch_0",
+      "painting_0",
+      "airpurifier_0",
+      "airpurifier_1",
+      "speaker_0"
+    ],
+    "question": "Is the humidifier visible from the speaker?",
+    "answer": "need rendering",
+    "output": {
+      "to": "humidifier_0",
+      "from": "speaker_0"
+    }
+  },
+  {
+    "id": 9,
+    "question_type": "visibility",
+    "object_list": [
+      "nightstand_0",
+      "printer_0",
+      "bookshelf_0",
+      "bookshelf_1",
+      "bookshelf_2",
+      "router_0",
+      "soap_0",
+      "doormat_0"
+    ],
+    "question": "Is the router visible from the doormat?",
+    "answer": "need rendering",
+    "output": {
+      "to": "router_0",
+      "from": "doormat_0"
+    }
+  },
+  {
+    "id": 10,
+    "question_type": "visibility",
+    "object_list": [
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "laundrybasket_0",
+      "bed_0",
+      "piano_0",
+      "safe_0",
+      "safe_1",
+      "safe_2",
+      "safe_3"
+    ],
+    "question": "Is the piano visible from the laundry basket?",
+    "answer": "need rendering",
+    "output": {
+      "to": "piano_0",
+      "from": "laundrybasket_0"
+    }
+  },
+  {
+    "id": 11,
+    "question_type": "visibility",
+    "object_list": [
+      "basket_0",
+      "monitor_0",
+      "radiator_0",
+      "drawer_0",
+      "console_0",
+      "console_1",
+      "console_2",
+      "console_3"
+    ],
+    "question": "Is the drawer visible from the basket?",
+    "answer": "need rendering",
+    "output": {
+      "to": "drawer_0",
+      "from": "basket_0"
+    }
+  },
+  {
+    "id": 12,
+    "question_type": "visibility",
+    "object_list": [
+      "bin_0",
+      "bin_1",
+      "bin_2",
+      "bin_3",
+      "router_0",
+      "router_1",
+      "router_2",
+      "router_3",
+      "shower_0",
+      "drawer_0",
+      "coatrack_0"
+    ],
+    "question": "Is the coat rack visible from the shower?",
+    "answer": "need rendering",
+    "output": {
+      "to": "coatrack_0",
+      "from": "shower_0"
+    }
+  },
+  {
+    "id": 13,
+    "question_type": "visibility",
+    "object_list": [
+      "floorlamp_0",
+      "dehumidifier_0",
+      "dehumidifier_1",
+      "dehumidifier_2",
+      "dehumidifier_3",
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "bathtub_3",
+      "mirror_0",
+      "shower_0"
+    ],
+    "question": "Is the floor lamp visible from the shower?",
+    "answer": "need rendering",
+    "output": {
+      "to": "floorlamp_0",
+      "from": "shower_0"
+    }
+  },
+  {
+    "id": 14,
+    "question_type": "visibility",
+    "object_list": [
+      "bin_0",
+      "basket_0",
+      "basket_1",
+      "basket_2",
+      "basket_3",
+      "microwave_0",
+      "houseplant_0",
+      "heater_0",
+      "bed_0",
+      "mat_0",
+      "playmat_0"
+    ],
+    "question": "Is the microwave visible from the houseplant?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "houseplant_0"
+    }
+  },
+  {
+    "id": 15,
+    "question_type": "visibility",
+    "object_list": [
+      "stool_0",
+      "soap_0",
+      "blanket_0",
+      "laptop_0",
+      "router_0",
+      "microwave_0",
+      "microwave_1",
+      "microwave_2",
+      "oven_0",
+      "printer_0",
+      "printer_1",
+      "printer_2"
+    ],
+    "question": "Is the stool visible from the laptop?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stool_0",
+      "from": "laptop_0"
+    }
+  },
+  {
+    "id": 16,
+    "question_type": "visibility",
+    "object_list": [
+      "fan_0",
+      "washer_0",
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "stool_0",
+      "humidifier_0",
+      "guitar_0",
+      "laundrybasket_0",
+      "cupboard_0",
+      "cupboard_1"
+    ],
+    "question": "Is the humidifier visible from the fan?",
+    "answer": "need rendering",
+    "output": {
+      "to": "humidifier_0",
+      "from": "fan_0"
+    }
+  },
+  {
+    "id": 17,
+    "question_type": "visibility",
+    "object_list": [
+      "plant_0",
+      "toilet_0",
+      "dishwasher_0",
+      "scale_0",
+      "frame_0",
+      "alarmclock_0",
+      "alarmclock_1",
+      "projector_0"
+    ],
+    "question": "Is the scale visible from the frame?",
+    "answer": "need rendering",
+    "output": {
+      "to": "scale_0",
+      "from": "frame_0"
+    }
+  },
+  {
+    "id": 18,
+    "question_type": "visibility",
+    "object_list": [
+      "sofa_0",
+      "router_0",
+      "painting_0",
+      "houseplant_0",
+      "houseplant_1",
+      "houseplant_2",
+      "houseplant_3",
+      "floorlamp_0",
+      "vase_0",
+      "shelf_0"
+    ],
+    "question": "Is the floor lamp visible from the shelf?",
+    "answer": "need rendering",
+    "output": {
+      "to": "floorlamp_0",
+      "from": "shelf_0"
+    }
+  },
+  {
+    "id": 19,
+    "question_type": "visibility",
+    "object_list": [
+      "scale_0",
+      "bench_0",
+      "radiator_0",
+      "radiator_1",
+      "radiator_2",
+      "radiator_3",
+      "humidifier_0",
+      "ceilinglamp_0",
+      "bookcase_0",
+      "microwave_0",
+      "cupboard_0"
+    ],
+    "question": "Is the cupboard visible from the scale?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cupboard_0",
+      "from": "scale_0"
+    }
+  },
+  {
+    "id": 20,
+    "question_type": "visibility",
+    "object_list": [
+      "sink_0",
+      "sink_1",
+      "sink_2",
+      "sink_3",
+      "speaker_0",
+      "chair_0",
+      "monitor_0",
+      "wardrobe_0"
+    ],
+    "question": "Is the wardrobe visible from the monitor?",
+    "answer": "need rendering",
+    "output": {
+      "to": "wardrobe_0",
+      "from": "monitor_0"
+    }
+  },
+  {
+    "id": 21,
+    "question_type": "visibility",
+    "object_list": [
+      "sink_0",
+      "toothbrush_0",
+      "toothbrush_1",
+      "toothbrush_2",
+      "diningtable_0",
+      "houseplant_0",
+      "houseplant_1",
+      "houseplant_2",
+      "houseplant_3",
+      "oven_0",
+      "shoerack_0",
+      "chair_0"
+    ],
+    "question": "Is the oven visible from the shoe rack?",
+    "answer": "need rendering",
+    "output": {
+      "to": "oven_0",
+      "from": "shoerack_0"
+    }
+  },
+  {
+    "id": 22,
+    "question_type": "visibility",
+    "object_list": [
+      "kettle_0",
+      "kettle_1",
+      "plant_0",
+      "plant_1",
+      "plant_2",
+      "plant_3",
+      "crib_0",
+      "radiator_0",
+      "bed_0"
+    ],
+    "question": "Is the bed visible from the crib?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bed_0",
+      "from": "crib_0"
+    }
+  },
+  {
+    "id": 23,
+    "question_type": "visibility",
+    "object_list": [
+      "barstool_0",
+      "barstool_1",
+      "barstool_2",
+      "barstool_3",
+      "dresser_0",
+      "trashcan_0",
+      "diningtable_0",
+      "diningtable_1",
+      "cupboard_0",
+      "dishwasher_0"
+    ],
+    "question": "Is the trash can visible from the cupboard?",
+    "answer": "need rendering",
+    "output": {
+      "to": "trashcan_0",
+      "from": "cupboard_0"
+    }
+  },
+  {
+    "id": 24,
+    "question_type": "visibility",
+    "object_list": [
+      "candle_0",
+      "bed_0",
+      "bed_1",
+      "microwave_0",
+      "scale_0",
+      "radiator_0",
+      "crib_0",
+      "tv_0",
+      "coatrack_0"
+    ],
+    "question": "Is the microwave visible from the radiator?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "radiator_0"
+    }
+  },
+  {
+    "id": 25,
+    "question_type": "visibility",
+    "object_list": [
+      "hamper_0",
+      "door_0",
+      "nightstand_0",
+      "scale_0",
+      "scale_1",
+      "airpurifier_0",
+      "soap_0",
+      "piano_0"
+    ],
+    "question": "Is the air purifier visible from the piano?",
+    "answer": "need rendering",
+    "output": {
+      "to": "airpurifier_0",
+      "from": "piano_0"
+    }
+  },
+  {
+    "id": 26,
+    "question_type": "visibility",
+    "object_list": [
+      "coffeetable_0",
+      "coffeetable_1",
+      "fireplace_0",
+      "sideboard_0",
+      "sideboard_1",
+      "sideboard_2",
+      "sideboard_3",
+      "sink_0",
+      "bookshelf_0",
+      "desk_0",
+      "mat_0"
+    ],
+    "question": "Is the bookshelf visible from the mat?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bookshelf_0",
+      "from": "mat_0"
+    }
+  },
+  {
+    "id": 27,
+    "question_type": "visibility",
+    "object_list": [
+      "fan_0",
+      "vase_0",
+      "vase_1",
+      "vase_2",
+      "vase_3",
+      "blanket_0",
+      "blanket_1",
+      "blanket_2",
+      "blanket_3",
+      "ottoman_0",
+      "fireplace_0",
+      "bin_0"
+    ],
+    "question": "Is the bin visible from the fireplace?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bin_0",
+      "from": "fireplace_0"
+    }
+  },
+  {
+    "id": 28,
+    "question_type": "visibility",
+    "object_list": [
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "blender_3",
+      "shelf_0",
+      "sink_0",
+      "printer_0",
+      "table_0",
+      "console_0",
+      "counter_0"
+    ],
+    "question": "Is the printer visible from the table?",
+    "answer": "need rendering",
+    "output": {
+      "to": "printer_0",
+      "from": "table_0"
+    }
+  },
+  {
+    "id": 29,
+    "question_type": "visibility",
+    "object_list": [
+      "coffeetable_0",
+      "houseplant_0",
+      "nightstand_0",
+      "shower_0",
+      "chandelier_0",
+      "chandelier_1"
+    ],
+    "question": "Is the shower visible from the houseplant?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shower_0",
+      "from": "houseplant_0"
+    }
+  },
+  {
+    "id": 30,
+    "question_type": "visibility",
+    "object_list": [
+      "bin_0",
+      "refrigerator_0",
+      "refrigerator_1",
+      "stool_0",
+      "bathtub_0",
+      "broom_0"
+    ],
+    "question": "Is the bathtub visible from the stool?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bathtub_0",
+      "from": "stool_0"
+    }
+  },
+  {
+    "id": 31,
+    "question_type": "visibility",
+    "object_list": [
+      "shower_0",
+      "shower_1",
+      "sink_0",
+      "laundrybasket_0",
+      "safe_0",
+      "safe_1",
+      "safe_2",
+      "soap_0"
+    ],
+    "question": "Is the sink visible from the laundry basket?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sink_0",
+      "from": "laundrybasket_0"
+    }
+  },
+  {
+    "id": 32,
+    "question_type": "visibility",
+    "object_list": [
+      "bed_0",
+      "bed_1",
+      "bed_2",
+      "bed_3",
+      "ottoman_0",
+      "laptop_0",
+      "plant_0",
+      "humidifier_0",
+      "chair_0",
+      "printer_0"
+    ],
+    "question": "Is the chair visible from the ottoman?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "ottoman_0"
+    }
+  },
+  {
+    "id": 33,
+    "question_type": "visibility",
+    "object_list": [
+      "chandelier_0",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "curtain_3",
+      "keyboard_0",
+      "mat_0",
+      "vase_0",
+      "oven_0",
+      "oven_1"
+    ],
+    "question": "Is the mat visible from the keyboard?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mat_0",
+      "from": "keyboard_0"
+    }
+  },
+  {
+    "id": 34,
+    "question_type": "visibility",
+    "object_list": [
+      "broom_0",
+      "keyboard_0",
+      "clock_0",
+      "clock_1",
+      "fan_0",
+      "coatrack_0",
+      "cabinet_0",
+      "chair_0"
+    ],
+    "question": "Is the chair visible from the broom?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 35,
+    "question_type": "visibility",
+    "object_list": [
+      "clock_0",
+      "soap_0",
+      "laptop_0",
+      "ceilinglamp_0",
+      "ceilinglamp_1",
+      "ceilinglamp_2",
+      "ceilinglamp_3",
+      "scale_0",
+      "drawer_0",
+      "projector_0",
+      "projector_1",
+      "projector_2",
+      "projector_3",
+      "armchair_0"
+    ],
+    "question": "Is the soap visible from the clock?",
+    "answer": "need rendering",
+    "output": {
+      "to": "soap_0",
+      "from": "clock_0"
+    }
+  },
+  {
+    "id": 36,
+    "question_type": "visibility",
+    "object_list": [
+      "microwave_0",
+      "microwave_1",
+      "microwave_2",
+      "printer_0",
+      "vase_0",
+      "pillow_0",
+      "houseplant_0",
+      "hutch_0",
+      "playmat_0"
+    ],
+    "question": "Is the pillow visible from the printer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pillow_0",
+      "from": "printer_0"
+    }
+  },
+  {
+    "id": 37,
+    "question_type": "visibility",
+    "object_list": [
+      "fan_0",
+      "fan_1",
+      "coffeetable_0",
+      "blender_0",
+      "barstool_0",
+      "projector_0",
+      "dresser_0"
+    ],
+    "question": "Is the projector visible from the bar stool?",
+    "answer": "need rendering",
+    "output": {
+      "to": "projector_0",
+      "from": "barstool_0"
+    }
+  },
+  {
+    "id": 38,
+    "question_type": "visibility",
+    "object_list": [
+      "mat_0",
+      "sideboard_0",
+      "sideboard_1",
+      "sideboard_2",
+      "lamp_0",
+      "window_0",
+      "humidifier_0",
+      "monitor_0",
+      "bookcase_0",
+      "playmat_0"
+    ],
+    "question": "Is the mat visible from the humidifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mat_0",
+      "from": "humidifier_0"
+    }
+  },
+  {
+    "id": 39,
+    "question_type": "visibility",
+    "object_list": [
+      "table_0",
+      "mirror_0",
+      "heater_0",
+      "dishwasher_0",
+      "drawer_0",
+      "drawer_1"
+    ],
+    "question": "Is the table visible from the heater?",
+    "answer": "need rendering",
+    "output": {
+      "to": "table_0",
+      "from": "heater_0"
+    }
+  },
+  {
+    "id": 40,
+    "question_type": "visibility",
+    "object_list": [
+      "guitar_0",
+      "drawer_0",
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "desk_0",
+      "sink_0",
+      "fireplace_0",
+      "clock_0",
+      "clock_1",
+      "clock_2",
+      "clock_3",
+      "towel_0"
+    ],
+    "question": "Is the towel visible from the sink?",
+    "answer": "need rendering",
+    "output": {
+      "to": "towel_0",
+      "from": "sink_0"
+    }
+  },
+  {
+    "id": 41,
+    "question_type": "visibility",
+    "object_list": [
+      "chair_0",
+      "guitar_0",
+      "blanket_0",
+      "pillow_0",
+      "stove_0",
+      "keyboard_0",
+      "keyboard_1",
+      "keyboard_2"
+    ],
+    "question": "Is the pillow visible from the blanket?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pillow_0",
+      "from": "blanket_0"
+    }
+  },
+  {
+    "id": 42,
+    "question_type": "visibility",
+    "object_list": [
+      "console_0",
+      "router_0",
+      "router_1",
+      "router_2",
+      "router_3",
+      "trashcan_0",
+      "toilet_0",
+      "sink_0",
+      "sink_1",
+      "sink_2",
+      "soap_0",
+      "toaster_0",
+      "barstool_0"
+    ],
+    "question": "Is the soap visible from the trash can?",
+    "answer": "need rendering",
+    "output": {
+      "to": "soap_0",
+      "from": "trashcan_0"
+    }
+  },
+  {
+    "id": 43,
+    "question_type": "visibility",
+    "object_list": [
+      "sideboard_0",
+      "sideboard_1",
+      "sideboard_2",
+      "sideboard_3",
+      "laptop_0",
+      "pillow_0",
+      "pillow_1",
+      "ottoman_0",
+      "refrigerator_0",
+      "microwave_0"
+    ],
+    "question": "Is the ottoman visible from the laptop?",
+    "answer": "need rendering",
+    "output": {
+      "to": "ottoman_0",
+      "from": "laptop_0"
+    }
+  },
+  {
+    "id": 44,
+    "question_type": "visibility",
+    "object_list": [
+      "kettle_0",
+      "kettle_1",
+      "kettle_2",
+      "kettle_3",
+      "ottoman_0",
+      "trashcan_0",
+      "nightstand_0",
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "hamper_0",
+      "sink_0",
+      "hutch_0"
+    ],
+    "question": "Is the ottoman visible from the trash can?",
+    "answer": "need rendering",
+    "output": {
+      "to": "ottoman_0",
+      "from": "trashcan_0"
+    }
+  },
+  {
+    "id": 45,
+    "question_type": "visibility",
+    "object_list": [
+      "keyboard_0",
+      "keyboard_1",
+      "keyboard_2",
+      "keyboard_3",
+      "soap_0",
+      "soap_1",
+      "soap_2",
+      "soap_3",
+      "refrigerator_0",
+      "printer_0",
+      "cupboard_0"
+    ],
+    "question": "Is the cupboard visible from the printer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cupboard_0",
+      "from": "printer_0"
+    }
+  },
+  {
+    "id": 46,
+    "question_type": "visibility",
+    "object_list": [
+      "router_0",
+      "heater_0",
+      "bookcase_0",
+      "blanket_0",
+      "dresser_0",
+      "dresser_1",
+      "dresser_2",
+      "dresser_3",
+      "coatrack_0",
+      "coatrack_1"
+    ],
+    "question": "Is the heater visible from the router?",
+    "answer": "need rendering",
+    "output": {
+      "to": "heater_0",
+      "from": "router_0"
+    }
+  },
+  {
+    "id": 47,
+    "question_type": "visibility",
+    "object_list": [
+      "toaster_0",
+      "blanket_0",
+      "frame_0",
+      "stool_0",
+      "stool_1",
+      "stool_2",
+      "stool_3",
+      "humidifier_0"
+    ],
+    "question": "Is the frame visible from the blanket?",
+    "answer": "need rendering",
+    "output": {
+      "to": "frame_0",
+      "from": "blanket_0"
+    }
+  },
+  {
+    "id": 48,
+    "question_type": "visibility",
+    "object_list": [
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "pillow_3",
+      "plant_0",
+      "door_0",
+      "sofa_0",
+      "sofa_1",
+      "fan_0",
+      "table_0",
+      "chair_0"
+    ],
+    "question": "Is the fan visible from the plant?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fan_0",
+      "from": "plant_0"
+    }
+  },
+  {
+    "id": 49,
+    "question_type": "visibility",
+    "object_list": [
+      "shoerack_0",
+      "console_0",
+      "fireplace_0",
+      "fireplace_1",
+      "fireplace_2",
+      "door_0",
+      "painting_0",
+      "broom_0",
+      "laundrybasket_0"
+    ],
+    "question": "Is the door visible from the broom?",
+    "answer": "need rendering",
+    "output": {
+      "to": "door_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 50,
+    "question_type": "visibility",
+    "object_list": [
+      "projector_0",
+      "radiator_0",
+      "blender_0",
+      "cupboard_0",
+      "cupboard_1",
+      "cupboard_2",
+      "lamp_0",
+      "shower_0",
+      "freezer_0"
+    ],
+    "question": "Is the shower visible from the lamp?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shower_0",
+      "from": "lamp_0"
+    }
+  },
+  {
+    "id": 51,
+    "question_type": "visibility",
+    "object_list": [
+      "kettle_0",
+      "frame_0",
+      "houseplant_0",
+      "laundrybasket_0",
+      "dehumidifier_0",
+      "chair_0",
+      "chair_1"
+    ],
+    "question": "Is the houseplant visible from the kettle?",
+    "answer": "need rendering",
+    "output": {
+      "to": "houseplant_0",
+      "from": "kettle_0"
+    }
+  },
+  {
+    "id": 52,
+    "question_type": "visibility",
+    "object_list": [
+      "toothbrush_0",
+      "sofa_0",
+      "sofa_1",
+      "sofa_2",
+      "sofa_3",
+      "sideboard_0",
+      "sideboard_1",
+      "toaster_0",
+      "barstool_0"
+    ],
+    "question": "Is the toothbrush visible from the toaster?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toothbrush_0",
+      "from": "toaster_0"
+    }
+  },
+  {
+    "id": 53,
+    "question_type": "visibility",
+    "object_list": [
+      "bathtub_0",
+      "scale_0",
+      "scale_1",
+      "scale_2",
+      "toothbrush_0",
+      "window_0",
+      "table_0",
+      "dresser_0",
+      "broom_0",
+      "coffeetable_0"
+    ],
+    "question": "Is the coffee table visible from the broom?",
+    "answer": "need rendering",
+    "output": {
+      "to": "coffeetable_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 54,
+    "question_type": "visibility",
+    "object_list": [
+      "door_0",
+      "cabinet_0",
+      "houseplant_0",
+      "houseplant_1",
+      "houseplant_2",
+      "houseplant_3",
+      "dresser_0",
+      "dishwasher_0",
+      "desk_0",
+      "airpurifier_0",
+      "clock_0"
+    ],
+    "question": "Is the dishwasher visible from the cabinet?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dishwasher_0",
+      "from": "cabinet_0"
+    }
+  },
+  {
+    "id": 55,
+    "question_type": "visibility",
+    "object_list": [
+      "guitar_0",
+      "frame_0",
+      "alarmclock_0",
+      "alarmclock_1",
+      "alarmclock_2",
+      "laptop_0",
+      "rug_0",
+      "ottoman_0",
+      "oven_0"
+    ],
+    "question": "Is the ottoman visible from the frame?",
+    "answer": "need rendering",
+    "output": {
+      "to": "ottoman_0",
+      "from": "frame_0"
+    }
+  },
+  {
+    "id": 56,
+    "question_type": "visibility",
+    "object_list": [
+      "monitor_0",
+      "soap_0",
+      "microwave_0",
+      "table_0",
+      "mirror_0",
+      "piano_0",
+      "bin_0",
+      "bin_1",
+      "bin_2"
+    ],
+    "question": "Is the mirror visible from the table?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mirror_0",
+      "from": "table_0"
+    }
+  },
+  {
+    "id": 57,
+    "question_type": "visibility",
+    "object_list": [
+      "playmat_0",
+      "fireplace_0",
+      "bookcase_0",
+      "bookcase_1",
+      "bookcase_2",
+      "bench_0",
+      "bin_0",
+      "bin_1",
+      "sideboard_0",
+      "ottoman_0"
+    ],
+    "question": "Is the sideboard visible from the fireplace?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sideboard_0",
+      "from": "fireplace_0"
+    }
+  },
+  {
+    "id": 58,
+    "question_type": "visibility",
+    "object_list": [
+      "window_0",
+      "blender_0",
+      "blender_1",
+      "armchair_0",
+      "toaster_0",
+      "plant_0",
+      "bookcase_0",
+      "stool_0"
+    ],
+    "question": "Is the window visible from the plant?",
+    "answer": "need rendering",
+    "output": {
+      "to": "window_0",
+      "from": "plant_0"
+    }
+  },
+  {
+    "id": 59,
+    "question_type": "visibility",
+    "object_list": [
+      "playmat_0",
+      "fan_0",
+      "ottoman_0",
+      "ottoman_1",
+      "ottoman_2",
+      "ottoman_3",
+      "hamper_0",
+      "hamper_1",
+      "hamper_2",
+      "hamper_3",
+      "bookshelf_0",
+      "hutch_0"
+    ],
+    "question": "Is the fan visible from the hutch?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fan_0",
+      "from": "hutch_0"
+    }
+  },
+  {
+    "id": 60,
+    "question_type": "visibility",
+    "object_list": [
+      "trashcan_0",
+      "cupboard_0",
+      "shower_0",
+      "alarmclock_0",
+      "shelf_0",
+      "shelf_1",
+      "shelf_2",
+      "microwave_0",
+      "crib_0"
+    ],
+    "question": "Is the trash can visible from the crib?",
+    "answer": "need rendering",
+    "output": {
+      "to": "trashcan_0",
+      "from": "crib_0"
+    }
+  },
+  {
+    "id": 61,
+    "question_type": "visibility",
+    "object_list": [
+      "broom_0",
+      "tv_0",
+      "tv_1",
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "safe_0",
+      "speaker_0"
+    ],
+    "question": "Is the safe visible from the broom?",
+    "answer": "need rendering",
+    "output": {
+      "to": "safe_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 62,
+    "question_type": "visibility",
+    "object_list": [
+      "guitar_0",
+      "ceilinglamp_0",
+      "humidifier_0",
+      "doormat_0",
+      "plant_0",
+      "plant_1",
+      "dresser_0"
+    ],
+    "question": "Is the guitar visible from the humidifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "guitar_0",
+      "from": "humidifier_0"
+    }
+  },
+  {
+    "id": 63,
+    "question_type": "visibility",
+    "object_list": [
+      "soap_0",
+      "bookshelf_0",
+      "chandelier_0",
+      "washer_0",
+      "guitar_0",
+      "shelf_0",
+      "toothbrush_0",
+      "toothbrush_1",
+      "toothbrush_2"
+    ],
+    "question": "Is the bookshelf visible from the washer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bookshelf_0",
+      "from": "washer_0"
+    }
+  },
+  {
+    "id": 64,
+    "question_type": "visibility",
+    "object_list": [
+      "dryer_0",
+      "sofa_0",
+      "toothbrush_0",
+      "toothbrush_1",
+      "toothbrush_2",
+      "toothbrush_3",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2",
+      "dishwasher_3",
+      "cabinet_0",
+      "bench_0"
+    ],
+    "question": "Is the sofa visible from the dryer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sofa_0",
+      "from": "dryer_0"
+    }
+  },
+  {
+    "id": 65,
+    "question_type": "visibility",
+    "object_list": [
+      "scale_0",
+      "scale_1",
+      "scale_2",
+      "scale_3",
+      "doormat_0",
+      "coffeetable_0",
+      "bookcase_0",
+      "vase_0"
+    ],
+    "question": "Is the coffee table visible from the doormat?",
+    "answer": "need rendering",
+    "output": {
+      "to": "coffeetable_0",
+      "from": "doormat_0"
+    }
+  },
+  {
+    "id": 66,
+    "question_type": "visibility",
+    "object_list": [
+      "fireplace_0",
+      "mat_0",
+      "sink_0",
+      "sink_1",
+      "safe_0",
+      "safe_1",
+      "safe_2",
+      "kettle_0",
+      "broom_0",
+      "dehumidifier_0",
+      "oven_0"
+    ],
+    "question": "Is the mat visible from the dehumidifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mat_0",
+      "from": "dehumidifier_0"
+    }
+  },
+  {
+    "id": 67,
+    "question_type": "visibility",
+    "object_list": [
+      "bench_0",
+      "dryer_0",
+      "dryer_1",
+      "dryer_2",
+      "alarmclock_0",
+      "hamper_0",
+      "coffeetable_0",
+      "kettle_0",
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "mirror_3"
+    ],
+    "question": "Is the bench visible from the alarm clock?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bench_0",
+      "from": "alarmclock_0"
+    }
+  },
+  {
+    "id": 68,
+    "question_type": "visibility",
+    "object_list": [
+      "sideboard_0",
+      "dehumidifier_0",
+      "diningtable_0",
+      "barstool_0",
+      "laptop_0",
+      "laptop_1",
+      "laptop_2",
+      "ceilinglamp_0",
+      "basket_0",
+      "basket_1",
+      "basket_2",
+      "basket_3"
+    ],
+    "question": "Is the dining table visible from the bar stool?",
+    "answer": "need rendering",
+    "output": {
+      "to": "diningtable_0",
+      "from": "barstool_0"
+    }
+  },
+  {
+    "id": 69,
+    "question_type": "visibility",
+    "object_list": [
+      "houseplant_0",
+      "speaker_0",
+      "cabinet_0",
+      "cabinet_1",
+      "table_0",
+      "table_1",
+      "table_2",
+      "table_3",
+      "candle_0",
+      "towel_0"
+    ],
+    "question": "Is the candle visible from the houseplant?",
+    "answer": "need rendering",
+    "output": {
+      "to": "candle_0",
+      "from": "houseplant_0"
+    }
+  },
+  {
+    "id": 70,
+    "question_type": "visibility",
+    "object_list": [
+      "barstool_0",
+      "bookshelf_0",
+      "microwave_0",
+      "wardrobe_0",
+      "door_0",
+      "toaster_0",
+      "toaster_1"
+    ],
+    "question": "Is the wardrobe visible from the microwave?",
+    "answer": "need rendering",
+    "output": {
+      "to": "wardrobe_0",
+      "from": "microwave_0"
+    }
+  },
+  {
+    "id": 71,
+    "question_type": "visibility",
+    "object_list": [
+      "coffeetable_0",
+      "toaster_0",
+      "laptop_0",
+      "coatrack_0",
+      "coatrack_1",
+      "coatrack_2",
+      "bookcase_0"
+    ],
+    "question": "Is the laptop visible from the toaster?",
+    "answer": "need rendering",
+    "output": {
+      "to": "laptop_0",
+      "from": "toaster_0"
+    }
+  },
+  {
+    "id": 72,
+    "question_type": "visibility",
+    "object_list": [
+      "console_0",
+      "console_1",
+      "console_2",
+      "toaster_0",
+      "printer_0",
+      "cupboard_0",
+      "door_0",
+      "sofa_0",
+      "houseplant_0",
+      "barstool_0"
+    ],
+    "question": "Is the toaster visible from the cupboard?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toaster_0",
+      "from": "cupboard_0"
+    }
+  },
+  {
+    "id": 73,
+    "question_type": "visibility",
+    "object_list": [
+      "freezer_0",
+      "blanket_0",
+      "blanket_1",
+      "blanket_2",
+      "doormat_0",
+      "doormat_1",
+      "doormat_2",
+      "coffeetable_0",
+      "cabinet_0"
+    ],
+    "question": "Is the cabinet visible from the freezer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cabinet_0",
+      "from": "freezer_0"
+    }
+  },
+  {
+    "id": 74,
+    "question_type": "visibility",
+    "object_list": [
+      "oven_0",
+      "plant_0",
+      "bench_0",
+      "refrigerator_0",
+      "safe_0",
+      "mat_0",
+      "mat_1",
+      "mat_2"
+    ],
+    "question": "Is the bench visible from the plant?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bench_0",
+      "from": "plant_0"
+    }
+  },
+  {
+    "id": 75,
+    "question_type": "visibility",
+    "object_list": [
+      "lamp_0",
+      "shoerack_0",
+      "shoerack_1",
+      "shoerack_2",
+      "fan_0",
+      "microwave_0",
+      "microwave_1",
+      "oven_0"
+    ],
+    "question": "Is the fan visible from the lamp?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fan_0",
+      "from": "lamp_0"
+    }
+  },
+  {
+    "id": 76,
+    "question_type": "visibility",
+    "object_list": [
+      "bathtub_0",
+      "desk_0",
+      "toilet_0",
+      "laundrybasket_0",
+      "blanket_0",
+      "blanket_1",
+      "blanket_2",
+      "rug_0"
+    ],
+    "question": "Is the laundry basket visible from the toilet?",
+    "answer": "need rendering",
+    "output": {
+      "to": "laundrybasket_0",
+      "from": "toilet_0"
+    }
+  },
+  {
+    "id": 77,
+    "question_type": "visibility",
+    "object_list": [
+      "bed_0",
+      "diningtable_0",
+      "diningtable_1",
+      "diningtable_2",
+      "diningtable_3",
+      "radiator_0",
+      "dryer_0",
+      "shoerack_0",
+      "cabinet_0",
+      "pillow_0",
+      "bin_0",
+      "bin_1",
+      "bin_2",
+      "bin_3"
+    ],
+    "question": "Is the pillow visible from the dryer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pillow_0",
+      "from": "dryer_0"
+    }
+  },
+  {
+    "id": 78,
+    "question_type": "visibility",
+    "object_list": [
+      "trashcan_0",
+      "coffeetable_0",
+      "coffeetable_1",
+      "fireplace_0",
+      "fireplace_1",
+      "fireplace_2",
+      "table_0",
+      "kettle_0"
+    ],
+    "question": "Is the table visible from the trash can?",
+    "answer": "need rendering",
+    "output": {
+      "to": "table_0",
+      "from": "trashcan_0"
+    }
+  },
+  {
+    "id": 79,
+    "question_type": "visibility",
+    "object_list": [
+      "armchair_0",
+      "armchair_1",
+      "armchair_2",
+      "armchair_3",
+      "coffeetable_0",
+      "stool_0",
+      "desk_0",
+      "speaker_0",
+      "guitar_0"
+    ],
+    "question": "Is the guitar visible from the speaker?",
+    "answer": "need rendering",
+    "output": {
+      "to": "guitar_0",
+      "from": "speaker_0"
+    }
+  },
+  {
+    "id": 80,
+    "question_type": "visibility",
+    "object_list": [
+      "keyboard_0",
+      "blender_0",
+      "doormat_0",
+      "doormat_1",
+      "doormat_2",
+      "heater_0",
+      "heater_1",
+      "heater_2",
+      "heater_3",
+      "frame_0",
+      "broom_0",
+      "bed_0",
+      "door_0"
+    ],
+    "question": "Is the door visible from the keyboard?",
+    "answer": "need rendering",
+    "output": {
+      "to": "door_0",
+      "from": "keyboard_0"
+    }
+  },
+  {
+    "id": 81,
+    "question_type": "visibility",
+    "object_list": [
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "cabinet_0",
+      "console_0",
+      "plant_0",
+      "plant_1",
+      "doormat_0",
+      "clock_0",
+      "chair_0",
+      "humidifier_0"
+    ],
+    "question": "Is the console visible from the chair?",
+    "answer": "need rendering",
+    "output": {
+      "to": "console_0",
+      "from": "chair_0"
+    }
+  },
+  {
+    "id": 82,
+    "question_type": "visibility",
+    "object_list": [
+      "armchair_0",
+      "toaster_0",
+      "barstool_0",
+      "humidifier_0",
+      "curtain_0",
+      "keyboard_0",
+      "kettle_0",
+      "vase_0",
+      "vase_1",
+      "vase_2"
+    ],
+    "question": "Is the bar stool visible from the humidifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "barstool_0",
+      "from": "humidifier_0"
+    }
+  },
+  {
+    "id": 83,
+    "question_type": "visibility",
+    "object_list": [
+      "microwave_0",
+      "soap_0",
+      "toothbrush_0",
+      "table_0",
+      "table_1",
+      "vase_0",
+      "trashcan_0",
+      "dehumidifier_0",
+      "dehumidifier_1",
+      "dehumidifier_2",
+      "dehumidifier_3"
+    ],
+    "question": "Is the microwave visible from the soap?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "soap_0"
+    }
+  },
+  {
+    "id": 84,
+    "question_type": "visibility",
+    "object_list": [
+      "ottoman_0",
+      "airpurifier_0",
+      "bench_0",
+      "bench_1",
+      "bench_2",
+      "hamper_0",
+      "hamper_1",
+      "hamper_2",
+      "chair_0"
+    ],
+    "question": "Is the chair visible from the air purifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "airpurifier_0"
+    }
+  },
+  {
+    "id": 85,
+    "question_type": "visibility",
+    "object_list": [
+      "playmat_0",
+      "playmat_1",
+      "armchair_0",
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "printer_3",
+      "rug_0",
+      "microwave_0",
+      "tv_0"
+    ],
+    "question": "Is the tv visible from the armchair?",
+    "answer": "need rendering",
+    "output": {
+      "to": "tv_0",
+      "from": "armchair_0"
+    }
+  },
+  {
+    "id": 86,
+    "question_type": "visibility",
+    "object_list": [
+      "bench_0",
+      "dryer_0",
+      "bathtub_0",
+      "bathtub_1",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2",
+      "nightstand_3",
+      "candle_0"
+    ],
+    "question": "Is the candle visible from the dryer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "candle_0",
+      "from": "dryer_0"
+    }
+  },
+  {
+    "id": 87,
+    "question_type": "visibility",
+    "object_list": [
+      "rug_0",
+      "candle_0",
+      "ceilinglamp_0",
+      "alarmclock_0",
+      "door_0",
+      "kettle_0",
+      "kettle_1",
+      "nightstand_0"
+    ],
+    "question": "Is the ceiling lamp visible from the alarm clock?",
+    "answer": "need rendering",
+    "output": {
+      "to": "ceilinglamp_0",
+      "from": "alarmclock_0"
+    }
+  },
+  {
+    "id": 88,
+    "question_type": "visibility",
+    "object_list": [
+      "bed_0",
+      "bed_1",
+      "toilet_0",
+      "counter_0",
+      "airpurifier_0",
+      "table_0"
+    ],
+    "question": "Is the counter visible from the toilet?",
+    "answer": "need rendering",
+    "output": {
+      "to": "counter_0",
+      "from": "toilet_0"
+    }
+  },
+  {
+    "id": 89,
+    "question_type": "visibility",
+    "object_list": [
+      "scale_0",
+      "vase_0",
+      "hamper_0",
+      "hamper_1",
+      "hamper_2",
+      "cabinet_0",
+      "desk_0",
+      "mat_0"
+    ],
+    "question": "Is the cabinet visible from the desk?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cabinet_0",
+      "from": "desk_0"
+    }
+  },
+  {
+    "id": 90,
+    "question_type": "visibility",
+    "object_list": [
+      "dishwasher_0",
+      "cabinet_0",
+      "sofa_0",
+      "sofa_1",
+      "sofa_2",
+      "toaster_0",
+      "chandelier_0",
+      "laundrybasket_0",
+      "keyboard_0",
+      "candle_0"
+    ],
+    "question": "Is the dishwasher visible from the toaster?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dishwasher_0",
+      "from": "toaster_0"
+    }
+  },
+  {
+    "id": 91,
+    "question_type": "visibility",
+    "object_list": [
+      "plant_0",
+      "bin_0",
+      "cabinet_0",
+      "humidifier_0",
+      "ceilinglamp_0",
+      "scale_0",
+      "soap_0",
+      "soap_1",
+      "table_0"
+    ],
+    "question": "Is the ceiling lamp visible from the table?",
+    "answer": "need rendering",
+    "output": {
+      "to": "ceilinglamp_0",
+      "from": "table_0"
+    }
+  },
+  {
+    "id": 92,
+    "question_type": "visibility",
+    "object_list": [
+      "rug_0",
+      "radiator_0",
+      "bookshelf_0",
+      "bookshelf_1",
+      "bookshelf_2",
+      "bookshelf_3",
+      "broom_0",
+      "broom_1",
+      "mirror_0",
+      "window_0",
+      "clock_0"
+    ],
+    "question": "Is the window visible from the radiator?",
+    "answer": "need rendering",
+    "output": {
+      "to": "window_0",
+      "from": "radiator_0"
+    }
+  },
+  {
+    "id": 93,
+    "question_type": "visibility",
+    "object_list": [
+      "desk_0",
+      "toothbrush_0",
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "laptop_0",
+      "table_0",
+      "table_1",
+      "table_2",
+      "table_3"
+    ],
+    "question": "Is the desk visible from the toothbrush?",
+    "answer": "need rendering",
+    "output": {
+      "to": "desk_0",
+      "from": "toothbrush_0"
+    }
+  },
+  {
+    "id": 94,
+    "question_type": "visibility",
+    "object_list": [
+      "table_0",
+      "table_1",
+      "table_2",
+      "table_3",
+      "curtain_0",
+      "radiator_0",
+      "radiator_1",
+      "stove_0",
+      "cupboard_0",
+      "projector_0",
+      "oven_0"
+    ],
+    "question": "Is the curtain visible from the oven?",
+    "answer": "need rendering",
+    "output": {
+      "to": "curtain_0",
+      "from": "oven_0"
+    }
+  },
+  {
+    "id": 95,
+    "question_type": "visibility",
+    "object_list": [
+      "vase_0",
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "laptop_0",
+      "stove_0",
+      "shower_0",
+      "projector_0",
+      "projector_1",
+      "dishwasher_0",
+      "floorlamp_0"
+    ],
+    "question": "Is the laptop visible from the floor lamp?",
+    "answer": "need rendering",
+    "output": {
+      "to": "laptop_0",
+      "from": "floorlamp_0"
+    }
+  },
+  {
+    "id": 96,
+    "question_type": "visibility",
+    "object_list": [
+      "armchair_0",
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "safe_0",
+      "microwave_0",
+      "curtain_0",
+      "door_0",
+      "coffeetable_0",
+      "coffeetable_1",
+      "coffeetable_2",
+      "coffeetable_3"
+    ],
+    "question": "Is the armchair visible from the curtain?",
+    "answer": "need rendering",
+    "output": {
+      "to": "armchair_0",
+      "from": "curtain_0"
+    }
+  },
+  {
+    "id": 97,
+    "question_type": "visibility",
+    "object_list": [
+      "bed_0",
+      "pillow_0",
+      "blanket_0",
+      "freezer_0",
+      "freezer_1",
+      "freezer_2",
+      "freezer_3",
+      "dehumidifier_0",
+      "airpurifier_0",
+      "blender_0",
+      "shelf_0"
+    ],
+    "question": "Is the blanket visible from the dehumidifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "blanket_0",
+      "from": "dehumidifier_0"
+    }
+  },
+  {
+    "id": 98,
+    "question_type": "visibility",
+    "object_list": [
+      "soap_0",
+      "refrigerator_0",
+      "alarmclock_0",
+      "alarmclock_1",
+      "curtain_0",
+      "sink_0",
+      "kettle_0",
+      "kettle_1"
+    ],
+    "question": "Is the soap visible from the refrigerator?",
+    "answer": "need rendering",
+    "output": {
+      "to": "soap_0",
+      "from": "refrigerator_0"
+    }
+  },
+  {
+    "id": 99,
+    "question_type": "visibility",
+    "object_list": [
+      "rug_0",
+      "crib_0",
+      "diningtable_0",
+      "diningtable_1",
+      "ceilinglamp_0",
+      "bench_0",
+      "ottoman_0"
+    ],
+    "question": "Is the ottoman visible from the crib?",
+    "answer": "need rendering",
+    "output": {
+      "to": "ottoman_0",
+      "from": "crib_0"
+    }
+  },
+  {
+    "id": 100,
+    "question_type": "visibility",
+    "object_list": [
+      "pillow_0",
+      "hutch_0",
+      "stove_0",
+      "bathtub_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2",
+      "nightstand_3",
+      "hamper_0"
+    ],
+    "question": "Is the hutch visible from the pillow?",
+    "answer": "need rendering",
+    "output": {
+      "to": "hutch_0",
+      "from": "pillow_0"
+    }
+  },
+  {
+    "id": 101,
+    "question_type": "visibility",
+    "object_list": [
+      "dehumidifier_0",
+      "dryer_0",
+      "dryer_1",
+      "dryer_2",
+      "refrigerator_0",
+      "refrigerator_1",
+      "refrigerator_2",
+      "refrigerator_3",
+      "stove_0",
+      "pillow_0",
+      "router_0",
+      "hamper_0"
+    ],
+    "question": "Is the stove visible from the pillow?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stove_0",
+      "from": "pillow_0"
+    }
+  },
+  {
+    "id": 102,
+    "question_type": "visibility",
+    "object_list": [
+      "scale_0",
+      "stool_0",
+      "plant_0",
+      "oven_0",
+      "sink_0",
+      "sink_1",
+      "sink_2",
+      "mirror_0",
+      "humidifier_0"
+    ],
+    "question": "Is the humidifier visible from the mirror?",
+    "answer": "need rendering",
+    "output": {
+      "to": "humidifier_0",
+      "from": "mirror_0"
+    }
+  },
+  {
+    "id": 103,
+    "question_type": "visibility",
+    "object_list": [
+      "hamper_0",
+      "shelf_0",
+      "towel_0",
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "blender_3",
+      "soap_0",
+      "hutch_0",
+      "airpurifier_0",
+      "airpurifier_1",
+      "airpurifier_2",
+      "airpurifier_3"
+    ],
+    "question": "Is the towel visible from the soap?",
+    "answer": "need rendering",
+    "output": {
+      "to": "towel_0",
+      "from": "soap_0"
+    }
+  },
+  {
+    "id": 104,
+    "question_type": "visibility",
+    "object_list": [
+      "crib_0",
+      "crib_1",
+      "crib_2",
+      "bin_0",
+      "bin_1",
+      "bin_2",
+      "bin_3",
+      "stool_0",
+      "desk_0",
+      "stove_0",
+      "humidifier_0"
+    ],
+    "question": "Is the desk visible from the stove?",
+    "answer": "need rendering",
+    "output": {
+      "to": "desk_0",
+      "from": "stove_0"
+    }
+  },
+  {
+    "id": 105,
+    "question_type": "visibility",
+    "object_list": [
+      "bathtub_0",
+      "dryer_0",
+      "candle_0",
+      "desk_0",
+      "toaster_0",
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "crib_0",
+      "airpurifier_0"
+    ],
+    "question": "Is the candle visible from the crib?",
+    "answer": "need rendering",
+    "output": {
+      "to": "candle_0",
+      "from": "crib_0"
+    }
+  },
+  {
+    "id": 106,
+    "question_type": "visibility",
+    "object_list": [
+      "rug_0",
+      "rug_1",
+      "rug_2",
+      "console_0",
+      "console_1",
+      "console_2",
+      "window_0",
+      "fan_0",
+      "fireplace_0",
+      "bench_0",
+      "sofa_0",
+      "stove_0"
+    ],
+    "question": "Is the window visible from the fan?",
+    "answer": "need rendering",
+    "output": {
+      "to": "window_0",
+      "from": "fan_0"
+    }
+  },
+  {
+    "id": 107,
+    "question_type": "visibility",
+    "object_list": [
+      "oven_0",
+      "broom_0",
+      "toaster_0",
+      "toaster_1",
+      "toaster_2",
+      "toaster_3",
+      "stove_0",
+      "guitar_0",
+      "guitar_1",
+      "guitar_2"
+    ],
+    "question": "Is the oven visible from the broom?",
+    "answer": "need rendering",
+    "output": {
+      "to": "oven_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 108,
+    "question_type": "visibility",
+    "object_list": [
+      "washer_0",
+      "piano_0",
+      "piano_1",
+      "piano_2",
+      "piano_3",
+      "freezer_0",
+      "keyboard_0",
+      "guitar_0",
+      "laptop_0",
+      "laptop_1",
+      "laptop_2"
+    ],
+    "question": "Is the keyboard visible from the freezer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "keyboard_0",
+      "from": "freezer_0"
+    }
+  },
+  {
+    "id": 109,
+    "question_type": "visibility",
+    "object_list": [
+      "dryer_0",
+      "dryer_1",
+      "dryer_2",
+      "dryer_3",
+      "printer_0",
+      "clock_0",
+      "clock_1",
+      "clock_2",
+      "window_0",
+      "bathtub_0"
+    ],
+    "question": "Is the bathtub visible from the printer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bathtub_0",
+      "from": "printer_0"
+    }
+  },
+  {
+    "id": 110,
+    "question_type": "visibility",
+    "object_list": [
+      "trashcan_0",
+      "trashcan_1",
+      "tv_0",
+      "shoerack_0",
+      "shoerack_1",
+      "shoerack_2",
+      "shoerack_3",
+      "crib_0",
+      "fireplace_0",
+      "airpurifier_0"
+    ],
+    "question": "Is the tv visible from the crib?",
+    "answer": "need rendering",
+    "output": {
+      "to": "tv_0",
+      "from": "crib_0"
+    }
+  },
+  {
+    "id": 111,
+    "question_type": "visibility",
+    "object_list": [
+      "doormat_0",
+      "shelf_0",
+      "scale_0",
+      "bed_0",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "shoerack_0",
+      "console_0",
+      "alarmclock_0",
+      "alarmclock_1",
+      "alarmclock_2"
+    ],
+    "question": "Is the shoe rack visible from the console?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shoerack_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 112,
+    "question_type": "visibility",
+    "object_list": [
+      "airpurifier_0",
+      "piano_0",
+      "stool_0",
+      "frame_0",
+      "heater_0",
+      "dryer_0",
+      "dryer_1",
+      "dryer_2",
+      "dryer_3",
+      "laundrybasket_0",
+      "laundrybasket_1"
+    ],
+    "question": "Is the piano visible from the heater?",
+    "answer": "need rendering",
+    "output": {
+      "to": "piano_0",
+      "from": "heater_0"
+    }
+  },
+  {
+    "id": 113,
+    "question_type": "visibility",
+    "object_list": [
+      "toothbrush_0",
+      "alarmclock_0",
+      "alarmclock_1",
+      "alarmclock_2",
+      "desk_0",
+      "monitor_0",
+      "projector_0"
+    ],
+    "question": "Is the toothbrush visible from the monitor?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toothbrush_0",
+      "from": "monitor_0"
+    }
+  },
+  {
+    "id": 114,
+    "question_type": "visibility",
+    "object_list": [
+      "armchair_0",
+      "armchair_1",
+      "armchair_2",
+      "armchair_3",
+      "console_0",
+      "barstool_0",
+      "kettle_0",
+      "ottoman_0",
+      "toilet_0",
+      "toilet_1"
+    ],
+    "question": "Is the ottoman visible from the console?",
+    "answer": "need rendering",
+    "output": {
+      "to": "ottoman_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 115,
+    "question_type": "visibility",
+    "object_list": [
+      "barstool_0",
+      "crib_0",
+      "bed_0",
+      "bed_1",
+      "bed_2",
+      "airpurifier_0",
+      "doormat_0",
+      "guitar_0",
+      "drawer_0"
+    ],
+    "question": "Is the drawer visible from the guitar?",
+    "answer": "need rendering",
+    "output": {
+      "to": "drawer_0",
+      "from": "guitar_0"
+    }
+  },
+  {
+    "id": 116,
+    "question_type": "visibility",
+    "object_list": [
+      "laundrybasket_0",
+      "radiator_0",
+      "radiator_1",
+      "radiator_2",
+      "radiator_3",
+      "hamper_0",
+      "armchair_0",
+      "dryer_0",
+      "heater_0"
+    ],
+    "question": "Is the dryer visible from the heater?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dryer_0",
+      "from": "heater_0"
+    }
+  },
+  {
+    "id": 117,
+    "question_type": "visibility",
+    "object_list": [
+      "scale_0",
+      "alarmclock_0",
+      "tv_0",
+      "toilet_0",
+      "projector_0",
+      "projector_1",
+      "projector_2",
+      "bench_0",
+      "bench_1",
+      "bathtub_0"
+    ],
+    "question": "Is the tv visible from the toilet?",
+    "answer": "need rendering",
+    "output": {
+      "to": "tv_0",
+      "from": "toilet_0"
+    }
+  },
+  {
+    "id": 118,
+    "question_type": "visibility",
+    "object_list": [
+      "curtain_0",
+      "shoerack_0",
+      "shoerack_1",
+      "shoerack_2",
+      "shoerack_3",
+      "painting_0",
+      "safe_0",
+      "window_0",
+      "stove_0",
+      "console_0",
+      "console_1",
+      "console_2",
+      "blender_0"
+    ],
+    "question": "Is the blender visible from the painting?",
+    "answer": "need rendering",
+    "output": {
+      "to": "blender_0",
+      "from": "painting_0"
+    }
+  },
+  {
+    "id": 119,
+    "question_type": "visibility",
+    "object_list": [
+      "armchair_0",
+      "window_0",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "crib_0",
+      "mirror_0",
+      "dresser_0"
+    ],
+    "question": "Is the armchair visible from the mirror?",
+    "answer": "need rendering",
+    "output": {
+      "to": "armchair_0",
+      "from": "mirror_0"
+    }
+  },
+  {
+    "id": 120,
+    "question_type": "visibility",
+    "object_list": [
+      "sink_0",
+      "coffeetable_0",
+      "bench_0",
+      "console_0",
+      "console_1",
+      "console_2",
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "blender_3",
+      "bookcase_0",
+      "heater_0",
+      "dehumidifier_0"
+    ],
+    "question": "Is the sink visible from the bookcase?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sink_0",
+      "from": "bookcase_0"
+    }
+  },
+  {
+    "id": 121,
+    "question_type": "visibility",
+    "object_list": [
+      "diningtable_0",
+      "towel_0",
+      "towel_1",
+      "towel_2",
+      "painting_0",
+      "candle_0",
+      "shelf_0",
+      "dresser_0"
+    ],
+    "question": "Is the dresser visible from the candle?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dresser_0",
+      "from": "candle_0"
+    }
+  },
+  {
+    "id": 122,
+    "question_type": "visibility",
+    "object_list": [
+      "door_0",
+      "bed_0",
+      "doormat_0",
+      "doormat_1",
+      "doormat_2",
+      "shelf_0",
+      "shoerack_0",
+      "houseplant_0"
+    ],
+    "question": "Is the bed visible from the shelf?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bed_0",
+      "from": "shelf_0"
+    }
+  },
+  {
+    "id": 123,
+    "question_type": "visibility",
+    "object_list": [
+      "piano_0",
+      "plant_0",
+      "soap_0",
+      "chandelier_0",
+      "candle_0",
+      "bathtub_0",
+      "kettle_0",
+      "kettle_1",
+      "fan_0"
+    ],
+    "question": "Is the bathtub visible from the fan?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bathtub_0",
+      "from": "fan_0"
+    }
+  },
+  {
+    "id": 124,
+    "question_type": "visibility",
+    "object_list": [
+      "pillow_0",
+      "sofa_0",
+      "projector_0",
+      "hamper_0",
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "lamp_3",
+      "airpurifier_0",
+      "nightstand_0"
+    ],
+    "question": "Is the nightstand visible from the pillow?",
+    "answer": "need rendering",
+    "output": {
+      "to": "nightstand_0",
+      "from": "pillow_0"
+    }
+  },
+  {
+    "id": 125,
+    "question_type": "visibility",
+    "object_list": [
+      "barstool_0",
+      "hamper_0",
+      "hamper_1",
+      "hamper_2",
+      "safe_0",
+      "ceilinglamp_0",
+      "sofa_0",
+      "sofa_1",
+      "sofa_2",
+      "sofa_3"
+    ],
+    "question": "Is the ceiling lamp visible from the safe?",
+    "answer": "need rendering",
+    "output": {
+      "to": "ceilinglamp_0",
+      "from": "safe_0"
+    }
+  },
+  {
+    "id": 126,
+    "question_type": "visibility",
+    "object_list": [
+      "fireplace_0",
+      "blender_0",
+      "candle_0",
+      "chandelier_0",
+      "washer_0",
+      "refrigerator_0",
+      "refrigerator_1",
+      "refrigerator_2",
+      "refrigerator_3",
+      "painting_0",
+      "bathtub_0",
+      "bathtub_1"
+    ],
+    "question": "Is the fireplace visible from the painting?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fireplace_0",
+      "from": "painting_0"
+    }
+  },
+  {
+    "id": 127,
+    "question_type": "visibility",
+    "object_list": [
+      "diningtable_0",
+      "dehumidifier_0",
+      "armchair_0",
+      "frame_0",
+      "freezer_0",
+      "shoerack_0",
+      "barstool_0",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "curtain_3"
+    ],
+    "question": "Is the shoe rack visible from the bar stool?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shoerack_0",
+      "from": "barstool_0"
+    }
+  },
+  {
+    "id": 128,
+    "question_type": "visibility",
+    "object_list": [
+      "piano_0",
+      "hutch_0",
+      "dehumidifier_0",
+      "oven_0",
+      "stool_0",
+      "projector_0",
+      "candle_0",
+      "candle_1",
+      "candle_2",
+      "candle_3"
+    ],
+    "question": "Is the stool visible from the dehumidifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stool_0",
+      "from": "dehumidifier_0"
+    }
+  },
+  {
+    "id": 129,
+    "question_type": "visibility",
+    "object_list": [
+      "ceilinglamp_0",
+      "sink_0",
+      "sink_1",
+      "sink_2",
+      "mat_0",
+      "lamp_0",
+      "stool_0"
+    ],
+    "question": "Is the stool visible from the ceiling lamp?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stool_0",
+      "from": "ceilinglamp_0"
+    }
+  },
+  {
+    "id": 130,
+    "question_type": "visibility",
+    "object_list": [
+      "clock_0",
+      "clock_1",
+      "clock_2",
+      "plant_0",
+      "bookcase_0",
+      "washer_0",
+      "dehumidifier_0",
+      "bin_0",
+      "basket_0"
+    ],
+    "question": "Is the bin visible from the basket?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bin_0",
+      "from": "basket_0"
+    }
+  },
+  {
+    "id": 131,
+    "question_type": "visibility",
+    "object_list": [
+      "armchair_0",
+      "window_0",
+      "shoerack_0",
+      "console_0",
+      "playmat_0",
+      "playmat_1",
+      "playmat_2",
+      "playmat_3",
+      "keyboard_0",
+      "bin_0"
+    ],
+    "question": "Is the armchair visible from the keyboard?",
+    "answer": "need rendering",
+    "output": {
+      "to": "armchair_0",
+      "from": "keyboard_0"
+    }
+  },
+  {
+    "id": 132,
+    "question_type": "visibility",
+    "object_list": [
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "clock_0",
+      "speaker_0",
+      "door_0",
+      "door_1",
+      "crib_0"
+    ],
+    "question": "Is the clock visible from the speaker?",
+    "answer": "need rendering",
+    "output": {
+      "to": "clock_0",
+      "from": "speaker_0"
+    }
+  },
+  {
+    "id": 133,
+    "question_type": "visibility",
+    "object_list": [
+      "humidifier_0",
+      "chair_0",
+      "counter_0",
+      "diningtable_0",
+      "soap_0",
+      "soap_1",
+      "soap_2"
+    ],
+    "question": "Is the chair visible from the counter?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "counter_0"
+    }
+  },
+  {
+    "id": 134,
+    "question_type": "visibility",
+    "object_list": [
+      "humidifier_0",
+      "dresser_0",
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "stove_3",
+      "scale_0",
+      "door_0",
+      "frame_0"
+    ],
+    "question": "Is the frame visible from the humidifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "frame_0",
+      "from": "humidifier_0"
+    }
+  },
+  {
+    "id": 135,
+    "question_type": "visibility",
+    "object_list": [
+      "coffeetable_0",
+      "armchair_0",
+      "armchair_1",
+      "armchair_2",
+      "armchair_3",
+      "crib_0",
+      "nightstand_0",
+      "bench_0"
+    ],
+    "question": "Is the coffee table visible from the crib?",
+    "answer": "need rendering",
+    "output": {
+      "to": "coffeetable_0",
+      "from": "crib_0"
+    }
+  },
+  {
+    "id": 136,
+    "question_type": "visibility",
+    "object_list": [
+      "monitor_0",
+      "dishwasher_0",
+      "dryer_0",
+      "playmat_0",
+      "stove_0",
+      "stove_1",
+      "scale_0",
+      "toothbrush_0"
+    ],
+    "question": "Is the play mat visible from the toothbrush?",
+    "answer": "need rendering",
+    "output": {
+      "to": "playmat_0",
+      "from": "toothbrush_0"
+    }
+  },
+  {
+    "id": 137,
+    "question_type": "visibility",
+    "object_list": [
+      "clock_0",
+      "laptop_0",
+      "laptop_1",
+      "hutch_0",
+      "projector_0",
+      "dresser_0",
+      "heater_0",
+      "radiator_0"
+    ],
+    "question": "Is the radiator visible from the dresser?",
+    "answer": "need rendering",
+    "output": {
+      "to": "radiator_0",
+      "from": "dresser_0"
+    }
+  },
+  {
+    "id": 138,
+    "question_type": "visibility",
+    "object_list": [
+      "table_0",
+      "table_1",
+      "safe_0",
+      "towel_0",
+      "keyboard_0",
+      "bathtub_0",
+      "sofa_0",
+      "speaker_0"
+    ],
+    "question": "Is the keyboard visible from the safe?",
+    "answer": "need rendering",
+    "output": {
+      "to": "keyboard_0",
+      "from": "safe_0"
+    }
+  },
+  {
+    "id": 139,
+    "question_type": "visibility",
+    "object_list": [
+      "ottoman_0",
+      "toilet_0",
+      "heater_0",
+      "tv_0",
+      "window_0",
+      "window_1",
+      "barstool_0",
+      "freezer_0"
+    ],
+    "question": "Is the freezer visible from the bar stool?",
+    "answer": "need rendering",
+    "output": {
+      "to": "freezer_0",
+      "from": "barstool_0"
+    }
+  },
+  {
+    "id": 140,
+    "question_type": "visibility",
+    "object_list": [
+      "laptop_0",
+      "laptop_1",
+      "laptop_2",
+      "bed_0",
+      "router_0",
+      "doormat_0",
+      "doormat_1",
+      "printer_0",
+      "curtain_0"
+    ],
+    "question": "Is the curtain visible from the printer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "curtain_0",
+      "from": "printer_0"
+    }
+  },
+  {
+    "id": 141,
+    "question_type": "visibility",
+    "object_list": [
+      "fireplace_0",
+      "mirror_0",
+      "blanket_0",
+      "towel_0",
+      "desk_0",
+      "bench_0",
+      "candle_0",
+      "candle_1",
+      "candle_2",
+      "candle_3",
+      "refrigerator_0"
+    ],
+    "question": "Is the mirror visible from the towel?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mirror_0",
+      "from": "towel_0"
+    }
+  },
+  {
+    "id": 142,
+    "question_type": "visibility",
+    "object_list": [
+      "keyboard_0",
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "kettle_0",
+      "tv_0",
+      "alarmclock_0",
+      "frame_0",
+      "drawer_0",
+      "drawer_1",
+      "drawer_2"
+    ],
+    "question": "Is the alarm clock visible from the kettle?",
+    "answer": "need rendering",
+    "output": {
+      "to": "alarmclock_0",
+      "from": "kettle_0"
+    }
+  },
+  {
+    "id": 143,
+    "question_type": "visibility",
+    "object_list": [
+      "dryer_0",
+      "armchair_0",
+      "armchair_1",
+      "armchair_2",
+      "diningtable_0",
+      "candle_0",
+      "microwave_0",
+      "keyboard_0",
+      "curtain_0",
+      "shelf_0"
+    ],
+    "question": "Is the shelf visible from the microwave?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shelf_0",
+      "from": "microwave_0"
+    }
+  },
+  {
+    "id": 144,
+    "question_type": "visibility",
+    "object_list": [
+      "diningtable_0",
+      "dryer_0",
+      "blender_0",
+      "tv_0",
+      "tv_1",
+      "playmat_0",
+      "bathtub_0"
+    ],
+    "question": "Is the play mat visible from the dryer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "playmat_0",
+      "from": "dryer_0"
+    }
+  },
+  {
+    "id": 145,
+    "question_type": "visibility",
+    "object_list": [
+      "shower_0",
+      "drawer_0",
+      "kettle_0",
+      "kettle_1",
+      "keyboard_0",
+      "basket_0",
+      "scale_0"
+    ],
+    "question": "Is the keyboard visible from the scale?",
+    "answer": "need rendering",
+    "output": {
+      "to": "keyboard_0",
+      "from": "scale_0"
+    }
+  },
+  {
+    "id": 146,
+    "question_type": "visibility",
+    "object_list": [
+      "alarmclock_0",
+      "bookcase_0",
+      "bookcase_1",
+      "sofa_0",
+      "bathtub_0",
+      "cupboard_0",
+      "stove_0",
+      "coatrack_0"
+    ],
+    "question": "Is the alarm clock visible from the sofa?",
+    "answer": "need rendering",
+    "output": {
+      "to": "alarmclock_0",
+      "from": "sofa_0"
+    }
+  },
+  {
+    "id": 147,
+    "question_type": "visibility",
+    "object_list": [
+      "plant_0",
+      "alarmclock_0",
+      "oven_0",
+      "crib_0",
+      "toothbrush_0",
+      "router_0",
+      "cupboard_0",
+      "speaker_0",
+      "speaker_1"
+    ],
+    "question": "Is the plant visible from the crib?",
+    "answer": "need rendering",
+    "output": {
+      "to": "plant_0",
+      "from": "crib_0"
+    }
+  },
+  {
+    "id": 148,
+    "question_type": "visibility",
+    "object_list": [
+      "wardrobe_0",
+      "wardrobe_1",
+      "chair_0",
+      "blender_0",
+      "stove_0",
+      "window_0",
+      "sofa_0",
+      "shelf_0",
+      "shelf_1",
+      "shelf_2",
+      "diningtable_0"
+    ],
+    "question": "Is the dining table visible from the window?",
+    "answer": "need rendering",
+    "output": {
+      "to": "diningtable_0",
+      "from": "window_0"
+    }
+  },
+  {
+    "id": 149,
+    "question_type": "visibility",
+    "object_list": [
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "desk_3",
+      "airpurifier_0",
+      "wardrobe_0",
+      "keyboard_0",
+      "keyboard_1",
+      "keyboard_2",
+      "keyboard_3",
+      "toilet_0"
+    ],
+    "question": "Is the toilet visible from the wardrobe?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toilet_0",
+      "from": "wardrobe_0"
+    }
+  },
+  {
+    "id": 150,
+    "question_type": "visibility",
+    "object_list": [
+      "blanket_0",
+      "armchair_0",
+      "bed_0",
+      "stool_0",
+      "sink_0",
+      "sink_1",
+      "sink_2",
+      "sink_3",
+      "sideboard_0",
+      "mirror_0",
+      "basket_0"
+    ],
+    "question": "Is the mirror visible from the blanket?",
+    "answer": "need rendering",
+    "output": {
+      "to": "mirror_0",
+      "from": "blanket_0"
+    }
+  },
+  {
+    "id": 151,
+    "question_type": "visibility",
+    "object_list": [
+      "dehumidifier_0",
+      "nightstand_0",
+      "ottoman_0",
+      "ottoman_1",
+      "ottoman_2",
+      "ottoman_3",
+      "laptop_0",
+      "laptop_1",
+      "laptop_2",
+      "printer_0",
+      "vase_0"
+    ],
+    "question": "Is the vase visible from the printer?",
+    "answer": "need rendering",
+    "output": {
+      "to": "vase_0",
+      "from": "printer_0"
+    }
+  },
+  {
+    "id": 152,
+    "question_type": "visibility",
+    "object_list": [
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "lamp_3",
+      "sink_0",
+      "frame_0",
+      "safe_0",
+      "printer_0",
+      "piano_0",
+      "microwave_0",
+      "microwave_1",
+      "microwave_2",
+      "bathtub_0"
+    ],
+    "question": "Is the printer visible from the bathtub?",
+    "answer": "need rendering",
+    "output": {
+      "to": "printer_0",
+      "from": "bathtub_0"
+    }
+  },
+  {
+    "id": 153,
+    "question_type": "visibility",
+    "object_list": [
+      "table_0",
+      "playmat_0",
+      "stool_0",
+      "fan_0",
+      "fan_1",
+      "fan_2",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "desk_3",
+      "dresser_0"
+    ],
+    "question": "Is the stool visible from the table?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stool_0",
+      "from": "table_0"
+    }
+  },
+  {
+    "id": 154,
+    "question_type": "visibility",
+    "object_list": [
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "lamp_3",
+      "doormat_0",
+      "kettle_0",
+      "dishwasher_0",
+      "painting_0"
+    ],
+    "question": "Is the kettle visible from the dishwasher?",
+    "answer": "need rendering",
+    "output": {
+      "to": "kettle_0",
+      "from": "dishwasher_0"
+    }
+  },
+  {
+    "id": 155,
+    "question_type": "visibility",
+    "object_list": [
+      "window_0",
+      "plant_0",
+      "armchair_0",
+      "counter_0",
+      "counter_1",
+      "counter_2",
+      "counter_3",
+      "piano_0"
+    ],
+    "question": "Is the plant visible from the window?",
+    "answer": "need rendering",
+    "output": {
+      "to": "plant_0",
+      "from": "window_0"
+    }
+  },
+  {
+    "id": 156,
+    "question_type": "visibility",
+    "object_list": [
+      "soap_0",
+      "soap_1",
+      "projector_0",
+      "cupboard_0",
+      "ceilinglamp_0",
+      "shoerack_0",
+      "shoerack_1"
+    ],
+    "question": "Is the cupboard visible from the ceiling lamp?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cupboard_0",
+      "from": "ceilinglamp_0"
+    }
+  },
+  {
+    "id": 157,
+    "question_type": "visibility",
+    "object_list": [
+      "doormat_0",
+      "floorlamp_0",
+      "fan_0",
+      "coffeetable_0",
+      "clock_0",
+      "pillow_0",
+      "rug_0",
+      "rug_1",
+      "houseplant_0"
+    ],
+    "question": "Is the houseplant visible from the pillow?",
+    "answer": "need rendering",
+    "output": {
+      "to": "houseplant_0",
+      "from": "pillow_0"
+    }
+  },
+  {
+    "id": 158,
+    "question_type": "visibility",
+    "object_list": [
+      "floorlamp_0",
+      "heater_0",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "curtain_3",
+      "cupboard_0",
+      "cupboard_1",
+      "cupboard_2",
+      "cupboard_3",
+      "scale_0"
+    ],
+    "question": "Is the heater visible from the scale?",
+    "answer": "need rendering",
+    "output": {
+      "to": "heater_0",
+      "from": "scale_0"
+    }
+  },
+  {
+    "id": 159,
+    "question_type": "visibility",
+    "object_list": [
+      "desk_0",
+      "barstool_0",
+      "shelf_0",
+      "basket_0",
+      "table_0",
+      "fireplace_0",
+      "vase_0",
+      "kettle_0",
+      "kettle_1",
+      "kettle_2",
+      "kettle_3"
+    ],
+    "question": "Is the vase visible from the bar stool?",
+    "answer": "need rendering",
+    "output": {
+      "to": "vase_0",
+      "from": "barstool_0"
+    }
+  },
+  {
+    "id": 160,
+    "question_type": "visibility",
+    "object_list": [
+      "toaster_0",
+      "toaster_1",
+      "floorlamp_0",
+      "floorlamp_1",
+      "floorlamp_2",
+      "floorlamp_3",
+      "towel_0",
+      "vase_0",
+      "pillow_0"
+    ],
+    "question": "Is the vase visible from the towel?",
+    "answer": "need rendering",
+    "output": {
+      "to": "vase_0",
+      "from": "towel_0"
+    }
+  },
+  {
+    "id": 161,
+    "question_type": "visibility",
+    "object_list": [
+      "desk_0",
+      "dehumidifier_0",
+      "toilet_0",
+      "sideboard_0",
+      "floorlamp_0",
+      "cabinet_0",
+      "cabinet_1",
+      "cabinet_2"
+    ],
+    "question": "Is the toilet visible from the dehumidifier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toilet_0",
+      "from": "dehumidifier_0"
+    }
+  },
+  {
+    "id": 162,
+    "question_type": "visibility",
+    "object_list": [
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "alarmclock_0",
+      "guitar_0",
+      "toothbrush_0",
+      "window_0",
+      "microwave_0"
+    ],
+    "question": "Is the microwave visible from the toothbrush?",
+    "answer": "need rendering",
+    "output": {
+      "to": "microwave_0",
+      "from": "toothbrush_0"
+    }
+  },
+  {
+    "id": 163,
+    "question_type": "visibility",
+    "object_list": [
+      "dryer_0",
+      "cabinet_0",
+      "cabinet_1",
+      "cabinet_2",
+      "trashcan_0",
+      "stool_0",
+      "tv_0"
+    ],
+    "question": "Is the stool visible from the tv?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stool_0",
+      "from": "tv_0"
+    }
+  },
+  {
+    "id": 164,
+    "question_type": "visibility",
+    "object_list": [
+      "alarmclock_0",
+      "pillow_0",
+      "airpurifier_0",
+      "airpurifier_1",
+      "blender_0",
+      "mat_0",
+      "piano_0",
+      "piano_1",
+      "piano_2",
+      "piano_3",
+      "painting_0"
+    ],
+    "question": "Is the pillow visible from the mat?",
+    "answer": "need rendering",
+    "output": {
+      "to": "pillow_0",
+      "from": "mat_0"
+    }
+  },
+  {
+    "id": 165,
+    "question_type": "visibility",
+    "object_list": [
+      "fan_0",
+      "shelf_0",
+      "dishwasher_0",
+      "curtain_0",
+      "curtain_1",
+      "diningtable_0"
+    ],
+    "question": "Is the fan visible from the shelf?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fan_0",
+      "from": "shelf_0"
+    }
+  },
+  {
+    "id": 166,
+    "question_type": "visibility",
+    "object_list": [
+      "stove_0",
+      "hamper_0",
+      "hamper_1",
+      "ottoman_0",
+      "ottoman_1",
+      "ottoman_2",
+      "ottoman_3",
+      "sink_0",
+      "curtain_0"
+    ],
+    "question": "Is the curtain visible from the sink?",
+    "answer": "need rendering",
+    "output": {
+      "to": "curtain_0",
+      "from": "sink_0"
+    }
+  },
+  {
+    "id": 167,
+    "question_type": "visibility",
+    "object_list": [
+      "clock_0",
+      "dresser_0",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "desk_3",
+      "safe_0",
+      "barstool_0",
+      "barstool_1",
+      "cupboard_0"
+    ],
+    "question": "Is the clock visible from the safe?",
+    "answer": "need rendering",
+    "output": {
+      "to": "clock_0",
+      "from": "safe_0"
+    }
+  },
+  {
+    "id": 168,
+    "question_type": "visibility",
+    "object_list": [
+      "chandelier_0",
+      "table_0",
+      "table_1",
+      "table_2",
+      "bathtub_0",
+      "bathtub_1",
+      "diningtable_0",
+      "wardrobe_0",
+      "mirror_0"
+    ],
+    "question": "Is the chandelier visible from the mirror?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chandelier_0",
+      "from": "mirror_0"
+    }
+  },
+  {
+    "id": 169,
+    "question_type": "visibility",
+    "object_list": [
+      "safe_0",
+      "safe_1",
+      "safe_2",
+      "safe_3",
+      "floorlamp_0",
+      "bed_0",
+      "cupboard_0",
+      "window_0",
+      "piano_0",
+      "soap_0",
+      "laptop_0"
+    ],
+    "question": "Is the cupboard visible from the laptop?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cupboard_0",
+      "from": "laptop_0"
+    }
+  },
+  {
+    "id": 170,
+    "question_type": "visibility",
+    "object_list": [
+      "nightstand_0",
+      "barstool_0",
+      "barstool_1",
+      "barstool_2",
+      "barstool_3",
+      "lamp_0",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "trashcan_0",
+      "fireplace_0",
+      "dishwasher_0",
+      "shoerack_0"
+    ],
+    "question": "Is the dishwasher visible from the nightstand?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dishwasher_0",
+      "from": "nightstand_0"
+    }
+  },
+  {
+    "id": 171,
+    "question_type": "visibility",
+    "object_list": [
+      "painting_0",
+      "soap_0",
+      "shower_0",
+      "bookcase_0",
+      "bookcase_1",
+      "console_0"
+    ],
+    "question": "Is the shower visible from the painting?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shower_0",
+      "from": "painting_0"
+    }
+  },
+  {
+    "id": 172,
+    "question_type": "visibility",
+    "object_list": [
+      "humidifier_0",
+      "door_0",
+      "cupboard_0",
+      "fireplace_0",
+      "coffeetable_0",
+      "coffeetable_1",
+      "coffeetable_2",
+      "fan_0"
+    ],
+    "question": "Is the fireplace visible from the door?",
+    "answer": "need rendering",
+    "output": {
+      "to": "fireplace_0",
+      "from": "door_0"
+    }
+  },
+  {
+    "id": 173,
+    "question_type": "visibility",
+    "object_list": [
+      "coatrack_0",
+      "coatrack_1",
+      "coatrack_2",
+      "pillow_0",
+      "safe_0",
+      "door_0",
+      "sideboard_0",
+      "toothbrush_0",
+      "refrigerator_0",
+      "refrigerator_1",
+      "heater_0"
+    ],
+    "question": "Is the toothbrush visible from the heater?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toothbrush_0",
+      "from": "heater_0"
+    }
+  },
+  {
+    "id": 174,
+    "question_type": "visibility",
+    "object_list": [
+      "bench_0",
+      "washer_0",
+      "armchair_0",
+      "guitar_0",
+      "trashcan_0",
+      "safe_0",
+      "safe_1",
+      "safe_2",
+      "dresser_0",
+      "desk_0"
+    ],
+    "question": "Is the washer visible from the trash can?",
+    "answer": "need rendering",
+    "output": {
+      "to": "washer_0",
+      "from": "trashcan_0"
+    }
+  },
+  {
+    "id": 175,
+    "question_type": "visibility",
+    "object_list": [
+      "diningtable_0",
+      "diningtable_1",
+      "diningtable_2",
+      "diningtable_3",
+      "tv_0",
+      "door_0",
+      "shoerack_0",
+      "shoerack_1",
+      "shoerack_2",
+      "shoerack_3",
+      "bookshelf_0"
+    ],
+    "question": "Is the door visible from the tv?",
+    "answer": "need rendering",
+    "output": {
+      "to": "door_0",
+      "from": "tv_0"
+    }
+  },
+  {
+    "id": 176,
+    "question_type": "visibility",
+    "object_list": [
+      "bin_0",
+      "bin_1",
+      "chair_0",
+      "guitar_0",
+      "bed_0",
+      "piano_0",
+      "piano_1"
+    ],
+    "question": "Is the chair visible from the bed?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chair_0",
+      "from": "bed_0"
+    }
+  },
+  {
+    "id": 177,
+    "question_type": "visibility",
+    "object_list": [
+      "cupboard_0",
+      "cupboard_1",
+      "fan_0",
+      "coatrack_0",
+      "mat_0",
+      "keyboard_0",
+      "crib_0",
+      "dresser_0",
+      "dresser_1",
+      "dresser_2"
+    ],
+    "question": "Is the crib visible from the coat rack?",
+    "answer": "need rendering",
+    "output": {
+      "to": "crib_0",
+      "from": "coatrack_0"
+    }
+  },
+  {
+    "id": 178,
+    "question_type": "visibility",
+    "object_list": [
+      "shoerack_0",
+      "broom_0",
+      "counter_0",
+      "dryer_0",
+      "coatrack_0",
+      "dresser_0",
+      "window_0",
+      "window_1",
+      "window_2"
+    ],
+    "question": "Is the shoe rack visible from the counter?",
+    "answer": "need rendering",
+    "output": {
+      "to": "shoerack_0",
+      "from": "counter_0"
+    }
+  },
+  {
+    "id": 179,
+    "question_type": "visibility",
+    "object_list": [
+      "chandelier_0",
+      "radiator_0",
+      "radiator_1",
+      "radiator_2",
+      "bookcase_0",
+      "door_0",
+      "vase_0",
+      "sideboard_0"
+    ],
+    "question": "Is the sideboard visible from the chandelier?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sideboard_0",
+      "from": "chandelier_0"
+    }
+  },
+  {
+    "id": 180,
+    "question_type": "visibility",
+    "object_list": [
+      "chandelier_0",
+      "painting_0",
+      "barstool_0",
+      "barstool_1",
+      "towel_0",
+      "dehumidifier_0",
+      "dehumidifier_1"
+    ],
+    "question": "Is the chandelier visible from the towel?",
+    "answer": "need rendering",
+    "output": {
+      "to": "chandelier_0",
+      "from": "towel_0"
+    }
+  },
+  {
+    "id": 181,
+    "question_type": "visibility",
+    "object_list": [
+      "houseplant_0",
+      "blender_0",
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "alarmclock_0",
+      "oven_0",
+      "towel_0",
+      "towel_1",
+      "towel_2",
+      "towel_3",
+      "window_0",
+      "chandelier_0"
+    ],
+    "question": "Is the window visible from the blender?",
+    "answer": "need rendering",
+    "output": {
+      "to": "window_0",
+      "from": "blender_0"
+    }
+  },
+  {
+    "id": 182,
+    "question_type": "visibility",
+    "object_list": [
+      "candle_0",
+      "candle_1",
+      "candle_2",
+      "candle_3",
+      "plant_0",
+      "trashcan_0",
+      "trashcan_1",
+      "sink_0",
+      "doormat_0"
+    ],
+    "question": "Is the sink visible from the plant?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sink_0",
+      "from": "plant_0"
+    }
+  },
+  {
+    "id": 183,
+    "question_type": "visibility",
+    "object_list": [
+      "bookcase_0",
+      "shelf_0",
+      "shelf_1",
+      "toaster_0",
+      "toilet_0",
+      "washer_0",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2",
+      "bench_0",
+      "oven_0"
+    ],
+    "question": "Is the bookcase visible from the toaster?",
+    "answer": "need rendering",
+    "output": {
+      "to": "bookcase_0",
+      "from": "toaster_0"
+    }
+  },
+  {
+    "id": 184,
+    "question_type": "visibility",
+    "object_list": [
+      "bin_0",
+      "cabinet_0",
+      "guitar_0",
+      "guitar_1",
+      "guitar_2",
+      "guitar_3",
+      "crib_0",
+      "shelf_0",
+      "kettle_0"
+    ],
+    "question": "Is the kettle visible from the bin?",
+    "answer": "need rendering",
+    "output": {
+      "to": "kettle_0",
+      "from": "bin_0"
+    }
+  },
+  {
+    "id": 185,
+    "question_type": "visibility",
+    "object_list": [
+      "shower_0",
+      "radiator_0",
+      "safe_0",
+      "safe_1",
+      "safe_2",
+      "sofa_0",
+      "table_0",
+      "mat_0",
+      "cupboard_0"
+    ],
+    "question": "Is the cupboard visible from the radiator?",
+    "answer": "need rendering",
+    "output": {
+      "to": "cupboard_0",
+      "from": "radiator_0"
+    }
+  },
+  {
+    "id": 186,
+    "question_type": "visibility",
+    "object_list": [
+      "floorlamp_0",
+      "refrigerator_0",
+      "dishwasher_0",
+      "chair_0",
+      "door_0",
+      "alarmclock_0",
+      "pillow_0",
+      "pillow_1"
+    ],
+    "question": "Is the dishwasher visible from the door?",
+    "answer": "need rendering",
+    "output": {
+      "to": "dishwasher_0",
+      "from": "door_0"
+    }
+  },
+  {
+    "id": 187,
+    "question_type": "visibility",
+    "object_list": [
+      "dresser_0",
+      "shower_0",
+      "safe_0",
+      "console_0",
+      "mat_0",
+      "heater_0",
+      "heater_1",
+      "keyboard_0",
+      "chair_0"
+    ],
+    "question": "Is the safe visible from the mat?",
+    "answer": "need rendering",
+    "output": {
+      "to": "safe_0",
+      "from": "mat_0"
+    }
+  },
+  {
+    "id": 188,
+    "question_type": "visibility",
+    "object_list": [
+      "clock_0",
+      "toilet_0",
+      "blanket_0",
+      "nightstand_0",
+      "door_0",
+      "stool_0",
+      "stool_1",
+      "stool_2",
+      "stool_3",
+      "mat_0"
+    ],
+    "question": "Is the toilet visible from the mat?",
+    "answer": "need rendering",
+    "output": {
+      "to": "toilet_0",
+      "from": "mat_0"
+    }
+  },
+  {
+    "id": 189,
+    "question_type": "visibility",
+    "object_list": [
+      "soap_0",
+      "stool_0",
+      "printer_0",
+      "window_0",
+      "window_1",
+      "window_2",
+      "mirror_0",
+      "mirror_1",
+      "mirror_2"
+    ],
+    "question": "Is the stool visible from the soap?",
+    "answer": "need rendering",
+    "output": {
+      "to": "stool_0",
+      "from": "soap_0"
+    }
+  },
+  {
+    "id": 190,
+    "question_type": "visibility",
+    "object_list": [
+      "table_0",
+      "barstool_0",
+      "refrigerator_0",
+      "refrigerator_1",
+      "houseplant_0",
+      "monitor_0",
+      "monitor_1",
+      "monitor_2"
+    ],
+    "question": "Is the bar stool visible from the table?",
+    "answer": "need rendering",
+    "output": {
+      "to": "barstool_0",
+      "from": "table_0"
+    }
+  },
+  {
+    "id": 191,
+    "question_type": "visibility",
+    "object_list": [
+      "dresser_0",
+      "dresser_1",
+      "guitar_0",
+      "frame_0",
+      "lamp_0",
+      "lamp_1",
+      "painting_0",
+      "soap_0",
+      "diningtable_0"
+    ],
+    "question": "Is the painting visible from the frame?",
+    "answer": "need rendering",
+    "output": {
+      "to": "painting_0",
+      "from": "frame_0"
+    }
+  },
+  {
+    "id": 192,
+    "question_type": "visibility",
+    "object_list": [
+      "guitar_0",
+      "drawer_0",
+      "microwave_0",
+      "doormat_0",
+      "bathtub_0",
+      "bathtub_1",
+      "bathtub_2",
+      "bathtub_3",
+      "plant_0",
+      "armchair_0"
+    ],
+    "question": "Is the doormat visible from the guitar?",
+    "answer": "need rendering",
+    "output": {
+      "to": "doormat_0",
+      "from": "guitar_0"
+    }
+  },
+  {
+    "id": 193,
+    "question_type": "visibility",
+    "object_list": [
+      "console_0",
+      "bin_0",
+      "dehumidifier_0",
+      "desk_0",
+      "soap_0",
+      "vase_0",
+      "vase_1",
+      "vase_2",
+      "vase_3",
+      "washer_0",
+      "piano_0"
+    ],
+    "question": "Is the console visible from the soap?",
+    "answer": "need rendering",
+    "output": {
+      "to": "console_0",
+      "from": "soap_0"
+    }
+  },
+  {
+    "id": 194,
+    "question_type": "visibility",
+    "object_list": [
+      "freezer_0",
+      "toothbrush_0",
+      "sideboard_0",
+      "chair_0",
+      "chair_1",
+      "chair_2",
+      "chair_3",
+      "table_0",
+      "painting_0",
+      "painting_1"
+    ],
+    "question": "Is the sideboard visible from the table?",
+    "answer": "need rendering",
+    "output": {
+      "to": "sideboard_0",
+      "from": "table_0"
+    }
+  },
+  {
+    "id": 195,
+    "question_type": "visibility",
+    "object_list": [
+      "tv_0",
+      "lamp_0",
+      "plant_0",
+      "refrigerator_0",
+      "refrigerator_1",
+      "refrigerator_2",
+      "refrigerator_3",
+      "rug_0",
+      "counter_0",
+      "scale_0",
+      "scale_1"
+    ],
+    "question": "Is the tv visible from the lamp?",
+    "answer": "need rendering",
+    "output": {
+      "to": "tv_0",
+      "from": "lamp_0"
+    }
+  },
+  {
+    "id": 196,
+    "question_type": "visibility",
+    "object_list": [
+      "diningtable_0",
+      "lamp_0",
+      "lamp_1",
+      "mirror_0",
+      "bookcase_0",
+      "drawer_0",
+      "basket_0",
+      "basket_1"
+    ],
+    "question": "Is the drawer visible from the mirror?",
+    "answer": "need rendering",
+    "output": {
+      "to": "drawer_0",
+      "from": "mirror_0"
+    }
+  },
+  {
+    "id": 197,
+    "question_type": "visibility",
+    "object_list": [
+      "piano_0",
+      "radiator_0",
+      "cupboard_0",
+      "shoerack_0",
+      "tv_0",
+      "tv_1",
+      "tv_2",
+      "tv_3",
+      "plant_0"
+    ],
+    "question": "Is the plant visible from the piano?",
+    "answer": "need rendering",
+    "output": {
+      "to": "plant_0",
+      "from": "piano_0"
+    }
+  },
+  {
+    "id": 198,
+    "question_type": "visibility",
+    "object_list": [
+      "toilet_0",
+      "playmat_0",
+      "doormat_0",
+      "laptop_0",
+      "laptop_1",
+      "broom_0",
+      "oven_0"
+    ],
+    "question": "Is the broom visible from the toilet?",
+    "answer": "need rendering",
+    "output": {
+      "to": "broom_0",
+      "from": "toilet_0"
+    }
+  },
+  {
+    "id": 199,
+    "question_type": "visibility",
+    "object_list": [
+      "crib_0",
+      "bench_0",
+      "bench_1",
+      "bench_2",
+      "bench_3",
+      "safe_0",
+      "shower_0",
+      "shower_1",
+      "soap_0",
+      "oven_0",
+      "refrigerator_0"
+    ],
+    "question": "Is the safe visible from the crib?",
+    "answer": "need rendering",
+    "output": {
+      "to": "safe_0",
+      "from": "crib_0"
+    }
+  }
+]

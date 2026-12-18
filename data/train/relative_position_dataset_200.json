@@ -1,0 +1,4189 @@
+[
+  {
+    "id": 0,
+    "question_type": "relative_position",
+    "object_list": [
+      "tv_0",
+      "pillow_0",
+      "speaker_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2"
+    ],
+    "question": "If you are standing at the pillow looking toward the speaker, is the tv on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "speaker_0",
+      "from": "pillow_0"
+    }
+  },
+  {
+    "id": 1,
+    "question_type": "relative_position",
+    "object_list": [
+      "fridge_0",
+      "tablet_0",
+      "humidifier_0",
+      "humidifier_1",
+      "sofa_0",
+      "sofa_1",
+      "sofa_2",
+      "sofa_3",
+      "tv_0",
+      "sculpture_0",
+      "wardrobe_0",
+      "fireplace_0"
+    ],
+    "question": "If you are standing at the fridge looking toward the tv, is the tablet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "tv_0",
+      "from": "fridge_0"
+    }
+  },
+  {
+    "id": 2,
+    "question_type": "relative_position",
+    "object_list": [
+      "router_0",
+      "nightstand_0",
+      "countertop_0",
+      "tablet_0",
+      "pillow_0",
+      "bed_0",
+      "laptop_0",
+      "laptop_1",
+      "laptop_2",
+      "humidifier_0",
+      "humidifier_1"
+    ],
+    "question": "If you are standing at the bed looking toward the countertop, is the nightstand on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "countertop_0",
+      "from": "bed_0"
+    }
+  },
+  {
+    "id": 3,
+    "question_type": "relative_position",
+    "object_list": [
+      "trashcan_0",
+      "sink_0",
+      "sink_1",
+      "fridge_0",
+      "shoes_0",
+      "stove_0"
+    ],
+    "question": "If you are standing at the fridge looking toward the stove, is the shoes on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "stove_0",
+      "from": "fridge_0"
+    }
+  },
+  {
+    "id": 4,
+    "question_type": "relative_position",
+    "object_list": [
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "ottoman_0",
+      "ottoman_1",
+      "ottoman_2",
+      "ottoman_3",
+      "basket_0",
+      "bathtub_0",
+      "shoes_0",
+      "cabinet_0"
+    ],
+    "question": "If you are standing at the shoes looking toward the basket, is the cabinet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "basket_0",
+      "from": "shoes_0"
+    }
+  },
+  {
+    "id": 5,
+    "question_type": "relative_position",
+    "object_list": [
+      "vase_0",
+      "desk_0",
+      "lamp_0",
+      "fireplace_0",
+      "window_0",
+      "cabinet_0",
+      "cabinet_1",
+      "extensioncord_0",
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "stove_3"
+    ],
+    "question": "If you are standing at the extensioncord looking toward the lamp, is the fireplace on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "lamp_0",
+      "from": "extensioncord_0"
+    }
+  },
+  {
+    "id": 6,
+    "question_type": "relative_position",
+    "object_list": [
+      "laptop_0",
+      "mop_0",
+      "vacuum_0",
+      "vacuum_1",
+      "vacuum_2",
+      "rug_0",
+      "blanket_0",
+      "mirror_0"
+    ],
+    "question": "If you are standing at the blanket looking toward the mop, is the mirror on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mop_0",
+      "from": "blanket_0"
+    }
+  },
+  {
+    "id": 7,
+    "question_type": "relative_position",
+    "object_list": [
+      "recliner_0",
+      "shoes_0",
+      "shoes_1",
+      "blanket_0",
+      "coffeemaker_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2",
+      "nightstand_3"
+    ],
+    "question": "If you are standing at the blanket looking toward the recliner, is the coffeemaker on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "recliner_0",
+      "from": "blanket_0"
+    }
+  },
+  {
+    "id": 8,
+    "question_type": "relative_position",
+    "object_list": [
+      "kettle_0",
+      "kettle_1",
+      "radio_0",
+      "blanket_0",
+      "desk_0"
+    ],
+    "question": "If you are standing at the radio looking toward the blanket, is the desk on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "blanket_0",
+      "from": "radio_0"
+    }
+  },
+  {
+    "id": 9,
+    "question_type": "relative_position",
+    "object_list": [
+      "doormat_0",
+      "doormat_1",
+      "painting_0",
+      "ottoman_0",
+      "toaster_0",
+      "cushion_0"
+    ],
+    "question": "If you are standing at the painting looking toward the cushion, is the ottoman on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "cushion_0",
+      "from": "painting_0"
+    }
+  },
+  {
+    "id": 10,
+    "question_type": "relative_position",
+    "object_list": [
+      "basket_0",
+      "cushion_0",
+      "cushion_1",
+      "console_0",
+      "humidifier_0",
+      "ironingboard_0",
+      "radio_0",
+      "broom_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2"
+    ],
+    "question": "If you are standing at the console looking toward the ironingboard, is the humidifier on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "ironingboard_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 11,
+    "question_type": "relative_position",
+    "object_list": [
+      "bookshelf_0",
+      "bookshelf_1",
+      "toilet_0",
+      "oven_0",
+      "sculpture_0"
+    ],
+    "question": "If you are standing at the toilet looking toward the oven, is the sculpture on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "oven_0",
+      "from": "toilet_0"
+    }
+  },
+  {
+    "id": 12,
+    "question_type": "relative_position",
+    "object_list": [
+      "desk_0",
+      "phone_0",
+      "shoes_0",
+      "charger_0",
+      "charger_1",
+      "recliner_0",
+      "books_0",
+      "remote_0",
+      "freezer_0"
+    ],
+    "question": "If you are standing at the desk looking toward the books, is the remote on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "books_0",
+      "from": "desk_0"
+    }
+  },
+  {
+    "id": 13,
+    "question_type": "relative_position",
+    "object_list": [
+      "basket_0",
+      "blanket_0",
+      "trashcan_0",
+      "toilet_0",
+      "toilet_1",
+      "toilet_2",
+      "toilet_3"
+    ],
+    "question": "If you are standing at the trashcan looking toward the blanket, is the basket on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "blanket_0",
+      "from": "trashcan_0"
+    }
+  },
+  {
+    "id": 14,
+    "question_type": "relative_position",
+    "object_list": [
+      "bed_0",
+      "bed_1",
+      "bed_2",
+      "bed_3",
+      "cushion_0",
+      "candlestick_0",
+      "keyboard_0",
+      "keyboard_1",
+      "keyboard_2",
+      "ironingboard_0",
+      "sink_0",
+      "door_0"
+    ],
+    "question": "If you are standing at the door looking toward the sink, is the ironingboard on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "sink_0",
+      "from": "door_0"
+    }
+  },
+  {
+    "id": 15,
+    "question_type": "relative_position",
+    "object_list": [
+      "plant_0",
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "oven_3",
+      "mop_0",
+      "laptop_0",
+      "pantry_0",
+      "books_0",
+      "bed_0",
+      "blender_0"
+    ],
+    "question": "If you are standing at the blender looking toward the plant, is the bed on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "plant_0",
+      "from": "blender_0"
+    }
+  },
+  {
+    "id": 16,
+    "question_type": "relative_position",
+    "object_list": [
+      "mug_0",
+      "fan_0",
+      "dresser_0",
+      "dresser_1",
+      "dresser_2",
+      "laundrybasket_0",
+      "teapot_0",
+      "teapot_1",
+      "teapot_2",
+      "teapot_3",
+      "cabinet_0"
+    ],
+    "question": "If you are standing at the mug looking toward the laundrybasket, is the cabinet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "laundrybasket_0",
+      "from": "mug_0"
+    }
+  },
+  {
+    "id": 17,
+    "question_type": "relative_position",
+    "object_list": [
+      "towel_0",
+      "sculpture_0",
+      "stool_0",
+      "freezer_0",
+      "monitor_0",
+      "cushion_0",
+      "books_0",
+      "books_1",
+      "books_2",
+      "books_3",
+      "humidifier_0",
+      "humidifier_1",
+      "humidifier_2",
+      "humidifier_3"
+    ],
+    "question": "If you are standing at the freezer looking toward the monitor, is the cushion on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "monitor_0",
+      "from": "freezer_0"
+    }
+  },
+  {
+    "id": 18,
+    "question_type": "relative_position",
+    "object_list": [
+      "mug_0",
+      "radio_0",
+      "mop_0",
+      "mop_1",
+      "mop_2",
+      "drawer_0",
+      "armchair_0"
+    ],
+    "question": "If you are standing at the drawer looking toward the mug, is the armchair on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mug_0",
+      "from": "drawer_0"
+    }
+  },
+  {
+    "id": 19,
+    "question_type": "relative_position",
+    "object_list": [
+      "desk_0",
+      "trashcan_0",
+      "table_0",
+      "table_1",
+      "table_2",
+      "table_3",
+      "tablet_0",
+      "tablet_1",
+      "tablet_2",
+      "tablet_3",
+      "freezer_0"
+    ],
+    "question": "If you are standing at the trashcan looking toward the freezer, is the desk on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "freezer_0",
+      "from": "trashcan_0"
+    }
+  },
+  {
+    "id": 20,
+    "question_type": "relative_position",
+    "object_list": [
+      "sculpture_0",
+      "dresser_0",
+      "fireplace_0",
+      "fireplace_1",
+      "desk_0"
+    ],
+    "question": "If you are standing at the sculpture looking toward the dresser, is the desk on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "dresser_0",
+      "from": "sculpture_0"
+    }
+  },
+  {
+    "id": 21,
+    "question_type": "relative_position",
+    "object_list": [
+      "fan_0",
+      "pillow_0",
+      "mat_0",
+      "wardrobe_0",
+      "pantry_0",
+      "towel_0",
+      "projector_0",
+      "projector_1",
+      "projector_2",
+      "console_0"
+    ],
+    "question": "If you are standing at the console looking toward the pillow, is the wardrobe on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "pillow_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 22,
+    "question_type": "relative_position",
+    "object_list": [
+      "vase_0",
+      "stove_0",
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "laundrybasket_2",
+      "thermostat_0",
+      "vacuum_0",
+      "humidifier_0",
+      "printer_0",
+      "printer_1",
+      "printer_2"
+    ],
+    "question": "If you are standing at the thermostat looking toward the humidifier, is the vase on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "humidifier_0",
+      "from": "thermostat_0"
+    }
+  },
+  {
+    "id": 23,
+    "question_type": "relative_position",
+    "object_list": [
+      "dresser_0",
+      "radio_0",
+      "trashcan_0",
+      "sink_0",
+      "sink_1"
+    ],
+    "question": "If you are standing at the radio looking toward the dresser, is the trashcan on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "dresser_0",
+      "from": "radio_0"
+    }
+  },
+  {
+    "id": 24,
+    "question_type": "relative_position",
+    "object_list": [
+      "countertop_0",
+      "countertop_1",
+      "countertop_2",
+      "microwave_0",
+      "humidifier_0",
+      "clock_0",
+      "pillow_0",
+      "recliner_0",
+      "speaker_0",
+      "mirror_0"
+    ],
+    "question": "If you are standing at the mirror looking toward the speaker, is the pillow on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "speaker_0",
+      "from": "mirror_0"
+    }
+  },
+  {
+    "id": 25,
+    "question_type": "relative_position",
+    "object_list": [
+      "bookshelf_0",
+      "pantry_0",
+      "chair_0",
+      "chair_1",
+      "chair_2",
+      "fridge_0"
+    ],
+    "question": "If you are standing at the pantry looking toward the bookshelf, is the fridge on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bookshelf_0",
+      "from": "pantry_0"
+    }
+  },
+  {
+    "id": 26,
+    "question_type": "relative_position",
+    "object_list": [
+      "bench_0",
+      "bench_1",
+      "bench_2",
+      "wardrobe_0",
+      "wardrobe_1",
+      "wardrobe_2",
+      "radio_0",
+      "dresser_0",
+      "monitor_0",
+      "shoes_0",
+      "bed_0"
+    ],
+    "question": "If you are standing at the dresser looking toward the radio, is the bed on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "radio_0",
+      "from": "dresser_0"
+    }
+  },
+  {
+    "id": 27,
+    "question_type": "relative_position",
+    "object_list": [
+      "humidifier_0",
+      "coffeemaker_0",
+      "mat_0",
+      "mat_1",
+      "mat_2",
+      "oven_0",
+      "vase_0",
+      "window_0"
+    ],
+    "question": "If you are standing at the coffeemaker looking toward the humidifier, is the vase on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "humidifier_0",
+      "from": "coffeemaker_0"
+    }
+  },
+  {
+    "id": 28,
+    "question_type": "relative_position",
+    "object_list": [
+      "dresser_0",
+      "bookshelf_0",
+      "console_0",
+      "bench_0",
+      "bench_1",
+      "candlestick_0",
+      "books_0",
+      "books_1"
+    ],
+    "question": "If you are standing at the bookshelf looking toward the dresser, is the candlestick on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "dresser_0",
+      "from": "bookshelf_0"
+    }
+  },
+  {
+    "id": 29,
+    "question_type": "relative_position",
+    "object_list": [
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "desk_3",
+      "charger_0",
+      "fan_0",
+      "radio_0",
+      "radio_1",
+      "bathtub_0"
+    ],
+    "question": "If you are standing at the bathtub looking toward the charger, is the fan on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "charger_0",
+      "from": "bathtub_0"
+    }
+  },
+  {
+    "id": 30,
+    "question_type": "relative_position",
+    "object_list": [
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "lamp_3",
+      "laundrybasket_0",
+      "cabinet_0",
+      "router_0",
+      "console_0",
+      "teapot_0",
+      "armchair_0",
+      "kettle_0"
+    ],
+    "question": "If you are standing at the console looking toward the laundrybasket, is the teapot on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "laundrybasket_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 31,
+    "question_type": "relative_position",
+    "object_list": [
+      "fan_0",
+      "cushion_0",
+      "cushion_1",
+      "cushion_2",
+      "painting_0",
+      "towel_0",
+      "door_0",
+      "ottoman_0",
+      "ottoman_1",
+      "ottoman_2",
+      "ottoman_3"
+    ],
+    "question": "If you are standing at the painting looking toward the fan, is the door on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fan_0",
+      "from": "painting_0"
+    }
+  },
+  {
+    "id": 32,
+    "question_type": "relative_position",
+    "object_list": [
+      "laundrybasket_0",
+      "teapot_0",
+      "stove_0",
+      "mirror_0",
+      "basket_0",
+      "basket_1",
+      "basket_2",
+      "wardrobe_0",
+      "wardrobe_1",
+      "wardrobe_2",
+      "wardrobe_3",
+      "candlestick_0"
+    ],
+    "question": "If you are standing at the stove looking toward the teapot, is the candlestick on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "teapot_0",
+      "from": "stove_0"
+    }
+  },
+  {
+    "id": 33,
+    "question_type": "relative_position",
+    "object_list": [
+      "speaker_0",
+      "speaker_1",
+      "mop_0",
+      "curtain_0",
+      "laptop_0"
+    ],
+    "question": "If you are standing at the laptop looking toward the curtain, is the mop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "curtain_0",
+      "from": "laptop_0"
+    }
+  },
+  {
+    "id": 34,
+    "question_type": "relative_position",
+    "object_list": [
+      "books_0",
+      "books_1",
+      "books_2",
+      "chair_0",
+      "freezer_0",
+      "door_0",
+      "sink_0",
+      "microwave_0",
+      "cushion_0",
+      "toilet_0",
+      "toilet_1",
+      "toilet_2",
+      "toilet_3"
+    ],
+    "question": "If you are standing at the chair looking toward the microwave, is the sink on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "microwave_0",
+      "from": "chair_0"
+    }
+  },
+  {
+    "id": 35,
+    "question_type": "relative_position",
+    "object_list": [
+      "blanket_0",
+      "blanket_1",
+      "curtain_0",
+      "extensioncord_0",
+      "rug_0",
+      "trashcan_0",
+      "trashcan_1",
+      "trashcan_2",
+      "trashcan_3"
+    ],
+    "question": "If you are standing at the curtain looking toward the extensioncord, is the rug on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "extensioncord_0",
+      "from": "curtain_0"
+    }
+  },
+  {
+    "id": 36,
+    "question_type": "relative_position",
+    "object_list": [
+      "remote_0",
+      "bookshelf_0",
+      "fridge_0",
+      "humidifier_0",
+      "pillow_0",
+      "lamp_0",
+      "lamp_1",
+      "bed_0"
+    ],
+    "question": "If you are standing at the fridge looking toward the bookshelf, is the bed on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bookshelf_0",
+      "from": "fridge_0"
+    }
+  },
+  {
+    "id": 37,
+    "question_type": "relative_position",
+    "object_list": [
+      "drawer_0",
+      "freezer_0",
+      "freezer_1",
+      "freezer_2",
+      "humidifier_0",
+      "coffeemaker_0",
+      "coffeemaker_1",
+      "chair_0"
+    ],
+    "question": "If you are standing at the drawer looking toward the chair, is the humidifier on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "chair_0",
+      "from": "drawer_0"
+    }
+  },
+  {
+    "id": 38,
+    "question_type": "relative_position",
+    "object_list": [
+      "pantry_0",
+      "sofa_0",
+      "mop_0",
+      "mop_1",
+      "console_0",
+      "freezer_0",
+      "freezer_1",
+      "freezer_2"
+    ],
+    "question": "If you are standing at the sofa looking toward the console, is the pantry on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "console_0",
+      "from": "sofa_0"
+    }
+  },
+  {
+    "id": 39,
+    "question_type": "relative_position",
+    "object_list": [
+      "mug_0",
+      "broom_0",
+      "lamp_0",
+      "vacuum_0",
+      "vacuum_1",
+      "vacuum_2",
+      "vacuum_3"
+    ],
+    "question": "If you are standing at the broom looking toward the lamp, is the mug on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "lamp_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 40,
+    "question_type": "relative_position",
+    "object_list": [
+      "vacuum_0",
+      "coffeemaker_0",
+      "printer_0",
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "laundrybasket_2",
+      "laundrybasket_3"
+    ],
+    "question": "If you are standing at the coffeemaker looking toward the vacuum, is the printer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "vacuum_0",
+      "from": "coffeemaker_0"
+    }
+  },
+  {
+    "id": 41,
+    "question_type": "relative_position",
+    "object_list": [
+      "printer_0",
+      "printer_1",
+      "tv_0",
+      "keyboard_0",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2",
+      "dishwasher_3",
+      "speaker_0"
+    ],
+    "question": "If you are standing at the keyboard looking toward the tv, is the speaker on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "tv_0",
+      "from": "keyboard_0"
+    }
+  },
+  {
+    "id": 42,
+    "question_type": "relative_position",
+    "object_list": [
+      "shoes_0",
+      "shoes_1",
+      "shoes_2",
+      "sofa_0",
+      "stool_0",
+      "nightstand_0"
+    ],
+    "question": "If you are standing at the sofa looking toward the nightstand, is the stool on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "nightstand_0",
+      "from": "sofa_0"
+    }
+  },
+  {
+    "id": 43,
+    "question_type": "relative_position",
+    "object_list": [
+      "fireplace_0",
+      "nightstand_0",
+      "tv_0",
+      "vase_0",
+      "vase_1",
+      "vase_2",
+      "vase_3",
+      "radio_0",
+      "radio_1",
+      "radio_2",
+      "radio_3",
+      "dishwasher_0"
+    ],
+    "question": "If you are standing at the tv looking toward the fireplace, is the dishwasher on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fireplace_0",
+      "from": "tv_0"
+    }
+  },
+  {
+    "id": 44,
+    "question_type": "relative_position",
+    "object_list": [
+      "sideboard_0",
+      "sideboard_1",
+      "sideboard_2",
+      "sideboard_3",
+      "radio_0",
+      "basket_0",
+      "dishwasher_0",
+      "dishwasher_1",
+      "tv_0",
+      "toilet_0"
+    ],
+    "question": "If you are standing at the basket looking toward the radio, is the toilet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "radio_0",
+      "from": "basket_0"
+    }
+  },
+  {
+    "id": 45,
+    "question_type": "relative_position",
+    "object_list": [
+      "sink_0",
+      "charger_0",
+      "thermostat_0",
+      "hamper_0",
+      "hamper_1"
+    ],
+    "question": "If you are standing at the thermostat looking toward the charger, is the sink on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "charger_0",
+      "from": "thermostat_0"
+    }
+  },
+  {
+    "id": 46,
+    "question_type": "relative_position",
+    "object_list": [
+      "projector_0",
+      "vase_0",
+      "remote_0",
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "lamp_3",
+      "thermostat_0",
+      "bed_0",
+      "bed_1",
+      "bed_2",
+      "armchair_0"
+    ],
+    "question": "If you are standing at the armchair looking toward the thermostat, is the vase on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "thermostat_0",
+      "from": "armchair_0"
+    }
+  },
+  {
+    "id": 47,
+    "question_type": "relative_position",
+    "object_list": [
+      "thermostat_0",
+      "thermostat_1",
+      "thermostat_2",
+      "thermostat_3",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "desk_3",
+      "dishwasher_0",
+      "kettle_0",
+      "bathtub_0",
+      "door_0"
+    ],
+    "question": "If you are standing at the bathtub looking toward the dishwasher, is the kettle on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "dishwasher_0",
+      "from": "bathtub_0"
+    }
+  },
+  {
+    "id": 48,
+    "question_type": "relative_position",
+    "object_list": [
+      "radio_0",
+      "window_0",
+      "freezer_0",
+      "freezer_1",
+      "freezer_2",
+      "towel_0",
+      "vase_0",
+      "router_0"
+    ],
+    "question": "If you are standing at the router looking toward the towel, is the window on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "towel_0",
+      "from": "router_0"
+    }
+  },
+  {
+    "id": 49,
+    "question_type": "relative_position",
+    "object_list": [
+      "teapot_0",
+      "door_0",
+      "radio_0",
+      "freezer_0",
+      "freezer_1",
+      "freezer_2",
+      "bed_0",
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "laundrybasket_2",
+      "laundrybasket_3",
+      "curtain_0",
+      "rug_0"
+    ],
+    "question": "If you are standing at the curtain looking toward the rug, is the bed on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "rug_0",
+      "from": "curtain_0"
+    }
+  },
+  {
+    "id": 50,
+    "question_type": "relative_position",
+    "object_list": [
+      "blender_0",
+      "recliner_0",
+      "drawer_0",
+      "ironingboard_0",
+      "wardrobe_0",
+      "sideboard_0",
+      "sideboard_1",
+      "stool_0",
+      "stool_1",
+      "stool_2",
+      "monitor_0"
+    ],
+    "question": "If you are standing at the recliner looking toward the drawer, is the wardrobe on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "drawer_0",
+      "from": "recliner_0"
+    }
+  },
+  {
+    "id": 51,
+    "question_type": "relative_position",
+    "object_list": [
+      "dishwasher_0",
+      "fridge_0",
+      "fan_0",
+      "fan_1",
+      "mug_0",
+      "nightstand_0",
+      "plant_0",
+      "toaster_0",
+      "tv_0"
+    ],
+    "question": "If you are standing at the dishwasher looking toward the fridge, is the mug on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fridge_0",
+      "from": "dishwasher_0"
+    }
+  },
+  {
+    "id": 52,
+    "question_type": "relative_position",
+    "object_list": [
+      "mirror_0",
+      "mirror_1",
+      "ottoman_0",
+      "router_0",
+      "router_1",
+      "projector_0",
+      "vase_0",
+      "phone_0",
+      "doormat_0",
+      "radio_0"
+    ],
+    "question": "If you are standing at the projector looking toward the ottoman, is the phone on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "ottoman_0",
+      "from": "projector_0"
+    }
+  },
+  {
+    "id": 53,
+    "question_type": "relative_position",
+    "object_list": [
+      "sink_0",
+      "humidifier_0",
+      "humidifier_1",
+      "nightstand_0",
+      "keyboard_0"
+    ],
+    "question": "If you are standing at the keyboard looking toward the sink, is the nightstand on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "sink_0",
+      "from": "keyboard_0"
+    }
+  },
+  {
+    "id": 54,
+    "question_type": "relative_position",
+    "object_list": [
+      "ottoman_0",
+      "ottoman_1",
+      "microwave_0",
+      "recliner_0",
+      "books_0"
+    ],
+    "question": "If you are standing at the recliner looking toward the microwave, is the books on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "microwave_0",
+      "from": "recliner_0"
+    }
+  },
+  {
+    "id": 55,
+    "question_type": "relative_position",
+    "object_list": [
+      "countertop_0",
+      "countertop_1",
+      "laptop_0",
+      "stool_0",
+      "sculpture_0",
+      "cushion_0",
+      "speaker_0",
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "pillow_3",
+      "armchair_0"
+    ],
+    "question": "If you are standing at the armchair looking toward the speaker, is the laptop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "speaker_0",
+      "from": "armchair_0"
+    }
+  },
+  {
+    "id": 56,
+    "question_type": "relative_position",
+    "object_list": [
+      "drawer_0",
+      "mirror_0",
+      "mirror_1",
+      "curtain_0",
+      "fan_0",
+      "blanket_0",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2"
+    ],
+    "question": "If you are standing at the curtain looking toward the blanket, is the drawer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "blanket_0",
+      "from": "curtain_0"
+    }
+  },
+  {
+    "id": 57,
+    "question_type": "relative_position",
+    "object_list": [
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "oven_3",
+      "fireplace_0",
+      "phone_0",
+      "wardrobe_0",
+      "desk_0"
+    ],
+    "question": "If you are standing at the wardrobe looking toward the desk, is the fireplace on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "desk_0",
+      "from": "wardrobe_0"
+    }
+  },
+  {
+    "id": 58,
+    "question_type": "relative_position",
+    "object_list": [
+      "recliner_0",
+      "router_0",
+      "dresser_0",
+      "dresser_1",
+      "rug_0",
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "phone_0",
+      "console_0",
+      "table_0"
+    ],
+    "question": "If you are standing at the console looking toward the rug, is the recliner on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "rug_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 59,
+    "question_type": "relative_position",
+    "object_list": [
+      "door_0",
+      "door_1",
+      "door_2",
+      "door_3",
+      "phone_0",
+      "router_0",
+      "basket_0",
+      "pantry_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2"
+    ],
+    "question": "If you are standing at the basket looking toward the phone, is the router on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "phone_0",
+      "from": "basket_0"
+    }
+  },
+  {
+    "id": 60,
+    "question_type": "relative_position",
+    "object_list": [
+      "mat_0",
+      "tv_0",
+      "phone_0",
+      "phone_1",
+      "phone_2",
+      "trashcan_0",
+      "radio_0",
+      "monitor_0",
+      "recliner_0"
+    ],
+    "question": "If you are standing at the tv looking toward the radio, is the monitor on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "radio_0",
+      "from": "tv_0"
+    }
+  },
+  {
+    "id": 61,
+    "question_type": "relative_position",
+    "object_list": [
+      "painting_0",
+      "tablet_0",
+      "teapot_0",
+      "tv_0",
+      "tv_1",
+      "tv_2",
+      "tv_3"
+    ],
+    "question": "If you are standing at the painting looking toward the teapot, is the tablet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "teapot_0",
+      "from": "painting_0"
+    }
+  },
+  {
+    "id": 62,
+    "question_type": "relative_position",
+    "object_list": [
+      "recliner_0",
+      "recliner_1",
+      "clock_0",
+      "bookshelf_0",
+      "cushion_0",
+      "shoes_0",
+      "shoes_1",
+      "shoes_2",
+      "shoes_3"
+    ],
+    "question": "If you are standing at the bookshelf looking toward the clock, is the cushion on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "clock_0",
+      "from": "bookshelf_0"
+    }
+  },
+  {
+    "id": 63,
+    "question_type": "relative_position",
+    "object_list": [
+      "trashcan_0",
+      "shoes_0",
+      "shoes_1",
+      "pillow_0",
+      "router_0",
+      "remote_0",
+      "cabinet_0"
+    ],
+    "question": "If you are standing at the router looking toward the trashcan, is the remote on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "trashcan_0",
+      "from": "router_0"
+    }
+  },
+  {
+    "id": 64,
+    "question_type": "relative_position",
+    "object_list": [
+      "nightstand_0",
+      "desk_0",
+      "lamp_0",
+      "lamp_1",
+      "lamp_2",
+      "tv_0",
+      "speaker_0",
+      "plant_0",
+      "plant_1"
+    ],
+    "question": "If you are standing at the nightstand looking toward the speaker, is the desk on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "speaker_0",
+      "from": "nightstand_0"
+    }
+  },
+  {
+    "id": 65,
+    "question_type": "relative_position",
+    "object_list": [
+      "towel_0",
+      "towel_1",
+      "towel_2",
+      "stool_0",
+      "toilet_0",
+      "teapot_0",
+      "wardrobe_0",
+      "wardrobe_1"
+    ],
+    "question": "If you are standing at the teapot looking toward the toilet, is the stool on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "toilet_0",
+      "from": "teapot_0"
+    }
+  },
+  {
+    "id": 66,
+    "question_type": "relative_position",
+    "object_list": [
+      "extensioncord_0",
+      "toilet_0",
+      "laptop_0",
+      "mug_0",
+      "mug_1",
+      "mug_2",
+      "mug_3",
+      "sink_0"
+    ],
+    "question": "If you are standing at the sink looking toward the extensioncord, is the toilet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "extensioncord_0",
+      "from": "sink_0"
+    }
+  },
+  {
+    "id": 67,
+    "question_type": "relative_position",
+    "object_list": [
+      "shoes_0",
+      "shoes_1",
+      "shoes_2",
+      "painting_0",
+      "plant_0",
+      "mirror_0",
+      "mirror_1",
+      "tablet_0",
+      "speaker_0",
+      "sink_0",
+      "door_0"
+    ],
+    "question": "If you are standing at the painting looking toward the sink, is the tablet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "sink_0",
+      "from": "painting_0"
+    }
+  },
+  {
+    "id": 68,
+    "question_type": "relative_position",
+    "object_list": [
+      "hamper_0",
+      "basket_0",
+      "humidifier_0",
+      "mop_0",
+      "mop_1",
+      "mop_2",
+      "mop_3"
+    ],
+    "question": "If you are standing at the hamper looking toward the humidifier, is the basket on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "humidifier_0",
+      "from": "hamper_0"
+    }
+  },
+  {
+    "id": 69,
+    "question_type": "relative_position",
+    "object_list": [
+      "router_0",
+      "router_1",
+      "mat_0",
+      "sink_0",
+      "thermostat_0"
+    ],
+    "question": "If you are standing at the sink looking toward the thermostat, is the mat on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "thermostat_0",
+      "from": "sink_0"
+    }
+  },
+  {
+    "id": 70,
+    "question_type": "relative_position",
+    "object_list": [
+      "thermostat_0",
+      "thermostat_1",
+      "thermostat_2",
+      "keyboard_0",
+      "armchair_0",
+      "armchair_1",
+      "blanket_0",
+      "ironingboard_0"
+    ],
+    "question": "If you are standing at the ironingboard looking toward the blanket, is the keyboard on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "blanket_0",
+      "from": "ironingboard_0"
+    }
+  },
+  {
+    "id": 71,
+    "question_type": "relative_position",
+    "object_list": [
+      "tablet_0",
+      "tablet_1",
+      "tablet_2",
+      "tablet_3",
+      "blanket_0",
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "blender_3",
+      "speaker_0",
+      "fridge_0",
+      "pillow_0",
+      "countertop_0"
+    ],
+    "question": "If you are standing at the blanket looking toward the speaker, is the fridge on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "speaker_0",
+      "from": "blanket_0"
+    }
+  },
+  {
+    "id": 72,
+    "question_type": "relative_position",
+    "object_list": [
+      "shoes_0",
+      "trashcan_0",
+      "tv_0",
+      "doormat_0",
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "blender_3",
+      "clock_0",
+      "mat_0",
+      "wardrobe_0"
+    ],
+    "question": "If you are standing at the clock looking toward the mat, is the tv on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mat_0",
+      "from": "clock_0"
+    }
+  },
+  {
+    "id": 73,
+    "question_type": "relative_position",
+    "object_list": [
+      "pillow_0",
+      "charger_0",
+      "sculpture_0",
+      "sculpture_1",
+      "coffeemaker_0",
+      "coffeemaker_1",
+      "coffeemaker_2",
+      "chair_0",
+      "armchair_0"
+    ],
+    "question": "If you are standing at the charger looking toward the pillow, is the armchair on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "pillow_0",
+      "from": "charger_0"
+    }
+  },
+  {
+    "id": 74,
+    "question_type": "relative_position",
+    "object_list": [
+      "mat_0",
+      "coffeemaker_0",
+      "fan_0",
+      "stool_0",
+      "sculpture_0",
+      "sculpture_1",
+      "sculpture_2",
+      "sculpture_3",
+      "countertop_0",
+      "table_0",
+      "table_1"
+    ],
+    "question": "If you are standing at the mat looking toward the fan, is the coffeemaker on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fan_0",
+      "from": "mat_0"
+    }
+  },
+  {
+    "id": 75,
+    "question_type": "relative_position",
+    "object_list": [
+      "speaker_0",
+      "mug_0",
+      "console_0",
+      "mop_0",
+      "stool_0",
+      "freezer_0",
+      "books_0",
+      "books_1"
+    ],
+    "question": "If you are standing at the console looking toward the mop, is the stool on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mop_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 76,
+    "question_type": "relative_position",
+    "object_list": [
+      "vacuum_0",
+      "ottoman_0",
+      "blanket_0",
+      "mug_0",
+      "mug_1",
+      "mug_2",
+      "mug_3",
+      "remote_0",
+      "remote_1",
+      "remote_2",
+      "remote_3",
+      "fireplace_0"
+    ],
+    "question": "If you are standing at the vacuum looking toward the ottoman, is the blanket on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "ottoman_0",
+      "from": "vacuum_0"
+    }
+  },
+  {
+    "id": 77,
+    "question_type": "relative_position",
+    "object_list": [
+      "basket_0",
+      "basket_1",
+      "basket_2",
+      "clock_0",
+      "vase_0",
+      "wardrobe_0"
+    ],
+    "question": "If you are standing at the wardrobe looking toward the clock, is the vase on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "clock_0",
+      "from": "wardrobe_0"
+    }
+  },
+  {
+    "id": 78,
+    "question_type": "relative_position",
+    "object_list": [
+      "vase_0",
+      "window_0",
+      "fireplace_0",
+      "fireplace_1",
+      "fireplace_2",
+      "broom_0"
+    ],
+    "question": "If you are standing at the window looking toward the broom, is the vase on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "broom_0",
+      "from": "window_0"
+    }
+  },
+  {
+    "id": 79,
+    "question_type": "relative_position",
+    "object_list": [
+      "towel_0",
+      "pillow_0",
+      "lamp_0",
+      "bookshelf_0",
+      "freezer_0",
+      "window_0",
+      "window_1",
+      "window_2",
+      "window_3",
+      "sculpture_0",
+      "mat_0",
+      "mat_1"
+    ],
+    "question": "If you are standing at the pillow looking toward the sculpture, is the towel on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "sculpture_0",
+      "from": "pillow_0"
+    }
+  },
+  {
+    "id": 80,
+    "question_type": "relative_position",
+    "object_list": [
+      "curtain_0",
+      "stool_0",
+      "bench_0",
+      "drawer_0",
+      "drawer_1",
+      "drawer_2",
+      "trashcan_0",
+      "trashcan_1",
+      "trashcan_2",
+      "trashcan_3",
+      "clock_0",
+      "bookshelf_0",
+      "remote_0"
+    ],
+    "question": "If you are standing at the remote looking toward the curtain, is the bookshelf on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "curtain_0",
+      "from": "remote_0"
+    }
+  },
+  {
+    "id": 81,
+    "question_type": "relative_position",
+    "object_list": [
+      "mat_0",
+      "mirror_0",
+      "projector_0",
+      "bookshelf_0",
+      "oven_0",
+      "charger_0",
+      "teapot_0",
+      "teapot_1",
+      "teapot_2",
+      "teapot_3"
+    ],
+    "question": "If you are standing at the projector looking toward the mat, is the mirror on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mat_0",
+      "from": "projector_0"
+    }
+  },
+  {
+    "id": 82,
+    "question_type": "relative_position",
+    "object_list": [
+      "coffeemaker_0",
+      "coffeemaker_1",
+      "coffeemaker_2",
+      "router_0",
+      "extensioncord_0",
+      "charger_0"
+    ],
+    "question": "If you are standing at the router looking toward the extensioncord, is the charger on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "extensioncord_0",
+      "from": "router_0"
+    }
+  },
+  {
+    "id": 83,
+    "question_type": "relative_position",
+    "object_list": [
+      "drawer_0",
+      "door_0",
+      "tablet_0",
+      "tablet_1",
+      "humidifier_0",
+      "mug_0",
+      "teapot_0",
+      "dresser_0",
+      "dresser_1",
+      "dresser_2"
+    ],
+    "question": "If you are standing at the mug looking toward the teapot, is the drawer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "teapot_0",
+      "from": "mug_0"
+    }
+  },
+  {
+    "id": 84,
+    "question_type": "relative_position",
+    "object_list": [
+      "sculpture_0",
+      "sculpture_1",
+      "sculpture_2",
+      "wardrobe_0",
+      "cushion_0",
+      "cabinet_0",
+      "laptop_0"
+    ],
+    "question": "If you are standing at the wardrobe looking toward the laptop, is the cushion on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "laptop_0",
+      "from": "wardrobe_0"
+    }
+  },
+  {
+    "id": 85,
+    "question_type": "relative_position",
+    "object_list": [
+      "laptop_0",
+      "bed_0",
+      "printer_0",
+      "printer_1",
+      "countertop_0"
+    ],
+    "question": "If you are standing at the countertop looking toward the bed, is the laptop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bed_0",
+      "from": "countertop_0"
+    }
+  },
+  {
+    "id": 86,
+    "question_type": "relative_position",
+    "object_list": [
+      "curtain_0",
+      "curtain_1",
+      "ottoman_0",
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "mirror_3",
+      "fireplace_0",
+      "cushion_0"
+    ],
+    "question": "If you are standing at the cushion looking toward the ottoman, is the fireplace on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "ottoman_0",
+      "from": "cushion_0"
+    }
+  },
+  {
+    "id": 87,
+    "question_type": "relative_position",
+    "object_list": [
+      "pantry_0",
+      "nightstand_0",
+      "oven_0",
+      "blanket_0",
+      "blanket_1"
+    ],
+    "question": "If you are standing at the nightstand looking toward the pantry, is the oven on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "pantry_0",
+      "from": "nightstand_0"
+    }
+  },
+  {
+    "id": 88,
+    "question_type": "relative_position",
+    "object_list": [
+      "mug_0",
+      "charger_0",
+      "charger_1",
+      "charger_2",
+      "charger_3",
+      "teapot_0",
+      "curtain_0",
+      "drawer_0",
+      "drawer_1",
+      "drawer_2",
+      "drawer_3"
+    ],
+    "question": "If you are standing at the mug looking toward the curtain, is the teapot on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "curtain_0",
+      "from": "mug_0"
+    }
+  },
+  {
+    "id": 89,
+    "question_type": "relative_position",
+    "object_list": [
+      "radio_0",
+      "blanket_0",
+      "candlestick_0",
+      "candlestick_1",
+      "candlestick_2",
+      "candlestick_3",
+      "pantry_0",
+      "pantry_1",
+      "doormat_0",
+      "drawer_0"
+    ],
+    "question": "If you are standing at the radio looking toward the doormat, is the drawer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "doormat_0",
+      "from": "radio_0"
+    }
+  },
+  {
+    "id": 90,
+    "question_type": "relative_position",
+    "object_list": [
+      "blender_0",
+      "extensioncord_0",
+      "remote_0",
+      "tv_0",
+      "fridge_0",
+      "fireplace_0",
+      "projector_0",
+      "projector_1",
+      "projector_2",
+      "projector_3"
+    ],
+    "question": "If you are standing at the fridge looking toward the blender, is the remote on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "blender_0",
+      "from": "fridge_0"
+    }
+  },
+  {
+    "id": 91,
+    "question_type": "relative_position",
+    "object_list": [
+      "lamp_0",
+      "keyboard_0",
+      "keyboard_1",
+      "keyboard_2",
+      "keyboard_3",
+      "stool_0",
+      "armchair_0",
+      "drawer_0",
+      "drawer_1",
+      "pillow_0",
+      "clock_0",
+      "thermostat_0"
+    ],
+    "question": "If you are standing at the thermostat looking toward the lamp, is the armchair on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "lamp_0",
+      "from": "thermostat_0"
+    }
+  },
+  {
+    "id": 92,
+    "question_type": "relative_position",
+    "object_list": [
+      "printer_0",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2",
+      "dishwasher_3",
+      "blender_0",
+      "sink_0",
+      "laptop_0",
+      "laptop_1",
+      "laptop_2",
+      "laptop_3",
+      "laundrybasket_0"
+    ],
+    "question": "If you are standing at the sink looking toward the laundrybasket, is the blender on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "laundrybasket_0",
+      "from": "sink_0"
+    }
+  },
+  {
+    "id": 93,
+    "question_type": "relative_position",
+    "object_list": [
+      "freezer_0",
+      "sofa_0",
+      "ottoman_0",
+      "fridge_0",
+      "kettle_0",
+      "remote_0",
+      "remote_1",
+      "blender_0"
+    ],
+    "question": "If you are standing at the freezer looking toward the fridge, is the kettle on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fridge_0",
+      "from": "freezer_0"
+    }
+  },
+  {
+    "id": 94,
+    "question_type": "relative_position",
+    "object_list": [
+      "pantry_0",
+      "pantry_1",
+      "pantry_2",
+      "recliner_0",
+      "printer_0",
+      "bookshelf_0"
+    ],
+    "question": "If you are standing at the recliner looking toward the printer, is the bookshelf on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "printer_0",
+      "from": "recliner_0"
+    }
+  },
+  {
+    "id": 95,
+    "question_type": "relative_position",
+    "object_list": [
+      "doormat_0",
+      "drawer_0",
+      "drawer_1",
+      "bookshelf_0",
+      "rug_0",
+      "blanket_0",
+      "freezer_0",
+      "towel_0",
+      "towel_1",
+      "towel_2",
+      "towel_3",
+      "curtain_0"
+    ],
+    "question": "If you are standing at the curtain looking toward the freezer, is the rug on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "freezer_0",
+      "from": "curtain_0"
+    }
+  },
+  {
+    "id": 96,
+    "question_type": "relative_position",
+    "object_list": [
+      "tv_0",
+      "sculpture_0",
+      "extensioncord_0",
+      "extensioncord_1",
+      "extensioncord_2",
+      "fan_0"
+    ],
+    "question": "If you are standing at the sculpture looking toward the fan, is the tv on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fan_0",
+      "from": "sculpture_0"
+    }
+  },
+  {
+    "id": 97,
+    "question_type": "relative_position",
+    "object_list": [
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "fridge_0",
+      "nightstand_0",
+      "toilet_0",
+      "recliner_0",
+      "bathtub_0",
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "doormat_0"
+    ],
+    "question": "If you are standing at the recliner looking toward the doormat, is the bathtub on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "doormat_0",
+      "from": "recliner_0"
+    }
+  },
+  {
+    "id": 98,
+    "question_type": "relative_position",
+    "object_list": [
+      "router_0",
+      "router_1",
+      "router_2",
+      "router_3",
+      "bench_0",
+      "stool_0",
+      "stool_1",
+      "speaker_0",
+      "ottoman_0",
+      "freezer_0"
+    ],
+    "question": "If you are standing at the bench looking toward the speaker, is the freezer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "speaker_0",
+      "from": "bench_0"
+    }
+  },
+  {
+    "id": 99,
+    "question_type": "relative_position",
+    "object_list": [
+      "sideboard_0",
+      "microwave_0",
+      "desk_0",
+      "pillow_0",
+      "router_0",
+      "trashcan_0",
+      "candlestick_0",
+      "candlestick_1",
+      "candlestick_2",
+      "blanket_0"
+    ],
+    "question": "If you are standing at the sideboard looking toward the desk, is the trashcan on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "desk_0",
+      "from": "sideboard_0"
+    }
+  },
+  {
+    "id": 100,
+    "question_type": "relative_position",
+    "object_list": [
+      "tablet_0",
+      "tablet_1",
+      "console_0",
+      "mat_0",
+      "oven_0",
+      "countertop_0",
+      "basket_0",
+      "basket_1"
+    ],
+    "question": "If you are standing at the oven looking toward the mat, is the countertop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mat_0",
+      "from": "oven_0"
+    }
+  },
+  {
+    "id": 101,
+    "question_type": "relative_position",
+    "object_list": [
+      "pantry_0",
+      "shoes_0",
+      "ottoman_0",
+      "ottoman_1",
+      "ottoman_2",
+      "blender_0",
+      "vase_0",
+      "vase_1",
+      "fan_0",
+      "projector_0",
+      "phone_0"
+    ],
+    "question": "If you are standing at the blender looking toward the projector, is the phone on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "projector_0",
+      "from": "blender_0"
+    }
+  },
+  {
+    "id": 102,
+    "question_type": "relative_position",
+    "object_list": [
+      "kettle_0",
+      "stool_0",
+      "shoes_0",
+      "shoes_1",
+      "phone_0"
+    ],
+    "question": "If you are standing at the stool looking toward the phone, is the kettle on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "phone_0",
+      "from": "stool_0"
+    }
+  },
+  {
+    "id": 103,
+    "question_type": "relative_position",
+    "object_list": [
+      "candlestick_0",
+      "tablet_0",
+      "tablet_1",
+      "tablet_2",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2",
+      "dishwasher_3",
+      "stove_0",
+      "drawer_0"
+    ],
+    "question": "If you are standing at the candlestick looking toward the stove, is the drawer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "stove_0",
+      "from": "candlestick_0"
+    }
+  },
+  {
+    "id": 104,
+    "question_type": "relative_position",
+    "object_list": [
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "oven_3",
+      "mirror_0",
+      "stool_0",
+      "cushion_0"
+    ],
+    "question": "If you are standing at the mirror looking toward the stool, is the cushion on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "stool_0",
+      "from": "mirror_0"
+    }
+  },
+  {
+    "id": 105,
+    "question_type": "relative_position",
+    "object_list": [
+      "dishwasher_0",
+      "basket_0",
+      "basket_1",
+      "shoes_0",
+      "kettle_0"
+    ],
+    "question": "If you are standing at the kettle looking toward the shoes, is the dishwasher on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "shoes_0",
+      "from": "kettle_0"
+    }
+  },
+  {
+    "id": 106,
+    "question_type": "relative_position",
+    "object_list": [
+      "desk_0",
+      "fan_0",
+      "curtain_0",
+      "fireplace_0",
+      "fridge_0",
+      "fridge_1",
+      "fridge_2",
+      "fridge_3",
+      "thermostat_0",
+      "stove_0",
+      "stove_1",
+      "stove_2",
+      "stove_3",
+      "console_0"
+    ],
+    "question": "If you are standing at the console looking toward the fan, is the thermostat on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fan_0",
+      "from": "console_0"
+    }
+  },
+  {
+    "id": 107,
+    "question_type": "relative_position",
+    "object_list": [
+      "tv_0",
+      "tv_1",
+      "lamp_0",
+      "blender_0",
+      "dresser_0",
+      "window_0",
+      "vacuum_0",
+      "vacuum_1",
+      "vacuum_2"
+    ],
+    "question": "If you are standing at the blender looking toward the dresser, is the lamp on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "dresser_0",
+      "from": "blender_0"
+    }
+  },
+  {
+    "id": 108,
+    "question_type": "relative_position",
+    "object_list": [
+      "books_0",
+      "printer_0",
+      "teapot_0",
+      "clock_0",
+      "clock_1",
+      "monitor_0"
+    ],
+    "question": "If you are standing at the printer looking toward the books, is the teapot on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "books_0",
+      "from": "printer_0"
+    }
+  },
+  {
+    "id": 109,
+    "question_type": "relative_position",
+    "object_list": [
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "fan_0",
+      "doormat_0",
+      "console_0",
+      "toaster_0",
+      "fireplace_0",
+      "recliner_0",
+      "recliner_1",
+      "recliner_2"
+    ],
+    "question": "If you are standing at the fireplace looking toward the doormat, is the console on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "doormat_0",
+      "from": "fireplace_0"
+    }
+  },
+  {
+    "id": 110,
+    "question_type": "relative_position",
+    "object_list": [
+      "chair_0",
+      "chair_1",
+      "recliner_0",
+      "recliner_1",
+      "curtain_0",
+      "pantry_0",
+      "laptop_0",
+      "mirror_0"
+    ],
+    "question": "If you are standing at the pantry looking toward the curtain, is the laptop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "curtain_0",
+      "from": "pantry_0"
+    }
+  },
+  {
+    "id": 111,
+    "question_type": "relative_position",
+    "object_list": [
+      "remote_0",
+      "ottoman_0",
+      "door_0",
+      "door_1",
+      "door_2",
+      "plant_0",
+      "phone_0",
+      "bench_0",
+      "sink_0"
+    ],
+    "question": "If you are standing at the ottoman looking toward the plant, is the phone on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "plant_0",
+      "from": "ottoman_0"
+    }
+  },
+  {
+    "id": 112,
+    "question_type": "relative_position",
+    "object_list": [
+      "projector_0",
+      "window_0",
+      "window_1",
+      "window_2",
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "laundrybasket_2",
+      "laundrybasket_3",
+      "table_0",
+      "painting_0",
+      "pillow_0"
+    ],
+    "question": "If you are standing at the projector looking toward the painting, is the pillow on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "painting_0",
+      "from": "projector_0"
+    }
+  },
+  {
+    "id": 113,
+    "question_type": "relative_position",
+    "object_list": [
+      "doormat_0",
+      "curtain_0",
+      "curtain_1",
+      "fireplace_0",
+      "extensioncord_0",
+      "vacuum_0",
+      "nightstand_0",
+      "vase_0",
+      "remote_0",
+      "remote_1"
+    ],
+    "question": "If you are standing at the fireplace looking toward the nightstand, is the doormat on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "nightstand_0",
+      "from": "fireplace_0"
+    }
+  },
+  {
+    "id": 114,
+    "question_type": "relative_position",
+    "object_list": [
+      "mug_0",
+      "drawer_0",
+      "drawer_1",
+      "drawer_2",
+      "drawer_3",
+      "sofa_0",
+      "console_0"
+    ],
+    "question": "If you are standing at the sofa looking toward the console, is the mug on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "console_0",
+      "from": "sofa_0"
+    }
+  },
+  {
+    "id": 115,
+    "question_type": "relative_position",
+    "object_list": [
+      "window_0",
+      "blender_0",
+      "router_0",
+      "router_1",
+      "keyboard_0"
+    ],
+    "question": "If you are standing at the blender looking toward the window, is the keyboard on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "window_0",
+      "from": "blender_0"
+    }
+  },
+  {
+    "id": 116,
+    "question_type": "relative_position",
+    "object_list": [
+      "candlestick_0",
+      "blanket_0",
+      "monitor_0",
+      "remote_0",
+      "bench_0",
+      "window_0",
+      "window_1",
+      "window_2",
+      "trashcan_0",
+      "trashcan_1",
+      "trashcan_2",
+      "toilet_0"
+    ],
+    "question": "If you are standing at the toilet looking toward the candlestick, is the blanket on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "candlestick_0",
+      "from": "toilet_0"
+    }
+  },
+  {
+    "id": 117,
+    "question_type": "relative_position",
+    "object_list": [
+      "painting_0",
+      "coffeemaker_0",
+      "broom_0",
+      "fridge_0",
+      "chair_0",
+      "chair_1",
+      "chair_2"
+    ],
+    "question": "If you are standing at the broom looking toward the painting, is the coffeemaker on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "painting_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 118,
+    "question_type": "relative_position",
+    "object_list": [
+      "cushion_0",
+      "console_0",
+      "console_1",
+      "console_2",
+      "console_3",
+      "shoes_0",
+      "mop_0",
+      "sink_0",
+      "fireplace_0",
+      "fireplace_1"
+    ],
+    "question": "If you are standing at the mop looking toward the cushion, is the shoes on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "cushion_0",
+      "from": "mop_0"
+    }
+  },
+  {
+    "id": 119,
+    "question_type": "relative_position",
+    "object_list": [
+      "nightstand_0",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "recliner_0",
+      "door_0",
+      "printer_0",
+      "toilet_0",
+      "microwave_0",
+      "lamp_0",
+      "lamp_1",
+      "lamp_2"
+    ],
+    "question": "If you are standing at the nightstand looking toward the recliner, is the door on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "recliner_0",
+      "from": "nightstand_0"
+    }
+  },
+  {
+    "id": 120,
+    "question_type": "relative_position",
+    "object_list": [
+      "stove_0",
+      "stove_1",
+      "fan_0",
+      "basket_0",
+      "microwave_0"
+    ],
+    "question": "If you are standing at the microwave looking toward the fan, is the basket on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fan_0",
+      "from": "microwave_0"
+    }
+  },
+  {
+    "id": 121,
+    "question_type": "relative_position",
+    "object_list": [
+      "router_0",
+      "tablet_0",
+      "oven_0",
+      "sculpture_0",
+      "sculpture_1",
+      "sculpture_2",
+      "sculpture_3",
+      "stove_0",
+      "mat_0",
+      "printer_0",
+      "pillow_0",
+      "pillow_1"
+    ],
+    "question": "If you are standing at the router looking toward the mat, is the oven on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mat_0",
+      "from": "router_0"
+    }
+  },
+  {
+    "id": 122,
+    "question_type": "relative_position",
+    "object_list": [
+      "drawer_0",
+      "fan_0",
+      "fan_1",
+      "broom_0",
+      "stove_0",
+      "stove_1",
+      "mop_0"
+    ],
+    "question": "If you are standing at the mop looking toward the broom, is the drawer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "broom_0",
+      "from": "mop_0"
+    }
+  },
+  {
+    "id": 123,
+    "question_type": "relative_position",
+    "object_list": [
+      "pillow_0",
+      "vase_0",
+      "bathtub_0",
+      "ottoman_0",
+      "fridge_0",
+      "wardrobe_0",
+      "wardrobe_1",
+      "wardrobe_2",
+      "table_0"
+    ],
+    "question": "If you are standing at the pillow looking toward the bathtub, is the vase on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bathtub_0",
+      "from": "pillow_0"
+    }
+  },
+  {
+    "id": 124,
+    "question_type": "relative_position",
+    "object_list": [
+      "teapot_0",
+      "teapot_1",
+      "teapot_2",
+      "teapot_3",
+      "rug_0",
+      "desk_0",
+      "desk_1",
+      "desk_2",
+      "freezer_0",
+      "tablet_0"
+    ],
+    "question": "If you are standing at the rug looking toward the tablet, is the freezer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "tablet_0",
+      "from": "rug_0"
+    }
+  },
+  {
+    "id": 125,
+    "question_type": "relative_position",
+    "object_list": [
+      "charger_0",
+      "bed_0",
+      "bed_1",
+      "pillow_0",
+      "toaster_0",
+      "toaster_1",
+      "toaster_2",
+      "toaster_3",
+      "towel_0"
+    ],
+    "question": "If you are standing at the towel looking toward the pillow, is the charger on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "pillow_0",
+      "from": "towel_0"
+    }
+  },
+  {
+    "id": 126,
+    "question_type": "relative_position",
+    "object_list": [
+      "tv_0",
+      "tv_1",
+      "towel_0",
+      "chair_0",
+      "vacuum_0"
+    ],
+    "question": "If you are standing at the towel looking toward the chair, is the vacuum on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "chair_0",
+      "from": "towel_0"
+    }
+  },
+  {
+    "id": 127,
+    "question_type": "relative_position",
+    "object_list": [
+      "keyboard_0",
+      "cushion_0",
+      "cushion_1",
+      "cushion_2",
+      "bookshelf_0",
+      "towel_0"
+    ],
+    "question": "If you are standing at the towel looking toward the bookshelf, is the keyboard on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bookshelf_0",
+      "from": "towel_0"
+    }
+  },
+  {
+    "id": 128,
+    "question_type": "relative_position",
+    "object_list": [
+      "stool_0",
+      "countertop_0",
+      "broom_0",
+      "broom_1",
+      "broom_2",
+      "sideboard_0"
+    ],
+    "question": "If you are standing at the stool looking toward the countertop, is the sideboard on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "countertop_0",
+      "from": "stool_0"
+    }
+  },
+  {
+    "id": 129,
+    "question_type": "relative_position",
+    "object_list": [
+      "lamp_0",
+      "armchair_0",
+      "door_0",
+      "ottoman_0",
+      "tv_0",
+      "tv_1",
+      "dresser_0",
+      "bench_0",
+      "radio_0"
+    ],
+    "question": "If you are standing at the bench looking toward the dresser, is the lamp on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "dresser_0",
+      "from": "bench_0"
+    }
+  },
+  {
+    "id": 130,
+    "question_type": "relative_position",
+    "object_list": [
+      "drawer_0",
+      "mirror_0",
+      "cabinet_0",
+      "blender_0",
+      "blender_1",
+      "toaster_0",
+      "desk_0",
+      "towel_0",
+      "towel_1",
+      "towel_2"
+    ],
+    "question": "If you are standing at the cabinet looking toward the toaster, is the desk on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "toaster_0",
+      "from": "cabinet_0"
+    }
+  },
+  {
+    "id": 131,
+    "question_type": "relative_position",
+    "object_list": [
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "shoes_0",
+      "charger_0",
+      "books_0",
+      "window_0",
+      "ottoman_0",
+      "candlestick_0",
+      "thermostat_0",
+      "thermostat_1",
+      "thermostat_2"
+    ],
+    "question": "If you are standing at the shoes looking toward the candlestick, is the ottoman on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "candlestick_0",
+      "from": "shoes_0"
+    }
+  },
+  {
+    "id": 132,
+    "question_type": "relative_position",
+    "object_list": [
+      "freezer_0",
+      "freezer_1",
+      "wardrobe_0",
+      "thermostat_0",
+      "countertop_0"
+    ],
+    "question": "If you are standing at the wardrobe looking toward the countertop, is the thermostat on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "countertop_0",
+      "from": "wardrobe_0"
+    }
+  },
+  {
+    "id": 133,
+    "question_type": "relative_position",
+    "object_list": [
+      "radio_0",
+      "router_0",
+      "stove_0",
+      "kettle_0",
+      "humidifier_0",
+      "humidifier_1",
+      "extensioncord_0",
+      "remote_0",
+      "remote_1",
+      "remote_2",
+      "remote_3"
+    ],
+    "question": "If you are standing at the stove looking toward the router, is the kettle on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "router_0",
+      "from": "stove_0"
+    }
+  },
+  {
+    "id": 134,
+    "question_type": "relative_position",
+    "object_list": [
+      "fridge_0",
+      "cabinet_0",
+      "cabinet_1",
+      "thermostat_0",
+      "stove_0"
+    ],
+    "question": "If you are standing at the thermostat looking toward the fridge, is the stove on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fridge_0",
+      "from": "thermostat_0"
+    }
+  },
+  {
+    "id": 135,
+    "question_type": "relative_position",
+    "object_list": [
+      "coffeemaker_0",
+      "sculpture_0",
+      "dishwasher_0",
+      "bathtub_0",
+      "printer_0",
+      "vacuum_0",
+      "humidifier_0",
+      "humidifier_1",
+      "humidifier_2",
+      "bookshelf_0"
+    ],
+    "question": "If you are standing at the printer looking toward the bookshelf, is the dishwasher on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bookshelf_0",
+      "from": "printer_0"
+    }
+  },
+  {
+    "id": 136,
+    "question_type": "relative_position",
+    "object_list": [
+      "sink_0",
+      "projector_0",
+      "candlestick_0",
+      "wardrobe_0",
+      "wardrobe_1",
+      "wardrobe_2",
+      "wardrobe_3",
+      "oven_0",
+      "bench_0",
+      "bench_1"
+    ],
+    "question": "If you are standing at the projector looking toward the sink, is the candlestick on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "sink_0",
+      "from": "projector_0"
+    }
+  },
+  {
+    "id": 137,
+    "question_type": "relative_position",
+    "object_list": [
+      "mop_0",
+      "toilet_0",
+      "pillow_0",
+      "pillow_1",
+      "pillow_2",
+      "projector_0",
+      "nightstand_0",
+      "humidifier_0",
+      "coffeemaker_0",
+      "coffeemaker_1",
+      "console_0"
+    ],
+    "question": "If you are standing at the mop looking toward the nightstand, is the humidifier on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "nightstand_0",
+      "from": "mop_0"
+    }
+  },
+  {
+    "id": 138,
+    "question_type": "relative_position",
+    "object_list": [
+      "tv_0",
+      "clock_0",
+      "blanket_0",
+      "mug_0",
+      "mug_1",
+      "trashcan_0",
+      "hamper_0"
+    ],
+    "question": "If you are standing at the tv looking toward the clock, is the trashcan on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "clock_0",
+      "from": "tv_0"
+    }
+  },
+  {
+    "id": 139,
+    "question_type": "relative_position",
+    "object_list": [
+      "radio_0",
+      "radio_1",
+      "desk_0",
+      "toaster_0",
+      "tv_0",
+      "fridge_0",
+      "books_0",
+      "books_1",
+      "wardrobe_0",
+      "shoes_0"
+    ],
+    "question": "If you are standing at the wardrobe looking toward the tv, is the toaster on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "tv_0",
+      "from": "wardrobe_0"
+    }
+  },
+  {
+    "id": 140,
+    "question_type": "relative_position",
+    "object_list": [
+      "mop_0",
+      "mug_0",
+      "mug_1",
+      "mug_2",
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "blender_3",
+      "teapot_0",
+      "charger_0"
+    ],
+    "question": "If you are standing at the mop looking toward the charger, is the teapot on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "charger_0",
+      "from": "mop_0"
+    }
+  },
+  {
+    "id": 141,
+    "question_type": "relative_position",
+    "object_list": [
+      "laundrybasket_0",
+      "bookshelf_0",
+      "bookshelf_1",
+      "bookshelf_2",
+      "bookshelf_3",
+      "cabinet_0",
+      "blanket_0",
+      "drawer_0"
+    ],
+    "question": "If you are standing at the blanket looking toward the drawer, is the cabinet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "drawer_0",
+      "from": "blanket_0"
+    }
+  },
+  {
+    "id": 142,
+    "question_type": "relative_position",
+    "object_list": [
+      "router_0",
+      "blanket_0",
+      "blanket_1",
+      "wardrobe_0",
+      "sideboard_0",
+      "toilet_0",
+      "hamper_0",
+      "thermostat_0",
+      "thermostat_1",
+      "thermostat_2"
+    ],
+    "question": "If you are standing at the router looking toward the wardrobe, is the toilet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "wardrobe_0",
+      "from": "router_0"
+    }
+  },
+  {
+    "id": 143,
+    "question_type": "relative_position",
+    "object_list": [
+      "books_0",
+      "mug_0",
+      "lamp_0",
+      "nightstand_0",
+      "nightstand_1",
+      "painting_0",
+      "dresser_0",
+      "dresser_1",
+      "dresser_2",
+      "dresser_3",
+      "bed_0"
+    ],
+    "question": "If you are standing at the mug looking toward the lamp, is the bed on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "lamp_0",
+      "from": "mug_0"
+    }
+  },
+  {
+    "id": 144,
+    "question_type": "relative_position",
+    "object_list": [
+      "remote_0",
+      "window_0",
+      "blender_0",
+      "blender_1",
+      "bathtub_0",
+      "bed_0"
+    ],
+    "question": "If you are standing at the bathtub looking toward the bed, is the remote on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bed_0",
+      "from": "bathtub_0"
+    }
+  },
+  {
+    "id": 145,
+    "question_type": "relative_position",
+    "object_list": [
+      "shoes_0",
+      "basket_0",
+      "fireplace_0",
+      "candlestick_0",
+      "candlestick_1",
+      "candlestick_2",
+      "coffeemaker_0",
+      "coffeemaker_1",
+      "coffeemaker_2"
+    ],
+    "question": "If you are standing at the fireplace looking toward the shoes, is the basket on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "shoes_0",
+      "from": "fireplace_0"
+    }
+  },
+  {
+    "id": 146,
+    "question_type": "relative_position",
+    "object_list": [
+      "thermostat_0",
+      "thermostat_1",
+      "thermostat_2",
+      "table_0",
+      "ottoman_0",
+      "mirror_0"
+    ],
+    "question": "If you are standing at the ottoman looking toward the mirror, is the table on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mirror_0",
+      "from": "ottoman_0"
+    }
+  },
+  {
+    "id": 147,
+    "question_type": "relative_position",
+    "object_list": [
+      "radio_0",
+      "router_0",
+      "router_1",
+      "router_2",
+      "router_3",
+      "window_0",
+      "toilet_0",
+      "sculpture_0",
+      "table_0",
+      "blender_0",
+      "monitor_0"
+    ],
+    "question": "If you are standing at the monitor looking toward the blender, is the table on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "blender_0",
+      "from": "monitor_0"
+    }
+  },
+  {
+    "id": 148,
+    "question_type": "relative_position",
+    "object_list": [
+      "fridge_0",
+      "thermostat_0",
+      "sink_0",
+      "sink_1",
+      "speaker_0",
+      "laundrybasket_0",
+      "tablet_0",
+      "tablet_1",
+      "tablet_2"
+    ],
+    "question": "If you are standing at the speaker looking toward the laundrybasket, is the fridge on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "laundrybasket_0",
+      "from": "speaker_0"
+    }
+  },
+  {
+    "id": 149,
+    "question_type": "relative_position",
+    "object_list": [
+      "mug_0",
+      "trashcan_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2",
+      "nightstand_3",
+      "dishwasher_0",
+      "dishwasher_1",
+      "dishwasher_2",
+      "dishwasher_3",
+      "monitor_0",
+      "mirror_0",
+      "sideboard_0"
+    ],
+    "question": "If you are standing at the mirror looking toward the mug, is the monitor on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mug_0",
+      "from": "mirror_0"
+    }
+  },
+  {
+    "id": 150,
+    "question_type": "relative_position",
+    "object_list": [
+      "vase_0",
+      "hamper_0",
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "toaster_0",
+      "fan_0",
+      "sink_0",
+      "extensioncord_0",
+      "remote_0"
+    ],
+    "question": "If you are standing at the toaster looking toward the hamper, is the fan on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "hamper_0",
+      "from": "toaster_0"
+    }
+  },
+  {
+    "id": 151,
+    "question_type": "relative_position",
+    "object_list": [
+      "mirror_0",
+      "mirror_1",
+      "mirror_2",
+      "keyboard_0",
+      "keyboard_1",
+      "sculpture_0",
+      "doormat_0",
+      "recliner_0"
+    ],
+    "question": "If you are standing at the recliner looking toward the doormat, is the sculpture on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "doormat_0",
+      "from": "recliner_0"
+    }
+  },
+  {
+    "id": 152,
+    "question_type": "relative_position",
+    "object_list": [
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "laundrybasket_2",
+      "laundrybasket_3",
+      "blender_0",
+      "kettle_0",
+      "oven_0",
+      "drawer_0",
+      "desk_0",
+      "stool_0",
+      "charger_0",
+      "charger_1",
+      "charger_2",
+      "charger_3"
+    ],
+    "question": "If you are standing at the drawer looking toward the stool, is the kettle on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "stool_0",
+      "from": "drawer_0"
+    }
+  },
+  {
+    "id": 153,
+    "question_type": "relative_position",
+    "object_list": [
+      "dresser_0",
+      "vacuum_0",
+      "vacuum_1",
+      "candlestick_0",
+      "mirror_0",
+      "mug_0",
+      "recliner_0",
+      "countertop_0",
+      "sofa_0"
+    ],
+    "question": "If you are standing at the dresser looking toward the candlestick, is the countertop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "candlestick_0",
+      "from": "dresser_0"
+    }
+  },
+  {
+    "id": 154,
+    "question_type": "relative_position",
+    "object_list": [
+      "fridge_0",
+      "ironingboard_0",
+      "charger_0",
+      "charger_1",
+      "candlestick_0"
+    ],
+    "question": "If you are standing at the candlestick looking toward the ironingboard, is the fridge on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "ironingboard_0",
+      "from": "candlestick_0"
+    }
+  },
+  {
+    "id": 155,
+    "question_type": "relative_position",
+    "object_list": [
+      "projector_0",
+      "vase_0",
+      "blender_0",
+      "blender_1",
+      "blender_2",
+      "blender_3",
+      "extensioncord_0",
+      "stool_0",
+      "stool_1",
+      "stool_2",
+      "stool_3",
+      "candlestick_0",
+      "oven_0"
+    ],
+    "question": "If you are standing at the projector looking toward the extensioncord, is the oven on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "extensioncord_0",
+      "from": "projector_0"
+    }
+  },
+  {
+    "id": 156,
+    "question_type": "relative_position",
+    "object_list": [
+      "cabinet_0",
+      "candlestick_0",
+      "keyboard_0",
+      "lamp_0",
+      "speaker_0",
+      "drawer_0",
+      "drawer_1"
+    ],
+    "question": "If you are standing at the lamp looking toward the speaker, is the candlestick on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "speaker_0",
+      "from": "lamp_0"
+    }
+  },
+  {
+    "id": 157,
+    "question_type": "relative_position",
+    "object_list": [
+      "mop_0",
+      "curtain_0",
+      "phone_0",
+      "printer_0",
+      "printer_1",
+      "printer_2",
+      "trashcan_0",
+      "trashcan_1",
+      "bookshelf_0"
+    ],
+    "question": "If you are standing at the bookshelf looking toward the phone, is the mop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "phone_0",
+      "from": "bookshelf_0"
+    }
+  },
+  {
+    "id": 158,
+    "question_type": "relative_position",
+    "object_list": [
+      "stove_0",
+      "coffeemaker_0",
+      "phone_0",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "curtain_3",
+      "remote_0",
+      "remote_1",
+      "remote_2",
+      "oven_0"
+    ],
+    "question": "If you are standing at the phone looking toward the stove, is the coffeemaker on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "stove_0",
+      "from": "phone_0"
+    }
+  },
+  {
+    "id": 159,
+    "question_type": "relative_position",
+    "object_list": [
+      "mug_0",
+      "mug_1",
+      "mug_2",
+      "mug_3",
+      "painting_0",
+      "towel_0",
+      "charger_0",
+      "cabinet_0",
+      "sculpture_0"
+    ],
+    "question": "If you are standing at the cabinet looking toward the charger, is the towel on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "charger_0",
+      "from": "cabinet_0"
+    }
+  },
+  {
+    "id": 160,
+    "question_type": "relative_position",
+    "object_list": [
+      "books_0",
+      "fridge_0",
+      "humidifier_0",
+      "sideboard_0",
+      "sideboard_1",
+      "sideboard_2",
+      "broom_0",
+      "broom_1"
+    ],
+    "question": "If you are standing at the books looking toward the humidifier, is the fridge on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "humidifier_0",
+      "from": "books_0"
+    }
+  },
+  {
+    "id": 161,
+    "question_type": "relative_position",
+    "object_list": [
+      "wardrobe_0",
+      "trashcan_0",
+      "mat_0",
+      "mat_1",
+      "mat_2",
+      "mat_3",
+      "vase_0",
+      "vase_1",
+      "vase_2",
+      "nightstand_0"
+    ],
+    "question": "If you are standing at the trashcan looking toward the nightstand, is the wardrobe on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "nightstand_0",
+      "from": "trashcan_0"
+    }
+  },
+  {
+    "id": 162,
+    "question_type": "relative_position",
+    "object_list": [
+      "stove_0",
+      "candlestick_0",
+      "pantry_0",
+      "pantry_1",
+      "pantry_2",
+      "books_0",
+      "sofa_0",
+      "trashcan_0"
+    ],
+    "question": "If you are standing at the sofa looking toward the candlestick, is the books on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "candlestick_0",
+      "from": "sofa_0"
+    }
+  },
+  {
+    "id": 163,
+    "question_type": "relative_position",
+    "object_list": [
+      "laptop_0",
+      "clock_0",
+      "laundrybasket_0",
+      "laundrybasket_1",
+      "laundrybasket_2",
+      "monitor_0",
+      "drawer_0",
+      "drawer_1"
+    ],
+    "question": "If you are standing at the laptop looking toward the monitor, is the clock on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "monitor_0",
+      "from": "laptop_0"
+    }
+  },
+  {
+    "id": 164,
+    "question_type": "relative_position",
+    "object_list": [
+      "drawer_0",
+      "drawer_1",
+      "ironingboard_0",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "curtain_3",
+      "countertop_0",
+      "fireplace_0"
+    ],
+    "question": "If you are standing at the fireplace looking toward the ironingboard, is the countertop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "ironingboard_0",
+      "from": "fireplace_0"
+    }
+  },
+  {
+    "id": 165,
+    "question_type": "relative_position",
+    "object_list": [
+      "vase_0",
+      "mop_0",
+      "mop_1",
+      "projector_0",
+      "drawer_0",
+      "recliner_0",
+      "curtain_0",
+      "shoes_0"
+    ],
+    "question": "If you are standing at the recliner looking toward the shoes, is the drawer on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "shoes_0",
+      "from": "recliner_0"
+    }
+  },
+  {
+    "id": 166,
+    "question_type": "relative_position",
+    "object_list": [
+      "plant_0",
+      "plant_1",
+      "plant_2",
+      "extensioncord_0",
+      "extensioncord_1",
+      "extensioncord_2",
+      "extensioncord_3",
+      "microwave_0",
+      "remote_0",
+      "bookshelf_0"
+    ],
+    "question": "If you are standing at the remote looking toward the microwave, is the bookshelf on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "microwave_0",
+      "from": "remote_0"
+    }
+  },
+  {
+    "id": 167,
+    "question_type": "relative_position",
+    "object_list": [
+      "armchair_0",
+      "armchair_1",
+      "bathtub_0",
+      "curtain_0",
+      "cabinet_0"
+    ],
+    "question": "If you are standing at the bathtub looking toward the cabinet, is the curtain on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "cabinet_0",
+      "from": "bathtub_0"
+    }
+  },
+  {
+    "id": 168,
+    "question_type": "relative_position",
+    "object_list": [
+      "toaster_0",
+      "thermostat_0",
+      "fridge_0",
+      "nightstand_0",
+      "countertop_0",
+      "hamper_0",
+      "tv_0",
+      "router_0",
+      "router_1",
+      "router_2"
+    ],
+    "question": "If you are standing at the toaster looking toward the nightstand, is the countertop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "nightstand_0",
+      "from": "toaster_0"
+    }
+  },
+  {
+    "id": 169,
+    "question_type": "relative_position",
+    "object_list": [
+      "fan_0",
+      "phone_0",
+      "phone_1",
+      "phone_2",
+      "phone_3",
+      "cabinet_0",
+      "mop_0",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2",
+      "nightstand_3",
+      "tv_0"
+    ],
+    "question": "If you are standing at the cabinet looking toward the fan, is the tv on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fan_0",
+      "from": "cabinet_0"
+    }
+  },
+  {
+    "id": 170,
+    "question_type": "relative_position",
+    "object_list": [
+      "microwave_0",
+      "sofa_0",
+      "sofa_1",
+      "sofa_2",
+      "curtain_0",
+      "curtain_1",
+      "curtain_2",
+      "curtain_3",
+      "stool_0",
+      "countertop_0"
+    ],
+    "question": "If you are standing at the countertop looking toward the microwave, is the stool on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "microwave_0",
+      "from": "countertop_0"
+    }
+  },
+  {
+    "id": 171,
+    "question_type": "relative_position",
+    "object_list": [
+      "remote_0",
+      "wardrobe_0",
+      "oven_0",
+      "oven_1",
+      "oven_2",
+      "oven_3",
+      "freezer_0"
+    ],
+    "question": "If you are standing at the freezer looking toward the remote, is the wardrobe on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "remote_0",
+      "from": "freezer_0"
+    }
+  },
+  {
+    "id": 172,
+    "question_type": "relative_position",
+    "object_list": [
+      "door_0",
+      "bathtub_0",
+      "bathtub_1",
+      "bookshelf_0",
+      "bookshelf_1",
+      "bookshelf_2",
+      "bookshelf_3",
+      "fan_0",
+      "router_0"
+    ],
+    "question": "If you are standing at the router looking toward the fan, is the door on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fan_0",
+      "from": "router_0"
+    }
+  },
+  {
+    "id": 173,
+    "question_type": "relative_position",
+    "object_list": [
+      "doormat_0",
+      "charger_0",
+      "basket_0",
+      "table_0",
+      "table_1"
+    ],
+    "question": "If you are standing at the charger looking toward the basket, is the doormat on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "basket_0",
+      "from": "charger_0"
+    }
+  },
+  {
+    "id": 174,
+    "question_type": "relative_position",
+    "object_list": [
+      "humidifier_0",
+      "bed_0",
+      "ironingboard_0",
+      "ironingboard_1",
+      "vacuum_0",
+      "fan_0",
+      "projector_0"
+    ],
+    "question": "If you are standing at the vacuum looking toward the bed, is the humidifier on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bed_0",
+      "from": "vacuum_0"
+    }
+  },
+  {
+    "id": 175,
+    "question_type": "relative_position",
+    "object_list": [
+      "broom_0",
+      "desk_0",
+      "books_0",
+      "books_1",
+      "books_2",
+      "pantry_0",
+      "candlestick_0",
+      "candlestick_1",
+      "charger_0",
+      "freezer_0",
+      "table_0"
+    ],
+    "question": "If you are standing at the freezer looking toward the table, is the pantry on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "table_0",
+      "from": "freezer_0"
+    }
+  },
+  {
+    "id": 176,
+    "question_type": "relative_position",
+    "object_list": [
+      "phone_0",
+      "mop_0",
+      "remote_0",
+      "table_0",
+      "table_1"
+    ],
+    "question": "If you are standing at the remote looking toward the phone, is the mop on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "phone_0",
+      "from": "remote_0"
+    }
+  },
+  {
+    "id": 177,
+    "question_type": "relative_position",
+    "object_list": [
+      "sculpture_0",
+      "sink_0",
+      "console_0",
+      "dishwasher_0",
+      "microwave_0",
+      "microwave_1",
+      "microwave_2",
+      "microwave_3"
+    ],
+    "question": "If you are standing at the sculpture looking toward the console, is the dishwasher on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "console_0",
+      "from": "sculpture_0"
+    }
+  },
+  {
+    "id": 178,
+    "question_type": "relative_position",
+    "object_list": [
+      "keyboard_0",
+      "recliner_0",
+      "bench_0",
+      "bench_1",
+      "clock_0",
+      "microwave_0",
+      "microwave_1",
+      "microwave_2",
+      "microwave_3",
+      "desk_0"
+    ],
+    "question": "If you are standing at the desk looking toward the clock, is the keyboard on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "clock_0",
+      "from": "desk_0"
+    }
+  },
+  {
+    "id": 179,
+    "question_type": "relative_position",
+    "object_list": [
+      "plant_0",
+      "plant_1",
+      "lamp_0",
+      "sculpture_0",
+      "sculpture_1",
+      "sculpture_2",
+      "laundrybasket_0",
+      "kettle_0",
+      "mug_0"
+    ],
+    "question": "If you are standing at the kettle looking toward the laundrybasket, is the mug on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "laundrybasket_0",
+      "from": "kettle_0"
+    }
+  },
+  {
+    "id": 180,
+    "question_type": "relative_position",
+    "object_list": [
+      "sofa_0",
+      "vase_0",
+      "curtain_0",
+      "vacuum_0",
+      "vacuum_1",
+      "bookshelf_0",
+      "dishwasher_0"
+    ],
+    "question": "If you are standing at the curtain looking toward the sofa, is the dishwasher on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "sofa_0",
+      "from": "curtain_0"
+    }
+  },
+  {
+    "id": 181,
+    "question_type": "relative_position",
+    "object_list": [
+      "radio_0",
+      "radio_1",
+      "radio_2",
+      "drawer_0",
+      "phone_0",
+      "trashcan_0",
+      "trashcan_1",
+      "trashcan_2",
+      "trashcan_3",
+      "clock_0",
+      "doormat_0",
+      "tablet_0"
+    ],
+    "question": "If you are standing at the phone looking toward the clock, is the tablet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "clock_0",
+      "from": "phone_0"
+    }
+  },
+  {
+    "id": 182,
+    "question_type": "relative_position",
+    "object_list": [
+      "humidifier_0",
+      "humidifier_1",
+      "cabinet_0",
+      "thermostat_0",
+      "extensioncord_0"
+    ],
+    "question": "If you are standing at the cabinet looking toward the thermostat, is the extensioncord on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "thermostat_0",
+      "from": "cabinet_0"
+    }
+  },
+  {
+    "id": 183,
+    "question_type": "relative_position",
+    "object_list": [
+      "sink_0",
+      "cabinet_0",
+      "blender_0",
+      "blender_1",
+      "window_0",
+      "mug_0",
+      "countertop_0"
+    ],
+    "question": "If you are standing at the mug looking toward the window, is the cabinet on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "window_0",
+      "from": "mug_0"
+    }
+  },
+  {
+    "id": 184,
+    "question_type": "relative_position",
+    "object_list": [
+      "hamper_0",
+      "countertop_0",
+      "lamp_0",
+      "lamp_1",
+      "vacuum_0",
+      "thermostat_0",
+      "pillow_0",
+      "dresser_0",
+      "dresser_1",
+      "dresser_2",
+      "dresser_3"
+    ],
+    "question": "If you are standing at the hamper looking toward the pillow, is the vacuum on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "pillow_0",
+      "from": "hamper_0"
+    }
+  },
+  {
+    "id": 185,
+    "question_type": "relative_position",
+    "object_list": [
+      "sideboard_0",
+      "laptop_0",
+      "tv_0",
+      "tv_1",
+      "toaster_0",
+      "toaster_1",
+      "toaster_2",
+      "toaster_3",
+      "drawer_0",
+      "sofa_0"
+    ],
+    "question": "If you are standing at the laptop looking toward the sideboard, is the sofa on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "sideboard_0",
+      "from": "laptop_0"
+    }
+  },
+  {
+    "id": 186,
+    "question_type": "relative_position",
+    "object_list": [
+      "broom_0",
+      "phone_0",
+      "phone_1",
+      "phone_2",
+      "teapot_0",
+      "sofa_0",
+      "oven_0",
+      "countertop_0"
+    ],
+    "question": "If you are standing at the teapot looking toward the countertop, is the sofa on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "countertop_0",
+      "from": "teapot_0"
+    }
+  },
+  {
+    "id": 187,
+    "question_type": "relative_position",
+    "object_list": [
+      "projector_0",
+      "projector_1",
+      "projector_2",
+      "microwave_0",
+      "books_0",
+      "broom_0"
+    ],
+    "question": "If you are standing at the broom looking toward the microwave, is the books on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "microwave_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 188,
+    "question_type": "relative_position",
+    "object_list": [
+      "toilet_0",
+      "tv_0",
+      "clock_0",
+      "clock_1",
+      "clock_2",
+      "clock_3",
+      "doormat_0",
+      "armchair_0",
+      "armchair_1",
+      "armchair_2",
+      "armchair_3"
+    ],
+    "question": "If you are standing at the doormat looking toward the toilet, is the tv on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "toilet_0",
+      "from": "doormat_0"
+    }
+  },
+  {
+    "id": 189,
+    "question_type": "relative_position",
+    "object_list": [
+      "countertop_0",
+      "wardrobe_0",
+      "ironingboard_0",
+      "curtain_0",
+      "mat_0",
+      "mat_1",
+      "plant_0"
+    ],
+    "question": "If you are standing at the countertop looking toward the wardrobe, is the plant on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "wardrobe_0",
+      "from": "countertop_0"
+    }
+  },
+  {
+    "id": 190,
+    "question_type": "relative_position",
+    "object_list": [
+      "keyboard_0",
+      "drawer_0",
+      "fridge_0",
+      "kettle_0",
+      "kettle_1",
+      "kettle_2",
+      "hamper_0",
+      "desk_0",
+      "freezer_0",
+      "freezer_1",
+      "freezer_2"
+    ],
+    "question": "If you are standing at the hamper looking toward the fridge, is the desk on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "fridge_0",
+      "from": "hamper_0"
+    }
+  },
+  {
+    "id": 191,
+    "question_type": "relative_position",
+    "object_list": [
+      "keyboard_0",
+      "broom_0",
+      "sideboard_0",
+      "sideboard_1",
+      "sideboard_2",
+      "nightstand_0",
+      "nightstand_1",
+      "nightstand_2",
+      "bathtub_0"
+    ],
+    "question": "If you are standing at the broom looking toward the bathtub, is the keyboard on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "bathtub_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 192,
+    "question_type": "relative_position",
+    "object_list": [
+      "tv_0",
+      "broom_0",
+      "freezer_0",
+      "projector_0",
+      "mop_0",
+      "recliner_0",
+      "recliner_1",
+      "recliner_2",
+      "ironingboard_0"
+    ],
+    "question": "If you are standing at the broom looking toward the mop, is the tv on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mop_0",
+      "from": "broom_0"
+    }
+  },
+  {
+    "id": 193,
+    "question_type": "relative_position",
+    "object_list": [
+      "mug_0",
+      "painting_0",
+      "bench_0",
+      "bench_1",
+      "bench_2",
+      "books_0"
+    ],
+    "question": "If you are standing at the books looking toward the painting, is the mug on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "painting_0",
+      "from": "books_0"
+    }
+  },
+  {
+    "id": 194,
+    "question_type": "relative_position",
+    "object_list": [
+      "kettle_0",
+      "kettle_1",
+      "kettle_2",
+      "kettle_3",
+      "mirror_0",
+      "countertop_0",
+      "recliner_0",
+      "recliner_1",
+      "recliner_2",
+      "recliner_3",
+      "armchair_0"
+    ],
+    "question": "If you are standing at the countertop looking toward the mirror, is the armchair on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "mirror_0",
+      "from": "countertop_0"
+    }
+  },
+  {
+    "id": 195,
+    "question_type": "relative_position",
+    "object_list": [
+      "clock_0",
+      "towel_0",
+      "thermostat_0",
+      "candlestick_0",
+      "candlestick_1",
+      "candlestick_2",
+      "dresser_0",
+      "bathtub_0",
+      "armchair_0",
+      "oven_0"
+    ],
+    "question": "If you are standing at the dresser looking toward the towel, is the armchair on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "towel_0",
+      "from": "dresser_0"
+    }
+  },
+  {
+    "id": 196,
+    "question_type": "relative_position",
+    "object_list": [
+      "nightstand_0",
+      "nightstand_1",
+      "hamper_0",
+      "armchair_0",
+      "curtain_0",
+      "curtain_1",
+      "cabinet_0",
+      "remote_0"
+    ],
+    "question": "If you are standing at the hamper looking toward the cabinet, is the armchair on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "cabinet_0",
+      "from": "hamper_0"
+    }
+  },
+  {
+    "id": 197,
+    "question_type": "relative_position",
+    "object_list": [
+      "sculpture_0",
+      "sculpture_1",
+      "sculpture_2",
+      "door_0",
+      "ironingboard_0",
+      "basket_0",
+      "basket_1",
+      "basket_2",
+      "basket_3",
+      "fridge_0"
+    ],
+    "question": "If you are standing at the fridge looking toward the door, is the ironingboard on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "door_0",
+      "from": "fridge_0"
+    }
+  },
+  {
+    "id": 198,
+    "question_type": "relative_position",
+    "object_list": [
+      "oven_0",
+      "monitor_0",
+      "extensioncord_0",
+      "trashcan_0",
+      "trashcan_1",
+      "trashcan_2",
+      "teapot_0",
+      "lamp_0",
+      "tv_0",
+      "cabinet_0"
+    ],
+    "question": "If you are standing at the oven looking toward the lamp, is the teapot on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "lamp_0",
+      "from": "oven_0"
+    }
+  },
+  {
+    "id": 199,
+    "question_type": "relative_position",
+    "object_list": [
+      "rug_0",
+      "rug_1",
+      "rug_2",
+      "rug_3",
+      "projector_0",
+      "router_0",
+      "tv_0",
+      "doormat_0",
+      "doormat_1",
+      "doormat_2",
+      "doormat_3",
+      "pantry_0"
+    ],
+    "question": "If you are standing at the router looking toward the pantry, is the tv on your left or right?",
+    "answer": "need rendering",
+    "render": {
+      "to": "pantry_0",
+      "from": "router_0"
+    }
+  }
+]
